@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Spivak — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">David Spivak · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/david-spivak/'>David Spivak</a> &middot; concept dictionary</p>
+    <h1>Reading David Spivak in the original</h1>
+    <p class="tagline">17 terms, 6 of them Spivak&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LC">C</a> <a href="#LD">D</a> <a href="#LF">F</a> <a href="#LH">H</a> <a href="#LI">I</a> <a href="#LL">L</a> <a href="#LM">M</a> <a href="#LO">O</a> <a href="#LP">P</a> <a href="#LT">T</a> <a href="#LW">W</a></p>
+  </header>
+  <h2 class="tletter" id="LC">C</h2><article class="term" id="categorical-schema">
+  <h3 class="tterm">Categorical Schema
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a database layout is a category; a database is a functor</p>
+  <div class="tbody">In the functorial data model a database schema is a small category: objects are tables, arrows are columns pointing at other tables (foreign keys and attributes), and imposed equations between paths are the integrity constraints. A database state — an instance — is then a functor from that category to Set, giving each table its set of rows and each arrow an actual function on rows. Keys, referential integrity and joins are consequences of the categorical structure rather than extra machinery bolted on afterwards.
+    <br><br>
+    <strong>In Spivak's work:</strong> this identification is the hinge for everything downstream. Because a schema is a category and an instance is a functor, all instances on a schema C form the functor category Set^C — a topos, so the database inherits limits, colimits and an internal logic for free. It is also exactly an olog with data in it: one diagram serves both the domain expert and the machine. He uses it as the entry point to category theory for scientists, and it is what turns a schema mapping into an ordinary functor, hence migration into an adjoint triple.</div>
+  <p class="trelated">See also <a href="#olog">olog</a>, <a href="#functorial-data-migration">functorial data migration</a>, <a href="#polynomial-comonoid">polynomial comonoid</a>, <a href="#compositionality">compositionality</a></p>
+  <div class="chips"><span class="chip">databases</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1302.6946" rel="noopener noreferrer">Spivak, &quot;Category Theory for the Sciences&quot; (MIT Press, 2014); free precursor &quot;Category theory for scientists&quot;, arXiv:1302.6946</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="composition-product">
+  <h3 class="tterm">Composition Product
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">p ◁ q — first p, then q; the operation that lets Poly hold time</p>
+  <div class="tbody">The composition product p ◁ q is composition of the two functors, and the result is again polynomial: a position of p ◁ q is a position of p together with, for each of its directions, a position of q. It is one of four monoidal structures on Poly (alongside sum, product and the parallel product ⊗) and the only one that is not symmetric — order matters, because ◁ means "first p, then q". Iterating gives p ◁ p ◁ p: three successive rounds of interaction.
+    <br><br>
+    <strong>In Spivak's work:</strong> the whole second half of the Poly book turns on it, and his claim is that ◁ is how time enters a theory of interaction without a separate temporal apparatus. Powers of p are protocols of n exchanges; the cofree comonoid on p is the tree of all possible runs of a system with interface p; and comonoids for ◁ turn out to be categories. His outline states the division plainly — Part I gives interaction protocols, Part II adds the composition product so the theory "properly captures the time evolution of a dynamical system."</div>
+  <p class="trelated">See also <a href="#polynomial-functor">polynomial functor</a>, <a href="#polynomial-comonoid">polynomial comonoid</a>, <a href="#dynamical-system">dynamical system</a>, <a href="#positions-and-directions">positions and directions</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">monoidal structure</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2312.00990" rel="noopener noreferrer">Niu &amp; Spivak, &quot;Polynomial Functors: A Mathematical Theory of Interaction&quot; (2024 revision), Part II, arXiv:2312.00990</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="compositionality">
+  <h3 class="tterm">Compositionality
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the whole&#x27;s behavior is determined by the parts&#x27; and the wiring — when it is</p>
+  <div class="tbody">Compositionality is the property that the behavior of an assembled whole is determined by the behaviors of its parts together with the pattern connecting them. It is a claim, not a given: plenty of systems have properties no amount of information about the parts will yield. Establishing it for a given notion of system means exhibiting the assignment "system ↦ behavior" as a structure-preserving map — a functor, an operad algebra, or, when equality is too much to ask, a lax monoidal functor.
+    <br><br>
+    <strong>In Spivak's work:</strong> he treats compositionality as the actual subject matter of applied category theory rather than a slogan, and organises "Seven Sketches" (with Brendan Fong) around it — seven categorical structures, each reached through an application where composing is the difficulty: databases, circuits, resource theories, signal flow, dynamical systems. The functorial formulation is the working test he applies to his own results: if you cannot produce the map, you have not shown compositionality. Much of his systems work is exactly the search for that map, and the honest cases are lax.</div>
+  <p class="trelated">See also <a href="#operad">operad</a>, <a href="#wiring-diagram">wiring diagram</a>, <a href="#hypergraph-category">hypergraph category</a>, <a href="#olog">olog</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">methodology</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1803.05316" rel="noopener noreferrer">Fong &amp; Spivak, &quot;Seven Sketches in Compositionality: An Invitation to Applied Category Theory&quot; (2018); published as &quot;An Invitation to Applied Category Theory: Seven Sketches in Compositionality&quot;, Cambridge University Press, 2019. arXiv:1803.05316</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LD">D</h2><article class="term" id="dependent-lens">
+  <h3 class="tterm">Dependent Lens
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">a morphism in Poly: forward on positions, backward on directions</p>
+  <div class="tbody">A lens is a pair of functions running in opposite directions: a forward map extracting a view from a state, and a backward map that takes a state plus an update to the view and returns a new state — the standard gadget of bidirectional programming. A dependent lens lets the backward map's type vary with the forward output. A morphism p → q in Poly is exactly a dependent lens: forward on positions, p(1) → q(1), and backward on directions, q[f(i)] → p[i], for each position.
+    <br><br>
+    <strong>In Spivak's work:</strong> identifying Poly's morphisms with dependent lenses is what lets one category cover both machine dynamics and bidirectional data flow. "Learners' languages" shows the category of simple lenses embeds into Poly, so a supervised learner's forward pass and backward pass are the two halves of a single morphism, and parametrised lenses become generalised Moore machines. In the Poly book, dynamical systems are literally dependent lenses. The asymmetry he stresses is that inputs arrive in response to what was displayed, not pushed regardless.</div>
+  <p class="trelated">See also <a href="#polynomial-functor">polynomial functor</a>, <a href="#dynamical-system">dynamical system</a>, <a href="#learner">learner</a>, <a href="#positions-and-directions">positions and directions</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">borrowed term</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2103.01189" rel="noopener noreferrer">Spivak (2022) &quot;Learners&#x27; languages.&quot; EPTCS 372 (Proceedings ACT 2021), pp. 14-28; preprint arXiv:2103.01189</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="dynamical-system">
+  <h3 class="tterm">Dynamical System
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a state set wired to an interface by a single lens</p>
+  <div class="tbody">In the polynomial setting, a discrete-time dynamical system with state set S and interface p is one dependent lens Sy^S → p. Its forward part is the readout S → p(1), saying what the system displays in each state; its backward part is the update, taking a state together with an input direction available at the displayed position to the next state. This is a Moore machine with one addition that matters: the admissible inputs vary with the current output.
+    <br><br>
+    <strong>In Spivak's work:</strong> he insists the interface be a first-class object, held apart from the state. Systems are then composed by composing interfaces — wiring diagrams reappear as maps between polynomials — and any wired assembly is again a lens, so nesting closes without new machinery. The Poly book's chapter title is blunt about it: "Dynamical systems as dependent lenses." The standard coalgebraic account sits inside this one as the special case of a fixed interface; the continuous case is handled instead by his sheaf-theoretic systems theory.</div>
+  <p class="trelated">See also <a href="#dependent-lens">dependent lens</a>, <a href="#polynomial-functor">polynomial functor</a>, <a href="#mode-dependence">mode dependence</a>, <a href="#interval-sheaf">interval sheaf</a>, <a href="#composition-product">composition product</a></p>
+  <div class="chips"><span class="chip">systems theory</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2005.01894" rel="noopener noreferrer">Spivak (2020) &quot;Poly: An abundant categorical setting for mode-dependent dynamics.&quot; arXiv:2005.01894</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LF">F</h2><article class="term" id="functorial-data-migration">
+  <h3 class="tterm">Functorial Data Migration
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">one functor between schemas induces three canonical ways to move data</p>
+  <div class="tbody">Given schemas C and D presented as categories, a functor F: C → D is a translation of one data layout into the other. It induces three ways to move data between them. The pullback Δ_F turns a D-instance into a C-instance by relabelling — a projection. Its left adjoint Σ_F pushes data the other way by gluing rows together (unions, quotients); its right adjoint Π_F does so by taking products (joins). The three always exist, and every ordinary query is assembled from them.
+    <br><br>
+    <strong>In Spivak's work:</strong> this is the operational payoff of the functorial data model, and his argument for it is economic as much as mathematical — a single schema mapping induces migrations acting on all tables simultaneously, rather than a per-query script written by hand, and Δ, Σ, Π between them cover conjunctive and disjunctive queries. It underwrites the categorical query language he developed with Ryan Wisnesky, and the same adjoint triple resurfaces in his later polynomial work, where comonoids are categories and bicomodules carry data migration.</div>
+  <p class="trelated">See also <a href="#categorical-schema">categorical schema</a>, <a href="#olog">olog</a>, <a href="#polynomial-comonoid">polynomial comonoid</a></p>
+  <div class="chips"><span class="chip">databases</span><span class="chip">coinage</span><span class="chip">adjunctions</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1009.1166" rel="noopener noreferrer">Spivak (2012) &quot;Functorial Data Migration.&quot; Information and Computation. DOI 10.1016/j.ic.2012.05.001; preprint arXiv:1009.1166</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LH">H</h2><article class="term" id="hypergraph-category">
+  <h3 class="tterm">Hypergraph Category
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the setting where wires may branch, merge, appear and vanish</p>
+  <div class="tbody">A hypergraph category is a symmetric monoidal category in which every object carries, coherently, the ability to split, merge, create and discard wires — formally, a special commutative Frobenius structure. That is precisely what is needed to interpret diagrams whose wires branch and join arbitrarily, rather than merely running side by side. Equivalently, they are cospan-algebras. The same structure has been rediscovered repeatedly under other names, including well-supported compact closed categories and dungeon categories.
+    <br><br>
+    <strong>In Spivak's work:</strong> the name is Brendan Fong's; with him Spivak gave the definition its workable form and proved the coherence theorem identifying hypergraph categories, up to equivalence, with algebras of cospans. The point is inventory: circuits, linear relations, databases, automata, graph rewriting and belief propagation all turn out to be hypergraph categories, so a single diagrammatic calculus governs all of them. It is the monoidal counterpart of his operadic systems theory — the semantics behind "wires can connect anywhere".</div>
+  <p class="trelated">See also <a href="#operad">operad</a>, <a href="#wiring-diagram">wiring diagram</a>, <a href="#compositionality">compositionality</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">diagrammatics</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1806.08304" rel="noopener noreferrer">Fong &amp; Spivak (2019) &quot;Hypergraph categories.&quot; Journal of Pure and Applied Algebra 223(11): 4746-4777. DOI 10.1016/j.jpaa.2019.02.014; preprint arXiv:1806.08304</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LI">I</h2><article class="term" id="interval-sheaf">
+  <h3 class="tterm">Interval Sheaf
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">behavior over a stretch of time, glued from overlapping stretches</p>
+  <div class="tbody">Sheaves are the standard tool for data that is defined locally and glues: assignments over overlapping regions that agree on the overlaps combine into a single assignment over the union. Take the regions to be intervals of time, ordered by inclusion, and the assignment to be "the behaviors that can occur over an interval of this length", and you get an interval sheaf. Restriction is truncation of a behavior; gluing is concatenation of behaviors that match where they overlap. The choice of site decides discrete or continuous time.
+    <br><br>
+    <strong>In Spivak's work:</strong> with Patrick Schultz and Christina Vasilakopoulou he uses interval sheaves as the semantics of machine behavior, so a system is a box together with the sheaf of behaviors its wires can exhibit, and interconnection is a limit computed among sheaves. Compositionality is then stated as a lax monoidal functor out of the wiring-diagram operad, and the gluing condition is what guarantees a wired assembly stays total and deterministic when its parts are. The same interval domain underlies his temporal type theory.</div>
+  <p class="trelated">See also <a href="#temporal-type-theory">temporal type theory</a>, <a href="#dynamical-system">dynamical system</a>, <a href="#operad">operad</a>, <a href="#wiring-diagram">wiring diagram</a></p>
+  <div class="chips"><span class="chip">systems theory</span><span class="chip">sheaf theory</span><span class="chip">borrowed term</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1609.08086" rel="noopener noreferrer">Schultz, Spivak &amp; Vasilakopoulou, &quot;Dynamical Systems and Sheaves.&quot; Applied Categorical Structures (accepted 2019); preprint arXiv:1609.08086</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LL">L</h2><article class="term" id="learner">
+  <h3 class="tterm">Learner
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a supervised-learning component: implement, update, request</p>
+  <div class="tbody">A learner from A to B is a parameter set P together with three functions: an implementation I: P × A → B saying what the component computes at each parameter value, an update U: P × A × B → P adjusting the parameter given a desired input-output pair, and a request r: P × A × B → A saying which input the component would rather have received. Learners compose in series and in parallel, forming a symmetric monoidal category.
+    <br><br>
+    <strong>In Spivak's work:</strong> with Brendan Fong and Rémy Tuyéras he proved that gradient descent — at a fixed step size, with a suitable error function — is a monoidal functor from parametrised functions to learners. Backpropagation is then not an algorithm layered onto a network but the image of that network under a structure-preserving map, which is why it decomposes along the network's own structure. The request function is where the backward error signal lives; that observation is what later let him identify learners with lenses and place them inside Poly.</div>
+  <p class="trelated">See also <a href="#dependent-lens">dependent lens</a>, <a href="#dynamical-system">dynamical system</a>, <a href="#compositionality">compositionality</a>, <a href="#polynomial-functor">polynomial functor</a></p>
+  <div class="chips"><span class="chip">machine learning</span><span class="chip">coinage</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1711.10455" rel="noopener noreferrer">Fong, Spivak &amp; Tuyéras (2019) &quot;Backprop as Functor: A compositional perspective on supervised learning.&quot; LICS 2019; preprint arXiv:1711.10455</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LM">M</h2><article class="term" id="mode-dependence">
+  <h3 class="tterm">Mode-Dependence
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the wiring changes because the parts changed state</p>
+  <div class="tbody">A system is mode-dependent when the interaction available to it changes with its own state. Their standing example is a phone in airplane mode: it stops talking to cell towers, so the network's connectivity is itself a function of the nodes' states. Formally this means the inputs a component accepts — and even which components are connected to which — cannot be fixed once at design time, because each module's dynamics include updating the mode in which it communicates.
+    <br><br>
+    <strong>In Spivak's work:</strong> he treats static interconnection as the assumption most systems formalisms quietly make and most real systems violate. With Joshua Tan he handled it operadically, so that a local network with mode-dependent wiring nests as a single module inside a larger network at any level. Poly then makes it automatic rather than engineered: since directions depend on positions, "what can be done to me now" is already state-dependent — which is his central argument that Poly is the right ambient setting for dynamics.</div>
+  <p class="trelated">See also <a href="#dynamical-system">dynamical system</a>, <a href="#wiring-diagram">wiring diagram</a>, <a href="#polynomial-functor">polynomial functor</a>, <a href="#operad">operad</a></p>
+  <div class="chips"><span class="chip">systems theory</span><span class="chip">coinage</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1502.07380" rel="noopener noreferrer">Spivak &amp; Tan (2015) &quot;Nesting of dynamic systems and mode-dependent networks.&quot; arXiv:1502.07380</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LO">O</h2><article class="term" id="olog">
+  <h3 class="tterm">Olog
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">an ontology written as a category, in readable English</p>
+  <div class="tbody">An olog — short for "ontology log" — records a body of knowledge as a category. Boxes are types, labelled with English noun phrases ("a man", "a pair (x, y) where x is a man and y is a woman"). Arrows between boxes are aspects: functional relationships, labelled so the whole arrow reads as a sentence ("a man — has as birthplace → a place"). Commuting diagrams are facts: two routes between the same boxes that always agree. The discipline is strict — every label must read as grammatical English, and every arrow must be an honest function, total and single-valued.
+    <br><br>
+    <strong>In Spivak's work:</strong> introduced with Robert Kent as an alternative to OWL-style ontologies, and deliberately dual-purpose: an olog is at once a concept map a domain expert can read aloud and a database schema that executes. Because ologs are categories, a functor between two ologs is a meaning-preserving translation, so incompatible world-views get compared by mapping both into common ground rather than merged by decree. He shows ologs can express primitive recursive functions. The English-readability requirement is not decoration — it is the constraint that keeps the author from writing an arrow they cannot justify.</div>
+  <p class="trelated">See also <a href="#categorical-schema">categorical schema</a>, <a href="#functorial-data-migration">functorial data migration</a>, <a href="#compositionality">compositionality</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">knowledge representation</span><span class="chip">coinage</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1102.1889" rel="noopener noreferrer">Spivak &amp; Kent (2012) &quot;Ologs: A Categorical Framework for Knowledge Representation.&quot; PLOS ONE. DOI 10.1371/journal.pone.0024274; preprint arXiv:1102.1889</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="operad">
+  <h3 class="tterm">Operad
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the algebra of many-in, one-out composition</p>
+  <div class="tbody">An operad specifies, for each list of input types and each output type, a set of operations combining those inputs into that output, plus an associative rule for substituting one operation into an input slot of another. Where a category has arrows with a single source, an operad has operations with many. An algebra over an operad interprets the abstract operations concretely, saying what actually fills the slots. Operads came out of 1970s algebraic topology, where they encoded the structure of iterated loop spaces.
+    <br><br>
+    <strong>In Spivak's work:</strong> operads are the syntax of architecture. The operations are ways of wiring smaller systems into a larger one; the algebra says what the boxes contain — relations, database queries, circuits, continuous dynamical systems, Moore machines. The substitution law is exactly the claim he needs: a wired-together assembly can be sealed up and reused as a single component one level higher, so nesting is free. He teaches operads to non-mathematicians as the mathematics of self-similarity, and built his pre-Poly systems theory on one particular operad, that of wiring diagrams.</div>
+  <p class="trelated">See also <a href="#wiring-diagram">wiring diagram</a>, <a href="#hypergraph-category">hypergraph category</a>, <a href="#mode-dependence">mode dependence</a>, <a href="#interval-sheaf">interval sheaf</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">borrowed term</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1305.0297" rel="noopener noreferrer">Spivak (2013) &quot;The operad of wiring diagrams: formalizing a graphical language for databases, recursion, and plug-and-play circuits.&quot; arXiv:1305.0297</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="polynomial-comonoid">
+  <h3 class="tterm">Polynomial Comonoid
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a category, presented as a machine you can drive</p>
+  <div class="tbody">A comonoid for the composition product is a polynomial c with a counit c → y and a comultiplication c → c ◁ c obeying the usual laws. The theorem, due to Ahman and Uustalu, is that such comonoids are exactly small categories: positions are objects, the directions at a position are the morphisms out of that object, comultiplication is composition, the counit picks identities. Their morphisms are not functors but retrofunctors, which carry objects forward and morphisms backward; these form the category Cat♯.
+    <br><br>
+    <strong>In Spivak's work:</strong> Niu and Spivak give Cat♯ the second half of their book and argue it is often a better home than Cat. The reading is dynamical: a category presented this way is something you drive — sit at an object, choose an outgoing arrow, arrive somewhere new — and retrofunctors are precisely the maps respecting that. It also closes a loop with his database work, where schemas are categories: with Garner and Fairbanks he uses polynomial comonads and bicomodules to recover data migration and, beyond it, aggregation.</div>
+  <p class="trelated">See also <a href="#composition-product">composition product</a>, <a href="#polynomial-functor">polynomial functor</a>, <a href="#dependent-lens">dependent lens</a>, <a href="#categorical-schema">categorical schema</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">categories</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2312.00990" rel="noopener noreferrer">Niu &amp; Spivak, &quot;Polynomial Functors: A Mathematical Theory of Interaction&quot; (2024 revision), Chapters 7-8, arXiv:2312.00990</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="polynomial-functor">
+  <h3 class="tterm">Polynomial Functor
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">a set of positions, each carrying a set of directions</p>
+  <div class="tbody">A polynomial functor on Set is a sum of representable functors: p = Σ_{i ∈ p(1)} y^{p[i]}. Concretely it is a set of positions p(1), each position i carrying a set of directions p[i] — a formal polynomial in one variable y whose coefficients and exponents are sets. Familiar functors are instances: the constant A, the power y^S, and any sum or product of these. Polynomial functors organise into a category, Poly, whose morphisms are dependent lenses.
+    <br><br>
+    <strong>In Spivak's work:</strong> polynomial functors long predate him — they run through Joyal's species, Kock's trees, and the container/W-type literature in type theory. What he and Nelson Niu do is treat Poly as a standalone mathematical universe rather than a technical device inside something else, and read every polynomial as an interface: positions are what a system can display, directions are what the environment can do to it in that position. The book's whole apparatus — four interacting monoidal structures, the composition product, comonoids — is built to make that reading pay.</div>
+  <p class="trelated">See also <a href="#positions-and-directions">positions and directions</a>, <a href="#dependent-lens">dependent lens</a>, <a href="#composition-product">composition product</a>, <a href="#polynomial-comonoid">polynomial comonoid</a>, <a href="#dynamical-system">dynamical system</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">formal theory</span><span class="chip">borrowed term</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2312.00990" rel="noopener noreferrer">Niu &amp; Spivak, &quot;Polynomial Functors: A Mathematical Theory of Interaction&quot; (2024 revision), arXiv:2312.00990</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="positions-and-directions">
+  <h3 class="tterm">Positions and Directions
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">output goes out, input comes back — and what may come back depends on what went out</p>
+  <div class="tbody">The two-part data of a polynomial functor, named for what they do rather than for their algebra. A polynomial p has a set of positions, p(1); each position carries a set of directions, p[i]. Read as an interface, a position is the configuration a system is currently in and shows to the outside world, and a direction is one of the moves the outside world may make given that configuration. A morphism sends positions forward and directions backward.
+    <br><br>
+    <strong>In Spivak's work:</strong> the naming is Niu and Spivak's, and it carries the interpretation. Their preface puts it directly: a polynomial functor is "a collection of elements we call positions and, for each position, a collection of elements we call directions", with morphisms that send "positions forward and directions backward, modeling two-way communication." Because directions depend on the position, what may be done to a system varies with its state — mode-dependence built into the objects rather than patched on. The container literature names the same data "shapes and positions", for different purposes.</div>
+  <p class="trelated">See also <a href="#polynomial-functor">polynomial functor</a>, <a href="#dependent-lens">dependent lens</a>, <a href="#dynamical-system">dynamical system</a>, <a href="#mode-dependence">mode dependence</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">terminology</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2312.00990" rel="noopener noreferrer">Niu &amp; Spivak, &quot;Polynomial Functors: A Mathematical Theory of Interaction&quot; (2024 revision), Preface, arXiv:2312.00990</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LT">T</h2><article class="term" id="temporal-type-theory">
+  <h3 class="tterm">Temporal Type Theory
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">types whose elements are behaviors, in a topos where time is built in</p>
+  <div class="tbody">A type theory whose types are behavior types — kinds of thing that happen over time — rather than sets of static values, and whose propositions are claims holding over stretches of time. Its models live in the topos of sheaves on a translation-invariant quotient of the interval domain, so the logic is intuitionistic and time-indexed by construction rather than by explicit quantification over instants. Established temporal logics, including Linear Temporal Logic and Metric Temporal Logic, embed into it.
+    <br><br>
+    <strong>In Spivak's work:</strong> written with Patrick Schultz, it is his most ambitious attempt to make correctness claims about hybrid systems — differential equations punctuated by discrete jumps — into ordinary mathematics. The gain he presses is that a topos has an internal language: you reason about behaviors as though they were plain sets and functions, and the sheaf semantics supplies the temporal bookkeeping. He shows how far this goes by defining the derivative of a continuous function internally. It is the logical face of his interval-sheaf systems theory.</div>
+  <p class="trelated">See also <a href="#interval-sheaf">interval sheaf</a>, <a href="#dynamical-system">dynamical system</a>, <a href="#compositionality">compositionality</a></p>
+  <div class="chips"><span class="chip">logic</span><span class="chip">coinage</span><span class="chip">systems theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1710.10258" rel="noopener noreferrer">Schultz &amp; Spivak, &quot;Temporal Type Theory: A Topos-Theoretic Approach to Systems and Behavior&quot; (Birkhäuser, 2019); preprint arXiv:1710.10258</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LW">W</h2><article class="term" id="wiring-diagram">
+  <h3 class="tterm">Wiring Diagram
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">an interconnection pattern, promoted from picture to operation</p>
+  <div class="tbody">A wiring diagram is a picture of an interconnection: an outer box, some inner boxes, and wires joining ports — inner outputs into inner inputs, outer inputs into inner inputs, inner outputs out to the outer boundary. What matters is the connection pattern, not the drawing. Such patterns are the operations of an operad: substituting one diagram into an inner box of another yields a diagram again, so an entire hierarchy of interconnection collapses to a single flat one whenever you want it to.
+    <br><br>
+    <strong>In Spivak's work:</strong> he turned the engineer's picture into mathematics, proving wiring diagrams are the morphisms of an operad and identifying algebras of that operad with relational database queries, circuit diagrams, and plug-and-play devices; the same operad later carries discrete and continuous dynamical systems. Two things are bought at once — interconnection becomes a formal operation you can compute with, and the behavior of an assembly becomes a function of the parts' behaviors plus the wiring. In the polynomial setting this reappears as maps between interfaces.</div>
+  <p class="trelated">See also <a href="#operad">operad</a>, <a href="#hypergraph-category">hypergraph category</a>, <a href="#mode-dependence">mode dependence</a>, <a href="#compositionality">compositionality</a></p>
+  <div class="chips"><span class="chip">systems theory</span><span class="chip">diagrammatics</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1305.0297" rel="noopener noreferrer">Spivak (2013) &quot;The operad of wiring diagrams: formalizing a graphical language for databases, recursion, and plug-and-play circuits.&quot; arXiv:1305.0297</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

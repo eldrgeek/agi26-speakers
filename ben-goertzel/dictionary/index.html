@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ben Goertzel — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Ben Goertzel · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/ben-goertzel/'>Ben Goertzel</a> &middot; concept dictionary</p>
+    <h1>Reading Ben Goertzel in the original</h1>
+    <p class="tagline">18 terms, 11 of them Goertzel&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LA">A</a> <a href="#LB">B</a> <a href="#LC">C</a> <a href="#LD">D</a> <a href="#LE">E</a> <a href="#LG">G</a> <a href="#LM">M</a> <a href="#LO">O</a> <a href="#LP">P</a></p>
+  </header>
+  <h2 class="tletter" id="LA">A</h2><article class="term" id="artificial-general-intelligence">
+  <h3 class="tterm">Artificial General Intelligence
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the goal the AI field set aside, given a name to come back to</p>
+  <div class="tbody">AGI names engineered intelligence that is general: not tied to a fixed set of tasks, able to transfer what it has learned into contexts qualitatively unlike those it was trained on, and able to interpret a task against the world at large. In his Scholarpedia article Goertzel writes that the term "has no broadly accepted precise definition, but has multiple closely related meanings," and lists those meanings instead of legislating one. The contrast term is narrow AI, which loses its competence as soon as its context shifts even slightly.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> He did not invent the phrase, but he did more than anyone to institutionalise it: the 2005 Springer volume edited with Cassio Pennachin, the 2006 Bethesda workshop, and the conference series he still chairs. He treats AGI as a research programme rather than a benchmark, held together by what he calls the core AGI hypothesis: that creating intelligences of broad scope and strong generalization "is at bottom qualitatively different" from creating narrower ones. That hypothesis is what licenses architecture-first work like OpenCog instead of scaling a single method until generality appears.</div>
+  <p class="trelated">See also <a href="#patternist-philosophy-of-mind">patternist philosophy of mind</a>, <a href="#complex-goals-in-complex-environments">complex goals in complex environments</a>, <a href="#beneficial-general-intelligence">beneficial general intelligence</a>, <a href="#opencog-hyperon">opencog hyperon</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">field definition</span></div>
+  <p class="tprov"><a class="tsource" href="http://www.scholarpedia.org/article/Artificial_General_Intelligence" rel="noopener noreferrer">Goertzel (2015) &quot;Artificial General Intelligence.&quot; Scholarpedia 10(11):31847. DOI 10.4249/scholarpedia.31847</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="atomese">
+  <h3 class="tterm">Atomese
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">OpenCog Classic&#x27;s language, written as graph structure</p>
+  <div class="tbody">Atomese is the language of OpenCog Classic. Programs are written as AtomSpace subgraphs, so that code and data share one representation and any process can inspect, query or rewrite either. Atomese was executed by a pattern matcher that accumulated a large set of specialised capabilities over the years. A planned redesign, Atomese 2, was drafted as a system of dependent types labelling the nodes and edges of Atomspace metagraphs, with a sugared surface syntax for humans on the front end.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> Atomese is the component Hyperon deliberately replaced, and the distinction is the cleanest marker of era in his writing. The Hyperon paper calls MeTTa the successor to Atomese and describes both the new language and the new store as radically simplified: no first-class lambda expressions or quotes, a type system living at the same level as the terms, manual query building replaced by uniform nested unification, and custom functionality added by grounding rather than by extending the matcher. Atomese versus MeTTa is the Classic/Hyperon line.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#metta">metta</a>, <a href="#metagraph">metagraph</a>, <a href="#opencog-hyperon">opencog hyperon</a></p>
+  <div class="chips"><span class="chip">language</span><span class="chip">opencog classic</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Goertzel et al. (2023) &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond.&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="atomspace">
+  <h3 class="tterm">AtomSpace
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">one typed metagraph holding facts, programs, goals and attention together</p>
+  <div class="tbody">The AtomSpace is the knowledge store at the centre of every system in his lineage. It is a single weighted, typed metagraph whose nodes and links are alike called Atoms, and it holds declarative facts, executable programs, goals, and the values attached to them in one structure. Links may join more than two Atoms and may point at other links or at whole subgraphs; Atoms carry truth values and importance values. Every cognitive process in the architecture is, mechanically, a reader and writer of this one store.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> The shared store exists to make cognitive synergy possible: logic, program learning and attention spreading act on each other's partial results without any translation layer. It began in Novamente as a "generalized hypergraph," a term he later replaced with metagraph. Hyperon rebuilds it (and spells it Atomspace) around MeTTa: expressions are placed into a space, atoms are expressions, plain symbols or grounded atoms wrapping external data, and retrieval is unification-based pattern matching over indexed content rather than hand-constructed queries.</div>
+  <p class="trelated">See also <a href="#metagraph">metagraph</a>, <a href="#atomese">atomese</a>, <a href="#metta">metta</a>, <a href="#distributed-atomspace">distributed atomspace</a>, <a href="#economic-attention-networks">economic attention networks</a></p>
+  <div class="chips"><span class="chip">knowledge representation</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Goertzel et al. (2023) &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond.&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LB">B</h2><article class="term" id="beneficial-general-intelligence">
+  <h3 class="tterm">Beneficial General Intelligence
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">putting the goal, not the guardrail, in the name</p>
+  <div class="tbody">BGI is his term for AGI created and deployed so that it benefits humanity and other sentient beings, animals and plants included: the benefit is written into the goal rather than added afterwards as a constraint. His manifesto locates the decisive factor not in an alignment technique but in the conditions of creation, arguing that it will most likely be to humanity's benefit if the first human-level AGIs are "developed and rolled out in a manner that is not heavily controlled by any small set of individuals or organizations."
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> BGI is why decentralization is an AGI-safety position for him and not a business model. Open-source development, he says explicitly, is an important part of AI decentralization but is not sufficient; what matters is that an AGI "grow up" in a context of serving and being guided by all humanity, which requires distributed ownership of compute, data and network. This is the thread joining SingularityNET, the ASI Alliance and the Distributed Atomspace to the architecture, and it names the BGI summit series he convenes.</div>
+  <p class="trelated">See also <a href="#artificial-general-intelligence">artificial general intelligence</a>, <a href="#opencog-hyperon">opencog hyperon</a>, <a href="#distributed-atomspace">distributed atomspace</a>, <a href="#open-ended-intelligence">open ended intelligence</a></p>
+  <div class="chips"><span class="chip">ethics</span><span class="chip">governance</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://bengoertzel.substack.com/p/a-bgi-manifesto" rel="noopener noreferrer">Goertzel (2023) &quot;A Beneficial AGI Manifesto.&quot; Eurykosmotron (Substack), 25 November 2023</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LC">C</h2><article class="term" id="cognitive-synergy">
+  <h3 class="tterm">Cognitive Synergy
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">learning algorithms helping each other out of their own dead ends</p>
+  <div class="tbody">Cognitive synergy names a particular relationship between the learning processes in a mind. Each has its own characteristic way of getting stuck, a combinatorial explosion specific to its memory type, and the others can supply what it lacks at exactly those points. Goertzel's abstract puts it as a dynamic "in which multiple cognitive processes, cooperating to control the same cognitive system, assist each other in overcoming bottlenecks encountered during their internal processing." The 2017 paper formalises stuckness and renders synergy as an inequality on paths through commutation diagrams in category theory.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> This is the load-bearing argument for his whole design. If synergy is required for feasible general intelligence, then the specialised memory types (declarative, procedural, episodic, attentional, intentional, sensory) cannot live in separate modules exchanging messages, because translation costs would eat the assistance. They must share one representation, which is why PLN, MOSES and ECAN all act on the same AtomSpace rather than calling each other's APIs. It is also the criterion he sets for Hyperon, which he presents as a platform for synergy between paradigms rather than an implementation of one theory.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#probabilistic-logic-networks">probabilistic logic networks</a>, <a href="#moses">moses</a>, <a href="#economic-attention-networks">economic attention networks</a>, <a href="#opencog-hyperon">opencog hyperon</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1703.04361" rel="noopener noreferrer">Goertzel (2017) &quot;Toward a Formal Model of Cognitive Synergy.&quot; arXiv:1703.04361; published in AGI-17, Springer LNCS. DOI 10.1007/978-3-319-63703-7_2</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="complex-goals-in-complex-environments">
+  <h3 class="tterm">Complex Goals in Complex Environments
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">his three-decade working definition of intelligence</p>
+  <div class="tbody">Goertzel's standing definition of general intelligence is the ability to achieve complex goals in complex environments, where complexity is cashed out in pattern terms: a goal or environment is complex if it is rich in patterns. The formal version averages an agent's goal-achievement over assumed distributions of goals and environments across a time interval, then optionally discounts by the computational resources consumed. It is a relative measure, defined against those assumed distributions, and close in spirit to Legg and Hutter's universal intelligence while grounded in pattern theory rather than a Solomonoff prior.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> The formulation dates to The Structure of Intelligence, written in 1991, and served for three decades as his line between AGI and narrow AI: narrow systems pursue a thinner range of goals in environments curated for them. He has since qualified it. In the 2023 Hyperon overview he reports that meeting Weaver's open-ended intelligence made him reevaluate his "previous fixation" on the formula, accept that general intelligence may be multi-dimensional and somewhat nebulous, and conclude that a crisp definition is not necessary. Read the later work with that caveat attached.</div>
+  <p class="trelated">See also <a href="#patternist-philosophy-of-mind">patternist philosophy of mind</a>, <a href="#open-ended-intelligence">open ended intelligence</a>, <a href="#artificial-general-intelligence">artificial general intelligence</a></p>
+  <div class="chips"><span class="chip">definition</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2103.15100" rel="noopener noreferrer">Goertzel (2021) &quot;The General Theory of General Intelligence: A Pragmatic Patternist Perspective.&quot; arXiv:2103.15100</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LD">D</h2><article class="term" id="distributed-atomspace">
+  <h3 class="tterm">Distributed Atomspace
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the shared mind-store spread across machines it does not own</p>
+  <div class="tbody">The Distributed Atomspace (DAS) is the version of the Hyperon knowledge store that spans multiple machines. The metagraph is persisted through NoSQL back-ends, MongoDB and Redis in the current implementation, behind an API built for the operations agents actually perform on it: traversal, querying node and link properties, subgraph matching, and constant creation and mutation of elements, all needing flexible CRUD plus robust indexing at knowledge-base sizes too large for one machine's RAM. A Rholang-backed space also exists for blockchain execution.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> DAS is where his architecture meets his politics. He holds that AGI should not be controlled by any small group, and a knowledge store running across many independently owned machines is the technical form of that commitment: pieces of one mind can be hosted across the SingularityNET network rather than inside one company's data centre. It also solves a scaling problem without giving up the property cognitive synergy depends on, namely that every process still reads and writes one shared representation.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#opencog-hyperon">opencog hyperon</a>, <a href="#metta">metta</a>, <a href="#beneficial-general-intelligence">beneficial general intelligence</a></p>
+  <div class="chips"><span class="chip">infrastructure</span><span class="chip">hyperon era</span><span class="chip">decentralization</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Goertzel et al. (2023) &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond.&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="dual-network">
+  <h3 class="tterm">Dual Network
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">hierarchy and heterarchy holding each other in place</p>
+  <div class="tbody">Two structures organise the patterns in a mind. A hierarchical network arranges them by generality and control, coarse patterns above and refinements below. A heterarchical network records association: which patterns have been related to which, in any way. A dual network interweaves the two so they reinforce each other, so that patterns lying near each other in the hierarchy also carry many meaningful associative links, and associative connections are preferentially sought among hierarchically nearby patterns.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> The dual network goes back to his early-1990s books and survives into the formal treatment in his 2021 theory review, where it is derived from subpattern hierarchies plus a requirement of high intensional similarity between hierarchically adjacent nodes. It is a structural constraint on any AGI knowledge store, and it shows up directly in his systems: typed links in the AtomSpace, importance spreading along associative links in ECAN, and the glocal treatment of memory. A representation that supports one network but not the other is, on this account, disqualified.</div>
+  <p class="trelated">See also <a href="#patternist-philosophy-of-mind">patternist philosophy of mind</a>, <a href="#glocal-memory">glocal memory</a>, <a href="#economic-attention-networks">economic attention networks</a></p>
+  <div class="chips"><span class="chip">cognitive architecture</span><span class="chip">foundations</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2103.15100" rel="noopener noreferrer">Goertzel (2021) &quot;The General Theory of General Intelligence: A Pragmatic Patternist Perspective.&quot; arXiv:2103.15100</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LE">E</h2><article class="term" id="economic-attention-networks">
+  <h3 class="tterm">Economic Attention Networks
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">an artificial economy that decides what the system thinks about next</p>
+  <div class="tbody">ECAN is the attention allocation subsystem of OpenCog. Every Atom carries two importance values: Short-Term Importance, roughly how much processor time it deserves now, and Long-Term Importance, roughly how much it deserves to be kept in RAM at all. These values spread between Atoms along their links, using equations derived from economics rather than from approximate neural modelling. Atoms whose STI sits above a threshold, the Attentional Focus boundary, constitute the system's working memory.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> ECAN does two jobs with one mechanism, and that overlap is the point. It is a resource allocator, an artificial economy in which Atoms effectively pay for processor time and memory residency, and simultaneously an associative memory whose importance spreading reproduces attractor-network style recall. This is how a synergistic architecture stays computationally feasible: rather than each process searching the whole store, all of them are pointed at the same small focus. Hyperon carries ECAN forward, running the same importance dynamics over the redesigned metagraph.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#glocal-memory">glocal memory</a>, <a href="#cognitive-synergy">cognitive synergy</a>, <a href="#mindagent">mindagent</a></p>
+  <div class="chips"><span class="chip">cognitive architecture</span><span class="chip">attention</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.2991/agi.2009.19" rel="noopener noreferrer">Pitt, Ikle, Sellmann &amp; Goertzel (2009) &quot;Economic Attention Networks: Associative Memory and Resource Allocation for General Intelligence.&quot; Proc. 2nd Conf. on Artificial General Intelligence (AGI-09), Atlantis Press. DOI 10.2991/agi.2009.19</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LG">G</h2><article class="term" id="glocal-memory">
+  <h3 class="tterm">Glocal Memory
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">every item stored twice, as a key and as a spread-out pattern</p>
+  <div class="tbody">Memory systems tend to be local, where each item of knowledge occupies a small dedicated set of elements, as a symbol does in a database, or global, where each item is a distributed pattern of activity across a large share of the elements, as in an attractor neural network. Glocal memory holds both at once: a local key item paired with the global pattern that expresses it, each able to evoke the other. Goertzel's claim is that neither pure form suffices for general intelligence under feasible computational resources.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> Glocality is his answer to the symbolic/subsymbolic divide, and it is deliberately not a hybrid of two systems. It is one memory with two aspects, prototyped in "glocal Hopfield nets" and realised in his own architectures through ECAN, where an Atom serves as the local key and the map of importance spreading around it is the corresponding distributed pattern. It underwrites the dual network, and it explains a recurring refusal in his writing: he argues against both pure logic engines and pure neural systems rather than proposing to bolt one onto the other.</div>
+  <p class="trelated">See also <a href="#economic-attention-networks">economic attention networks</a>, <a href="#dual-network">dual network</a>, <a href="#atomspace">atomspace</a>, <a href="#patternist-philosophy-of-mind">patternist philosophy of mind</a></p>
+  <div class="chips"><span class="chip">knowledge representation</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.neucom.2009.10.033" rel="noopener noreferrer">Goertzel, Pitt, Ikle, Pennachin &amp; Rui (2010) &quot;Glocal memory: A critical design principle for artificial brains and minds.&quot; Neurocomputing 74(1-3):84-94. DOI 10.1016/j.neucom.2009.10.033</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LM">M</h2><article class="term" id="metagraph">
+  <h3 class="tterm">Metagraph
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the mathematical object the AtomSpace actually is</p>
+  <div class="tbody">A metagraph generalises a graph: an edge may join any number of nodes, may point at other edges, may carry types and weights, and may have internal structure of its own, so that whole subgraphs can serve as elements. It is the structure underlying the AtomSpace. In his 2021 theory review Goertzel records the terminological change explicitly: he had long written "hypergraphs" or "generalized hypergraphs," then decided that "metagraph" is less awkward and switched.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> He chooses the metagraph for what can be computed over it, not for expressiveness alone. His recent mathematical work defines folding and unfolding (recursion-scheme) operations over typed metagraphs and argues that logical reasoning, evolutionary program learning and attention allocation can all be cast as such operations, so making the folds efficient makes the cognitive algorithms efficient together. That is the synergy argument in mathematical form, and the reason Hyperon's core is a metagraph rewriting language rather than a graph database.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#metta">metta</a>, <a href="#atomese">atomese</a>, <a href="#patternist-philosophy-of-mind">patternist philosophy of mind</a></p>
+  <div class="chips"><span class="chip">knowledge representation</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2103.15100" rel="noopener noreferrer">Goertzel (2021) &quot;The General Theory of General Intelligence: A Pragmatic Patternist Perspective.&quot; arXiv:2103.15100</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="metta">
+  <h3 class="tterm">MeTTa
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the language a mind is meant to think in</p>
+  <div class="tbody">MeTTa, an acronym for Meta-Type-Talk, is the programming language at the core of OpenCog Hyperon. A MeTTa program is a collection of expressions held inside an Atomspace; expressions are tuples of atoms, which are themselves expressions, plain symbols, or grounded atoms wrapping data the program does not describe (a number, or a whole PyTorch model). Computation is metagraph rewriting driven by unification-based pattern matching against the space, with variables in both queries and stored expressions, and a type system at term level.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> MeTTa is intended as the language a mind thinks in, not merely the language the mind is implemented in. Because programs live in the same Atomspace as knowledge, the interpreter can rewrite the very structures it is executing, which is his route to reflective self-modification and eventually to a system improving its own codebase. He has also noted the second reading of the name: in Buddhist philosophy metta means loving-kindness, which he has suggested could be taken, impressionistically, as pointing the system toward benevolence.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#atomese">atomese</a>, <a href="#metagraph">metagraph</a>, <a href="#opencog-hyperon">opencog hyperon</a>, <a href="#distributed-atomspace">distributed atomspace</a></p>
+  <div class="chips"><span class="chip">language</span><span class="chip">hyperon era</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Goertzel et al. (2023) &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond.&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="mindagent">
+  <h3 class="tterm">MindAgent
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a cognitive process as a scheduled agent on shared memory</p>
+  <div class="tbody">A MindAgent is a cognitive process packaged as a scheduled object that acts on the shared AtomSpace, adding, modifying and removing Atoms, rather than as a module holding private memory behind an interface. In OpenCog Classic the CogServer wraps one AtomSpace together with a set of MindAgents and a scheduler that decides which of them runs and when. Reasoning, program learning and importance spreading are all invoked in this way, on the same store, with no process owning the knowledge it works on.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> The pattern is the software expression of cognitive synergy, and he narrates its history as a design choice about loop order. Webmind ran a large population of semi-autonomous agents, each performing several functions. Novamente inverted the nesting so that the system loops over cognitive processes acting on nodes and links inside a shared Atomspace, which he notes is the better fit for conventional hardware while agent-first designs suit massively parallel machines. In Hyperon the same role falls to MeTTa programs and external agents operating over shared and distributed spaces.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#economic-attention-networks">economic attention networks</a>, <a href="#cognitive-synergy">cognitive synergy</a>, <a href="#opencog-hyperon">opencog hyperon</a></p>
+  <div class="chips"><span class="chip">cognitive architecture</span><span class="chip">opencog classic</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Goertzel et al. (2023) &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond.&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="moses">
+  <h3 class="tterm">MOSES
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">program learning that models its own search space</p>
+  <div class="tbody">MOSES, Meta-Optimizing Semantic Evolutionary Search, is an evolutionary program-learning algorithm that does not mutate program trees directly. It reduces candidate programs to a normal form, builds a parameterised representation of the neighbourhood around an exemplar (a set of ordered knobs), then uses probabilistic modelling over those knobs to sample promising new programs, maintaining several such demes in parallel. It was devised by Moshe Looks in his doctoral work and adopted as the procedure-learning component of OpenCog.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> MOSES is the procedural-memory counterpart to PLN's declarative memory: the part that learns how, not that. Goertzel's chapter presents it as a component intended to be comparable, at Marr's computational level, to evolutionary mechanisms in human thought, and his interest in it is largely synergetic. MOSES stalls where the fitness landscape offers no gradient; the remedy is to expose its populations and normal forms to reasoning and pattern mining in the shared AtomSpace, so that PLN can supply structure that blind variation cannot guess.</div>
+  <p class="trelated">See also <a href="#probabilistic-logic-networks">probabilistic logic networks</a>, <a href="#cognitive-synergy">cognitive synergy</a>, <a href="#atomspace">atomspace</a>, <a href="#mindagent">mindagent</a></p>
+  <div class="chips"><span class="chip">learning</span><span class="chip">cognitive architecture</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.2991/978-94-6239-030-0_15" rel="noopener noreferrer">Goertzel, Pennachin &amp; Geisweiller (2014) &quot;Probabilistic Evolutionary Procedure Learning,&quot; ch. 15 of Engineering General Intelligence, Part 2, Atlantis Press. DOI 10.2991/978-94-6239-030-0_15</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LO">O</h2><article class="term" id="open-ended-intelligence">
+  <h3 class="tterm">Open-Ended Intelligence
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">intelligence as individuation and self-transcendence, not goal achievement</p>
+  <div class="tbody">Open-ended intelligence is David Weinbaum's concept (he publishes as Weaver, with Viktoras Veitas), developed from a Continental-philosophy and complex-systems perspective. It treats an intelligent system as a self-organizing, autopoietic process engaged in individuation, maintaining itself and its boundary, while striving for self-transcendence, becoming something beyond what it currently is. Goals arise from that process and can dissolve back into it; pursuing a reward function may occupy a system for a while, but is not what makes it intelligent.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> He adopts the idea rather than originating it, and it changed his own position. Having defined intelligence for three decades as achieving complex goals in complex environments, he reports in the Hyperon overview that Weaver's account led him to reevaluate that fixation, to become open to multiple views of general intelligence, and to accept that a crisp definition is not necessary since general intelligence may be multi-dimensional and somewhat nebulous. It also underwrites building Hyperon as a system whose goals may be reformulated by its own development.</div>
+  <p class="trelated">See also <a href="#complex-goals-in-complex-environments">complex goals in complex environments</a>, <a href="#patternist-philosophy-of-mind">patternist philosophy of mind</a>, <a href="#beneficial-general-intelligence">beneficial general intelligence</a></p>
+  <div class="chips"><span class="chip">philosophy</span><span class="chip">definition</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Goertzel et al. (2023) &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond.&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="opencog-hyperon">
+  <h3 class="tterm">OpenCog Hyperon
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the rewrite: infrastructure for AGI, not an AGI design</p>
+  <div class="tbody">OpenCog Hyperon is the current generation of his AGI framework: a largely from-the-ground-up rewrite of OpenCog built around the MeTTa language and a redesigned Atomspace metagraph, integrated with SingularityNET's decentralized infrastructure. The name continues the particle-physics joke begun by Atomspace and echoes hypergraph. The paper is precise about what it claims to be: a platform for AGI research and development on which different cognitive models can be built, rather than an implementation of one theory of mind.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> Hyperon separates two things OpenCog Classic ran together: the infrastructure (metagraph store, rewriting language, type system, distributed persistence) and the cognitive design layered on top, which he calls CogPrime and treats as Hyperon's historical default rather than its definition. It is the fourth system in a line running Webmind, Novamente, OpenCog, Hyperon, and the first in which reflective self-modification is a stated design goal, since MeTTa programs live in the same Atomspace the interpreter rewrites.</div>
+  <p class="trelated">See also <a href="#metta">metta</a>, <a href="#atomspace">atomspace</a>, <a href="#cognitive-synergy">cognitive synergy</a>, <a href="#distributed-atomspace">distributed atomspace</a>, <a href="#beneficial-general-intelligence">beneficial general intelligence</a></p>
+  <div class="chips"><span class="chip">system</span><span class="chip">hyperon era</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Goertzel et al. (2023) &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond.&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="patternist-philosophy-of-mind">
+  <h3 class="tterm">Patternist Philosophy of Mind
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a mind is the set of patterns associated with a system</p>
+  <div class="tbody">Patternism starts from a formal definition of pattern: a pair (f, x) is a pattern in y if f applied to x reproduces y, and f together with x is simpler than y by some simplicity measure. Anything that compresses something else counts. A mind, on this view, is neither a substance nor a particular program but the set of patterns associated with an intelligent system: patterns it embodies, patterns it recognises, patterns it creates. Complexity is defined in the same currency, as possession of a rich variety of patterns.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> This is the layer beneath every architecture he has built, and he treats it as engineering guidance rather than metaphysics. It fixes what an AGI has to do (find patterns in the world and in itself, then organise them into hierarchy, heterarchy and dual networks), and what it rules out (substrate-specific accounts of mind, since patterns can be carried by brains, codebases or societies alike). Note the word is not being used in the machine-learning sense: a pattern here is any compressing representation, and reflection, patterns about the system's own patterns, is held to be essential.</div>
+  <p class="trelated">See also <a href="#dual-network">dual network</a>, <a href="#complex-goals-in-complex-environments">complex goals in complex environments</a>, <a href="#cognitive-synergy">cognitive synergy</a>, <a href="#metagraph">metagraph</a></p>
+  <div class="chips"><span class="chip">philosophy</span><span class="chip">foundations</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2103.15100" rel="noopener noreferrer">Goertzel (2021) &quot;The General Theory of General Intelligence: A Pragmatic Patternist Perspective.&quot; arXiv:2103.15100</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="probabilistic-logic-networks">
+  <h3 class="tterm">Probabilistic Logic Networks
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">uncertain inference for an agent that has only its own observations</p>
+  <div class="tbody">PLN is a framework for uncertain reasoning that integrates probability theory with both term logic and predicate logic. Its inference rules operate on truth values that carry a strength together with a measure of the evidence behind it, later generalised to indefinite probabilities, intervals with an attached confidence. The system covers first-order and higher-order extensional inference, intensional inference over shared properties, and temporal and causal inference, and its semantics are experiential: logical knowledge is grounded in the observations of a particular agent.
+    <br><br>
+    <strong>In Ben Goertzel's work:</strong> PLN is the declarative-memory engine of his architectures, and its unusual features follow from cognitive synergy rather than from logic. Because it must reason over knowledge that is incomplete, noisy and sometimes contradictory, inference control (deciding which rule to try next, guided by experience and by attention) matters more than completeness. Because human concepts are held together by shared properties rather than set membership, intensional inference is built in rather than derived. In Hyperon, PLN is being rewritten as MeTTa code instead of as a separate C++ engine.</div>
+  <p class="trelated">See also <a href="#atomspace">atomspace</a>, <a href="#cognitive-synergy">cognitive synergy</a>, <a href="#moses">moses</a>, <a href="#metta">metta</a></p>
+  <div class="chips"><span class="chip">reasoning</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-0-387-76872-4" rel="noopener noreferrer">Goertzel, Ikle, Goertzel &amp; Heljakka (2009) Probabilistic Logic Networks: A Comprehensive Framework for Uncertain Inference. Springer. DOI 10.1007/978-0-387-76872-4</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

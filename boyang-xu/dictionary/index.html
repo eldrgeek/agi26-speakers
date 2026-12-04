@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boyang Xu — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Boyang Xu · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/boyang-xu/'>Boyang Xu</a> &middot; concept dictionary</p>
+    <h1>Reading Boyang Xu in the original</h1>
+    <p class="tagline">16 terms, 2 of them Xu&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LB">B</a> <a href="#LC">C</a> <a href="#LD">D</a> <a href="#LF">F</a> <a href="#LG">G</a> <a href="#LO">O</a> <a href="#LP">P</a></p>
+  </header>
+  <h2 class="tletter" id="LB">B</h2><article class="term" id="bag">
+  <h3 class="tterm">Bag
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the fixed-size container that decides what gets thought about</p>
+  <div class="tbody">A bag is the container NARS keeps its items in — concepts, tasks, belief links. Pei Wang designed it as a fixed-capacity structure that selects probabilistically: an item's priority governs how likely it is to be picked next, and when the bag overflows the lowest-priority item is dropped. The intent is that priority translates directly into access, so more valuable items are simply processed more often. The bag is where the Assumption of Insufficient Knowledge and Resources stops being a premise and becomes a data structure.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> with Tangrui Li he shows that the intent does not survive contact with the implementations. The way existing NARS systems handle priority does not reliably make priority work according to the resource-allocation principle it is there to serve. They give a mathematical model of the mapping, propose a concrete replacement bag, and compare designs under a range of task-input conditions. It is a control-layer paper rather than a logic paper — the inference rules are untouched, and what is repaired is which of them ever get run.</div>
+  <p class="trelated">See also <a href="#priority">priority</a>, <a href="#processing-frequency">processing frequency</a>, <a href="#goal-complex">goal complex</a></p>
+  <div class="chips"><span class="chip">data structure</span><span class="chip">resource allocation</span><span class="chip">NARS</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-00686-8_33" rel="noopener noreferrer">Li, Tangrui &amp; Xu, Boyang (2025) &quot;On Improving Dynamic Resource Allocation in NARS with a Novel Bag Design.&quot; Artificial General Intelligence (AGI-25), Springer LNCS, pp. 375-385. DOI 10.1007/978-3-032-00686-8_33</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LC">C</h2><article class="term" id="compositional-concept">
+  <h3 class="tterm">Compositional Concept
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">an object as its parts and where they sit relative to each other</p>
+  <div class="tbody">A compositional concept is an object represented as its parts together with the spatial relations among them, rather than as a point in a feature space. "Digit 4" is not a learned vector but a statement about which strokes appear where relative to one another, and each stroke is itself a concept composed of smaller ones. Recognition is then the accumulation of evidence for such a composition and the revision of belief in it — ordinary inference, not a separate classification step bolted on at the end.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> this is the representational commitment behind the AGI-26 paper he wrote with Bowen Xu and Pei Wang, whose opening move is that logic-based systems have traditionally been considered unsuitable for perceptual tasks. Composition built on Non-Axiomatic Logic is what lets the hierarchy be learned rather than designed: edge-like primitives at the first layer, stroke fragments composed from them at the second. It also links back to his earlier work, since a compositional concept is something a NARS can hold beliefs and goals about in the same language.</div>
+  <p class="trelated">See also <a href="#convolutional-concept-network">convolutional concept network</a>, <a href="#prototype">prototype</a></p>
+  <div class="chips"><span class="chip">knowledge representation</span><span class="chip">visual recognition</span><span class="chip">AGI-26</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-33195-3_30" rel="noopener noreferrer">Xu, Bowen, Xu, Boyang &amp; Wang, Pei (2026) &quot;Vision by Logic: A Naïve Visual Recognition Model with Non-axiomatic Logic.&quot; Artificial General Intelligence (AGI-26), Springer LNCS, ch. 30. DOI 10.1007/978-3-032-33195-3_30</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="convolutional-concept-network">
+  <h3 class="tterm">Convolutional Concept Network (CCN)
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">convolution for the sweep, logic for everything else</p>
+  <div class="tbody">The Convolutional Concept Network is the model behind the AGI-26 paper: an architecture that treats visual recognition as a process of logical inference rather than as classification. Convolution contributes only the sweep across image positions. Everything else — how a match is represented, how a match's strength is scored, how repeated matches change what the system believes — is done in Non-Axiomatic Logic, by evidence accumulation and belief revision. The representations stay interpretable at every layer instead of becoming activation vectors.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the CCN is the third of the three NARS papers his ORCID record claims, and the one that moves him from control and motivation into perception. Where his AGI-21 paper asked how a NARS decides what to want, and his AGI-25 paper asked how it spends attention, this one asks what it can see. The through-line is a refusal to bolt a statistical module onto a logical system: the demonstration is MNIST, the accuracy is deliberately unspectacular, and the claim is about the hierarchy being legible.</div>
+  <p class="trelated">See also <a href="#compositional-concept">compositional concept</a>, <a href="#prototype">prototype</a></p>
+  <div class="chips"><span class="chip">architecture</span><span class="chip">visual recognition</span><span class="chip">AGI-26</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-33195-3_30" rel="noopener noreferrer">Xu, Bowen, Xu, Boyang &amp; Wang, Pei (2026) &quot;Vision by Logic: A Naïve Visual Recognition Model with Non-axiomatic Logic.&quot; Artificial General Intelligence (AGI-26), Springer LNCS, ch. 30. DOI 10.1007/978-3-032-33195-3_30</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LD">D</h2><article class="term" id="decision-making-rule">
+  <h3 class="tterm">Decision-Making Rule
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the test a desire has to pass before the system acts</p>
+  <div class="tbody">The rule that separates a desire NARS merely holds from one it acts on: pursue the desire when its expected desirability d exceeds the desire threshold, where d is the expectation of the desire-value, d = c(f − 0.5) + 0.5. Below the threshold the desire stays latent in memory, accruing or shedding evidence. Above it the system proceeds — checking whether the goal event is already occurring, whether the goal is itself an executable operation, and only then deriving new goals from related beliefs.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the paper he wrote with Christian Hahm and Pei Wang states the rule as an algorithm, and the ordering of its checks is the substance. Before acting, the system asks whether the corresponding negative goal is more desirable than the goal itself, and stops if it is — inhibition. That step is what lets a NARS car derive both "⇑brake!" and "¬⇑drive!" when a pedestrian appears, so two goals given as compatible ("drive forward", "don't hit pedestrians") are settled at the instant they collide rather than by a ranking fixed in advance.</div>
+  <p class="trelated">See also <a href="#desire-value">desire value</a>, <a href="#desire-threshold">desire threshold</a>, <a href="#operation">operation</a>, <a href="#positive-and-negative-goal">positive and negative goal</a></p>
+  <div class="chips"><span class="chip">control mechanism</span><span class="chip">decision making</span><span class="chip">motivation</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="derived-goal">
+  <h3 class="tterm">Derived Goal
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a goal the system produced itself, and does not treat as a subgoal</p>
+  <div class="tbody">A goal in NARS has one of two origins. An input goal arrives from outside through an input channel; a derived goal is produced internally by backward inference from an existing goal and a belief. The derivation mirrors forward inference exactly: the backward rule derives G′ from G and belief B precisely when the forward rule would derive the judgment satisfying G from the judgment satisfying G′ and B. Since NARS also reasons by induction, abduction and analogy, a derived goal is often an educated guess rather than a deduction.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the paper's sharpest design claim is that a derived goal is <em>not</em> managed as a subgoal. It goes into the task buffer to compete with every other goal on its own merits, with only a limited record kept of where it came from. The reasoning is that under insufficient knowledge the parent goal may have other solution paths, the belief used may be wrong, and the derived goal may prove useful for something else entirely. Treating it as a subgoal ties its worth to a parent that may not need it.</div>
+  <p class="trelated">See also <a href="#goal">goal</a>, <a href="#functional-autonomy-of-motives">functional autonomy of motives</a>, <a href="#goal-complex">goal complex</a>, <a href="#desire-value">desire value</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">motivation</span><span class="chip">inference</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="desire-table">
+  <h3 class="tterm">Desire Table
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">where a concept keeps what the system wants of it</p>
+  <div class="tbody">Every concept in NARS memory holds a belief table of accumulated judgments; it also holds a desire table of accumulated goals. When a goal is first selected for processing, its content is revised into the desire table of the concept its statement names, keeping the system's assessment of that event's desirability up to date. Once integrated it stops being a task waiting in a buffer and becomes a <em>desire</em> — the same content, now resident in memory and reachable by ordinary inference.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the table is what makes motivation cumulative rather than assigned. The same goal derived many times over from different beliefs deposits its evidence in one place, so a goal usually has to be re-derived repeatedly before its desirability is strong enough to act on; evidence against it lands in the same table and pulls the other way. The paper leans on this to argue that a NARS's goals drift over a long lifetime, until it may no longer want what it was originally given.</div>
+  <p class="trelated">See also <a href="#desire-value">desire value</a>, <a href="#goal">goal</a>, <a href="#derived-goal">derived goal</a></p>
+  <div class="chips"><span class="chip">memory</span><span class="chip">motivation</span><span class="chip">control mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="desire-threshold">
+  <h3 class="tterm">Desire Threshold
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a single number standing in for how cautious the system is</p>
+  <div class="tbody">The desire threshold Td is the level a desire's expected desirability must exceed before NARS will act on it. Formally it is a number in [0, 1]; substantively the paper calls it a personality parameter, representing the system's cautiousness. A high threshold produces a system that needs strong, repeatedly accumulated evidence before it does anything at all; a low one produces an impulsive system. In current implementations it is a constant, and the paper flags that it could be made context-dependent instead.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the threshold is what divides an active goal from a latent one, which is how the paper maps NARS onto Belief-Desire-Intention vocabulary: desires above it behave like BDI intentions, desires below it like BDI desires. He and his co-authors use the mapping to mark a difference as much as a resemblance — BDI systems tend to assume goals are static in meaning and orderable by priority, whereas here the line is crossed by evidence that accumulates and can just as well be withdrawn.</div>
+  <p class="trelated">See also <a href="#decision-making-rule">decision making rule</a>, <a href="#desire-value">desire value</a>, <a href="#goal-complex">goal complex</a></p>
+  <div class="chips"><span class="chip">parameter</span><span class="chip">decision making</span><span class="chip">motivation</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="desire-value">
+  <h3 class="tterm">Desire-Value
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">wanting, measured with the same instrument as believing</p>
+  <div class="tbody">A desire-value is the truth-value of a judgment that is never actually asserted. Pei Wang defines it that way: a goal "S!⟨f, c⟩" is equivalent to the judgment that event S implies D, the system's overall desired state, with truth-value ⟨f, c⟩. Frequency then measures how desirable the event is; confidence measures how much evidence the system has for that assessment. Wanting becomes the same kind of quantity as believing, and inherits the same revision machinery.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the AGI-21 paper is where the equivalence is written out and made load-bearing. Because desire is evidential, goals can be revised, can conflict without either being discarded, and can be compared on a single expectation, d = c(f − 0.5) + 0.5, against a threshold. A goal's desirability is therefore not a number stamped on it at creation but a running summary that new experience raises or lowers — which is what lets the paper argue that motivation in NARS is acquired rather than configured.</div>
+  <p class="trelated">See also <a href="#goal">goal</a>, <a href="#desire-table">desire table</a>, <a href="#decision-making-rule">decision making rule</a>, <a href="#positive-and-negative-goal">positive and negative goal</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">motivation</span><span class="chip">truth-value</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LF">F</h2><article class="term" id="functional-autonomy-of-motives">
+  <h3 class="tterm">Functional Autonomy of Motives
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">a means that outlives the end it was a means to</p>
+  <div class="tbody">A term from personality psychology: a motive that first arose in the service of another motive can become independent of it and persist after the original is gone. What began as a means becomes an end in itself, valued on its own account. The paper imports the phenomenon directly rather than analogically — a goal NARS derived in order to achieve something else may, if achieving it tends to bring favourable outcomes, come to be worth pursuing regardless of the goal it came from.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> this is the justification offered for the paper's most consequential decision, treating derived goals as independent instead of as nodes in a subgoal tree. It is why the system keeps only a limited record of a goal's origin, and why derived goals are dropped into the task buffer to compete with everything else. It is also what licenses the paper's claim that a system may, across a long life, acquire an entirely new set of goals and stop wanting what it was first given.</div>
+  <p class="trelated">See also <a href="#derived-goal">derived goal</a>, <a href="#goal-complex">goal complex</a>, <a href="#goal">goal</a></p>
+  <div class="chips"><span class="chip">psychology</span><span class="chip">motivation</span><span class="chip">design principle</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LG">G</h2><article class="term" id="goal">
+  <h3 class="tterm">Goal
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a sentence type, not a special kind of object</p>
+  <div class="tbody">In Pei Wang's NARS a goal is one of three sentence types — judgment, question, goal — written "S!⟨f, c⟩": a statement, an exclamation mark, and a desire-value. It says the system wants event S to occur, or to be prevented, in the present moment. Because it is a sentence rather than a dedicated data structure, it is handled by the same inference rules and the same control mechanism as everything else, and it lives inside the same concepts as the beliefs about it.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> his first NARS paper, written with Christian Hahm and Pei Wang, is about what follows from that uniformity. Goals may be input or derived, transient or lifelong, actively pursued or latently held; the system explores many solution paths at once instead of planning one; and there are few restrictions on a goal's content or usefulness because the logic imposes none. The paper's keyword line is a deliberate spread of near-synonyms — motivation, task, aim, objective, drive, intention, desire, target — marking how much work the word is being asked to do.</div>
+  <p class="trelated">See also <a href="#desire-value">desire value</a>, <a href="#derived-goal">derived goal</a>, <a href="#desire-table">desire table</a>, <a href="#operation">operation</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">motivation</span><span class="chip">NARS</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="goal-complex">
+  <h3 class="tterm">Goal Complex
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">everything the system wants at once, conflicts included</p>
+  <div class="tbody">The goal complex is everything a NARS wants at a given moment, taken together. It is not a plan and not a hierarchy: it can be disjointed, holding goals with nothing to do with each other, and it can be internally conflicting, holding goals whose achievement makes others harder or impossible. It changes across the system's lifetime as experience accumulates, and managing it is a distinct problem from achieving any single goal inside it.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the paper argues the complex has to be managed holistically and in real time rather than resolved in advance. Goals generally cannot be ranked by objective importance — the assumption most goal-driven architectures rest on — because relevance is contextual: a robot's goal of finding a power outlet matters only when its battery is low. Conflicts therefore surface at the moment of collision and are settled by the ordinary decision rule, with every goal getting a chance at each working cycle through a probabilistic priority queue.</div>
+  <p class="trelated">See also <a href="#goal">goal</a>, <a href="#derived-goal">derived goal</a>, <a href="#priority">priority</a>, <a href="#functional-autonomy-of-motives">functional autonomy of motives</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">motivation</span><span class="chip">AGI theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LO">O</h2><article class="term" id="operation">
+  <h3 class="tterm">Operation
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the statement the system can execute instead of merely believing</p>
+  <div class="tbody">An operation is something NARS can perform rather than only reason about, written with an up-arrow: "⇑walk", "⇑brake", "⇑press". Operations are where inference turns into behaviour. Pei Wang's design puts them inside the logic rather than beside it, so procedural knowledge takes the form of ordinary predictive beliefs — "(condition, ⇑op) ⇒/ effect" — and an operation can be the content of a goal, a belief, or a question like anything else.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the AGI-21 algorithm makes the operation test an explicit step, after the check that the goal event is not already occurring and before the fallback to deriving new goals: if the goal's statement is an operation, execute it now. Operations are also the currency in which conflict is expressed — the pedestrian case is resolved not by choosing between two abstract goals but by deriving "⇑brake!" alongside the negated "¬⇑drive!", so one operation is encouraged while the other is suppressed. Behaviour is a residue of inference, not a separate action-selection module.</div>
+  <p class="trelated">See also <a href="#goal">goal</a>, <a href="#decision-making-rule">decision making rule</a>, <a href="#positive-and-negative-goal">positive and negative goal</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">procedural knowledge</span><span class="chip">NARS</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="positive-and-negative-goal">
+  <h3 class="tterm">Positive and Negative Goal
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">wanting the door open, or wanting it not closed</p>
+  <div class="tbody">A positive goal is an event S carrying high desirability — the system wants to make S true in the present moment. A negative goal is a negated event ¬S carrying high desirability — the system wants to make S false. "Open the door" can be written either way: as wanting the door open, or as wanting it not closed. The paper notes positive goals are preferred, being syntactically simpler, and pairs the distinction with MicroPsi's appetitive and aversive motives.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> the distinction earns its keep in the decision procedure, not the notation. Before pursuing a desire, the system looks up the corresponding negative goal and stops if that turns out to be the more desirable of the two. This is what allows contradictory motivations to coexist in memory and be settled only at the point of action. (Bowen Xu's later anti-goal work — a different researcher in the same group, and his AGI-26 co-author — argues that this same notation conflates pursuing ¬S with avoiding S, and gives avoidance a separate form.)</div>
+  <p class="trelated">See also <a href="#goal">goal</a>, <a href="#desire-value">desire value</a>, <a href="#decision-making-rule">decision making rule</a>, <a href="#operation">operation</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">motivation</span><span class="chip">notation</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/Goal_Generation_and_Management_in_NARS.pdf" rel="noopener noreferrer">Hahm, Christian, Xu, Boyang &amp; Wang, Pei (2021) &quot;Goal Generation and Management in NARS.&quot; Artificial General Intelligence (AGI-21), Springer LNAI. DOI 10.1007/978-3-030-93758-4_11</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="priority">
+  <h3 class="tterm">Priority
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the number that is supposed to buy attention</p>
+  <div class="tbody">Priority is the selection component of Pei Wang's budget: every item in NARS memory — task, concept, belief link — carries a priority value representing its urgency relative to others of its kind. High-priority items tend to be chosen for processing in a given working cycle; the lowest-priority items are pruned when a container overflows. Priority decays as an item is used and can be raised again, so attention is continuously redistributed rather than fixed.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> with Tangrui Li he takes the conceptual design at its word and asks whether implementations honour it. Their answer is that they do not: how often a task is actually processed does not reliably rise with its priority, and the ordering can invert outright. Since priority is the only lever NARS has for spending finite time, a container that mistranslates it silently breaks the resource-allocation principle it exists to serve — and does so in a way no single inference step would ever reveal.</div>
+  <p class="trelated">See also <a href="#bag">bag</a>, <a href="#processing-frequency">processing frequency</a>, <a href="#goal-complex">goal complex</a></p>
+  <div class="chips"><span class="chip">control mechanism</span><span class="chip">resource allocation</span><span class="chip">NARS</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-00686-8_33" rel="noopener noreferrer">Li, Tangrui &amp; Xu, Boyang (2025) &quot;On Improving Dynamic Resource Allocation in NARS with a Novel Bag Design.&quot; Artificial General Intelligence (AGI-25), Springer LNCS, pp. 375-385. DOI 10.1007/978-3-032-00686-8_33</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="processing-frequency">
+  <h3 class="tterm">Processing Frequency
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">how often a task is actually worked on, as against how often it should be</p>
+  <div class="tbody">Processing frequency is how often a task actually gets selected and worked on over a run. It is a measured quantity, distinct from priority, which is the number attached to the task saying how often it ought to be selected. In a correctly behaving resource allocator the two move together and approximately linearly, so that raising a task's priority raises its share of attention proportionately. The gap between them is a property of the selection structure, not of the logic running above it.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> making the gap measurable is the contribution of his AGI-25 paper with Tangrui Li. They document two failures precisely — high-priority tasks processed less often than low-priority ones, and a priority-to-frequency relation that is not approximately linearly increasing — then model the mapping mathematically, propose a concrete bag design, and compare implementations under varying task-input conditions. The reported result is that the new design makes priority behave as the conceptual design intended in most cases.</div>
+  <p class="trelated">See also <a href="#bag">bag</a>, <a href="#priority">priority</a></p>
+  <div class="chips"><span class="chip">measurement</span><span class="chip">resource allocation</span><span class="chip">NARS</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-00686-8_33" rel="noopener noreferrer">Li, Tangrui &amp; Xu, Boyang (2025) &quot;On Improving Dynamic Resource Allocation in NARS with a Novel Bag Design.&quot; Artificial General Intelligence (AGI-25), Springer LNCS, pp. 375-385. DOI 10.1007/978-3-032-00686-8_33</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="prototype">
+  <h3 class="tterm">Prototype
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a learned pattern you can actually look at</p>
+  <div class="tbody">A prototype in the Convolutional Concept Network is a stored, interpretable pattern that local image patches are matched against — an edge, a corner, later a stroke fragment. It is not a filter whose weights only a training run can account for: each prototype is a concept, so what it responds to can be read off and drawn. Higher layers do not learn fresh prototypes from raw pixels but compose lower-layer ones, with the spatial relation between them stated explicitly rather than absorbed into the weights.
+    <br><br>
+    <strong>In Boyang Xu's work:</strong> prototypes are where the AGI-26 paper's interpretability claim actually cashes out. Because matching is inference and a match's strength is a truth-value, evidence for a prototype accumulates and belief in it is revised in the ordinary NAL way, so no stage of the pipeline is opaque. The released artefacts bear this out directly: the model's own training snapshots show layer-1 concepts emerging as edge-like patterns and layer-2 concepts as stroke fragments, a hierarchy that was learned and can be inspected.</div>
+  <p class="trelated">See also <a href="#convolutional-concept-network">convolutional concept network</a>, <a href="#compositional-concept">compositional concept</a></p>
+  <div class="chips"><span class="chip">visual recognition</span><span class="chip">interpretability</span><span class="chip">AGI-26</span></div>
+  <p class="tprov"><a class="tsource" href="https://github.com/bowen-xu/logical-visual-recognition" rel="noopener noreferrer">Xu, Bowen, Xu, Boyang &amp; Wang, Pei (2026) &quot;Vision by Logic: A Naïve Visual Recognition Model with Non-axiomatic Logic.&quot; AGI-26, Springer LNCS, ch. 30, DOI 10.1007/978-3-032-33195-3_30 — with the accompanying code and released visualisations at github.com/bowen-xu/logical-visual-recognition.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

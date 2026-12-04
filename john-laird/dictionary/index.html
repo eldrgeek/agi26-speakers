@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Laird — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">John Laird · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/john-laird/'>John Laird</a> &middot; concept dictionary</p>
+    <h1>Reading John Laird in the original</h1>
+    <p class="tagline">18 terms, 11 of them Laird&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LC">C</a> <a href="#LD">D</a> <a href="#LE">E</a> <a href="#LI">I</a> <a href="#LM">M</a> <a href="#LO">O</a> <a href="#LP">P</a> <a href="#LS">S</a> <a href="#LU">U</a></p>
+  </header>
+  <h2 class="tletter" id="LC">C</h2><article class="term" id="chunking">
+  <h3 class="tterm">Chunking
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">compiling deliberate problem solving into a single rule</p>
+  <div class="tbody">Chunking is Soar's learning mechanism. Whenever reasoning inside a substate produces a result, the architecture back-traces the rule firings that produced it, works out which structures outside the substate had to be present for that result to arise, and compiles them into a new rule: those structures become its conditions, the result becomes its action. The next time the same situation occurs the rule fires immediately and no substate is needed. Deliberate, sequential problem solving is converted into a parallel rule firing.
+    <br><br>
+    <strong>In Laird's work:</strong> the name comes from Rosenbloom and Newell's model of practice; what Laird, Rosenbloom and Newell did in 1986 was generalise it into the sole learning mechanism of a general architecture — automatic, always on, invoked by results rather than requested. Its scope is set by impasses, not by the mechanism: because impasses arise for operator proposal, evaluation and application alike, chunking learns elaboration rules, proposal rules, search-control heuristics and operator implementations, including models of the agent's own actions. It requires deterministic substate decisions, which is why Soar does not chunk over numeric preferences.</div>
+  <p class="trelated">See also <a href="#impasse">impasse</a>, <a href="#substate">substate</a>, <a href="#production-memory">production memory</a>, <a href="#universal-subgoaling">universal subgoaling</a>, <a href="#operator">operator</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">learning</span><span class="chip">mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/BF00116249" rel="noopener noreferrer">Laird, J.E., Rosenbloom, P.S. &amp; Newell, A. (1986) &quot;Chunking in Soar: The anatomy of a general learning mechanism.&quot; Machine Learning 1(1):11-46. DOI 10.1007/BF00116249</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="cognitive-architecture">
+  <h3 class="tterm">Cognitive Architecture
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the fixed machinery that stays the same across every task</p>
+  <div class="tbody">A cognitive architecture is the task-independent infrastructure that learns, encodes and applies an agent's knowledge to produce behaviour. It is not an algorithm for a particular problem but the fixed structure inside which any problem can be posed: the memories, the cycle that decides what to do next, the learning mechanisms, the interfaces to perception and action. Everything an agent knows about chess, or a kitchen, is content that rides on top. Because the structure is fixed, an architecture is a theory of intelligence written as running software.
+    <br><br>
+    <strong>In Laird's work:</strong> he states the design tension plainly — enough structure for coherent, purposeful behaviour, enough flexibility that an agent can adapt by learning to its own tasks and environment. Soar is his attempt at Newell's unified theory of cognition, and he evaluates it accordingly: not by benchmark scores but by scoring it capability by capability against Newell's "constraints that shape mind", publishing the partials and the noes as the research agenda. The founding bet is that there are sufficient regularities above the neural level, so representations are symbol structures with numeric metadata biasing retrieval and learning.</div>
+  <p class="trelated">See also <a href="#common-model-of-cognition">common model of cognition</a>, <a href="#production-memory">production memory</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#chunking">chunking</a>, <a href="#operator">operator</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">framing</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2205.03854" rel="noopener noreferrer">Laird, J.E. (2022) &quot;Introduction to Soar.&quot; arXiv:2205.03854 [cs.AI], 8 May 2022</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="cognitive-design-pattern">
+  <h3 class="tterm">Cognitive Design Pattern
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the solutions that architectures keep independently rediscovering</p>
+  <div class="tbody">A cognitive design pattern is a process, function, representation or memory that recurs across independently developed intelligent architectures — the cognitive counterpart of a software design pattern. It names a solution abstractly, without committing to an algorithm or an implementation. The catalogue includes observe-decide-act, three-stage memory commitment, hierarchical decomposition, short-term context memory, ahistorical (semantic) memory, historical (episodic) memory and procedural memory. Soar, ACT-R and the belief-desire-intention family each instantiate the same patterns with different mechanisms, which is what makes the pattern a unit of comparison across traditions.
+    <br><br>
+    <strong>In Laird's work:</strong> with Wray and Kirk he turns the catalogue into a diagnostic aimed at LLM agents. The argument: more than a hundred architectures, drawn from disparate intellectual traditions, converged on the same short list, and that convergence is evidence the patterns are necessary — or at least important — for generality. Patterns missing from today's agentic LLM systems therefore mark predicted gaps rather than stylistic choices. It is his current bridge from classical architecture to foundation-model agents, and notably not an argument that those agents should be rebuilt as Soar.</div>
+  <p class="trelated">See also <a href="#cognitive-architecture">cognitive architecture</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#episodic-memory">episodic memory</a>, <a href="#semantic-memory">semantic memory</a>, <a href="#production-memory">production memory</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">LLM agents</span><span class="chip">comparative</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2505.07087" rel="noopener noreferrer">Wray, R.E., Kirk, J.R. &amp; Laird, J.E. (2025) &quot;Applying Cognitive Design Patterns to General LLM Agents.&quot; arXiv:2505.07087 [cs.AI]</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="common-model-of-cognition">
+  <h3 class="tterm">Common Model of Cognition
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the consensus architecture three research communities already share</p>
+  <div class="tbody">The Common Model of Cognition is an abstract statement of the structure and processing a cognitive architecture for a human-like mind requires — assembled from where existing architectures already agree, rather than proposed as a new architecture. Its components are perception and motor modules, a working memory that serves as the buffer between everything else, declarative long-term memory (semantic and episodic), and procedural long-term memory. Its heart is a cognitive cycle in which procedural memory selects a single deliberate act, roughly 50 ms in human terms, creating a serial bottleneck amid parallel module processing.
+    <br><br>
+    <strong>In Laird's work:</strong> he published it with Lebiere and Rosenbloom in 2017 as the "Standard Model of the Mind", synthesised from ACT-R, Sigma and Soar on top of a consensus first sketched at a 2013 AAAI symposium; "Common Model of Cognition" is the name that stuck, and it now anchors work well outside architecture — including connectome analyses testing the model against human fMRI data. Its value depends on it not being an architecture: it is a reference point against which a researcher states precisely where their system departs. Its gaps set the agenda, and metacognition is the gap he is now filling.</div>
+  <p class="trelated">See also <a href="#cognitive-architecture">cognitive architecture</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#production-memory">production memory</a>, <a href="#semantic-memory">semantic memory</a>, <a href="#episodic-memory">episodic memory</a>, <a href="#metacognition">metacognition</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">consensus model</span></div>
+  <p class="tprov"><a class="tsource" href="https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2744" rel="noopener noreferrer">Laird, J.E., Lebiere, C. &amp; Rosenbloom, P.S. (2017) &quot;A Standard Model of the Mind: Toward a Common Computational Framework across Artificial Intelligence, Cognitive Science, Neuroscience, and Robotics.&quot; AI Magazine 38(4):13-26. DOI 10.1609/aimag.v38i4.2744</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LD">D</h2><article class="term" id="decision-cycle">
+  <h3 class="tterm">Decision Cycle
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">elaborate to quiescence, then commit to one operator</p>
+  <div class="tbody">The decision cycle is Soar's unit of deliberation. Input arrives and updates the perceptual buffers; then rules fire in parallel to elaborate the situation, propose operators and evaluate them, adding preferences, and keep firing and retracting until nothing more matches — quiescence. A fixed decision procedure then reads preference memory and selects exactly one operator. Application rules fire to carry it out, output goes to the motor system, and the cycle repeats. All behaviour, internal and external alike, is a sequence of these cycles.
+    <br><br>
+    <strong>In Laird's work:</strong> the design puts control at the level of problem solving rather than at the level of rules. Soar has no conflict resolution, so every matching rule fires and contributes what it knows; disagreement is settled afterwards by the decision procedure over preferences. The parallel elaboration phase is where knowledge is brought to bear, the serial selection is where the agent commits — and that seriality, Laird argues, is what makes coherent thought possible amid rampant parallelism. He maps the cycle to Newell's ~100 ms deliberate-act band, with module processing below and substate reasoning above.</div>
+  <p class="trelated">See also <a href="#operator">operator</a>, <a href="#preference">preference</a>, <a href="#impasse">impasse</a>, <a href="#production-memory">production memory</a>, <a href="#common-model-of-cognition">common model of cognition</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2205.03854" rel="noopener noreferrer">Laird, J.E. (2022) &quot;Introduction to Soar.&quot; arXiv:2205.03854 [cs.AI], sections 2.1-2.4</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LE">E</h2><article class="term" id="episodic-memory">
+  <h3 class="tterm">Episodic Memory
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">an automatic snapshot of working memory, taken every decision</p>
+  <div class="tbody">Episodic memory stores what an agent has experienced, as opposed to what it knows. In Soar an episode is a snapshot of the top state, recorded automatically at the end of every decision cycle, so the agent accumulates a temporally ordered record of its own situation without ever deciding to remember. Retrieval is by cue: procedural knowledge writes a partial description of a state into the episodic buffer, the best match — biased toward recency — is reconstructed there, and neighbouring episodes can then be walked forward or backward to replay an experience.
+    <br><br>
+    <strong>In Laird's work:</strong> he takes Tulving's psychological distinction and makes it architectural — a module with its own storage and retrieval, not a convention about how to encode knowledge. His defence is that episodic memory earns its place despite having no generalisation mechanism at all: it gives virtual sensing of objects no longer in view, action models learned from remembered operator effects, retrospective analysis that yields one-shot evaluation knowledge, and prospective memory that fires an intention at the right future moment. In the metacognition work it becomes the agent's source of historical self-knowledge.</div>
+  <p class="trelated">See also <a href="#semantic-memory">semantic memory</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#substate">substate</a>, <a href="#metacognition">metacognition</a>, <a href="#operator">operator</a></p>
+  <div class="chips"><span class="chip">memory</span><span class="chip">mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.cogsys.2011.10.002" rel="noopener noreferrer">Nuxoll, A.M. &amp; Laird, J.E. (2012) &quot;Enhancing intelligent agents with episodic memory.&quot; Cognitive Systems Research 17-18:34-48. DOI 10.1016/j.cogsys.2011.10.002</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LI">I</h2><article class="term" id="impasse">
+  <h3 class="tterm">Impasse
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the architecture noticing that knowledge has run out</p>
+  <div class="tbody">An impasse is what happens when Soar's decision procedure cannot proceed because the available preferences are insufficient or in conflict. Three kinds are detected, matching the three ways knowledge can fail. A state no-change impasse means nothing proposed an operator. An operator tie or conflict means several were proposed and the evaluations do not settle the choice. An operator no-change means the same operator stayed selected across cycles because nothing knows how to apply it. Impasses are not errors; they are the architecture's signal that more reasoning is required.
+    <br><br>
+    <strong>In Laird's work:</strong> this is Soar's defining move, and his phrase for it is "going meta". Where other systems make a random choice or halt, Soar automatically creates a substate in which the missing knowledge can be sought by any means available — planning, memory retrieval, mental imagery, asking a person. Because all goals arise from impasses, none has to be posted deliberately and no separate metaprocessing module is needed; reflection is the same machinery running one level down. Resolution is equally automatic: the substate ends the instant a decision becomes possible again.</div>
+  <p class="trelated">See also <a href="#substate">substate</a>, <a href="#universal-subgoaling">universal subgoaling</a>, <a href="#chunking">chunking</a>, <a href="#preference">preference</a>, <a href="#operator">operator</a>, <a href="#decision-cycle">decision cycle</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/0004-3702(87)90050-6" rel="noopener noreferrer">Laird, J.E., Newell, A. &amp; Rosenbloom, P.S. (1987) &quot;Soar: An architecture for general intelligence.&quot; Artificial Intelligence 33(1):1-64. DOI 10.1016/0004-3702(87)90050-6</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="interactive-task-learning">
+  <h3 class="tterm">Interactive Task Learning
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">an agent learning what the task is, from a person, in real time</p>
+  <div class="tbody">Interactive task learning is the problem of an agent acquiring the definition of a genuinely new task through natural interaction with a human — language, gesture, demonstration, correction — rather than through programming. The distinction that carries the weight is between learning to perform a known task better and learning what the task even is: its goals, its concepts, its legal actions, its termination conditions. The agent must convert externally supplied descriptions into internal representations, integrate them with what it already knows, and then perform as efficiently as if it had been preprogrammed.
+    <br><br>
+    <strong>In Laird's work:</strong> he convened the multi-institution 2017 paper that named ITL and set out its desiderata, and it is where Soar meets robots and human instructors. His emphasis falls on efficiency and generality rather than accuracy: each interaction is a "golden nugget" that must be learned from immediately, because the binding constraint is a human instructor's patience, not data volume — one-shot, not thousands of trials. Since the agent learns tasks from scratch, its machinery for interpreting instructions has to be task-independent, which makes ITL a test of the architecture rather than of any learning algorithm.</div>
+  <p class="trelated">See also <a href="#semantic-memory">semantic memory</a>, <a href="#chunking">chunking</a>, <a href="#cognitive-architecture">cognitive architecture</a>, <a href="#operator">operator</a>, <a href="#episodic-memory">episodic memory</a></p>
+  <div class="chips"><span class="chip">research programme</span><span class="chip">learning</span></div>
+  <p class="tprov"><a class="tsource" href="https://raw.githubusercontent.com/SoarGroup/website-downloads/main/pubs/Laird_et_al_InteractiveTaskLearning_IEEE_IntelligentSystems_2017.pdf" rel="noopener noreferrer">Laird, J.E., Gluck, K., Anderson, J., Forbus, K.D., Jenkins, O.C. et al. (2017) &quot;Interactive Task Learning.&quot; IEEE Intelligent Systems 32(4):6-21. DOI 10.1109/MIS.2017.3121552</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LM">M</h2><article class="term" id="metacognition">
+  <h3 class="tterm">Metacognition
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">reasoning about your own reasoning, with no extra module for it</p>
+  <div class="tbody">Metacognition is reasoning about all aspects of one's own cognition — its reasoning, its learning and memory, its perception and action. Laird separates it from the narrower metareasoning: reasoning specifically about what happens inside the reasoning cycle. That covers introspective monitoring, recovering from reasoning failure, deliberating over a decision, predictive and hypothetical simulation, retrospective analysis of past behaviour, strategy selection and self-explanation. The Common Model of Cognition as published in 2017 contains none of it; its cycle covers routine performance and learning only.
+    <br><br>
+    <strong>In Laird's work:</strong> his AGI-26 paper with Lebiere, Rosenbloom and Stocco argues the extension needs no new module. Their central claim, in the paper's own words, is that metacognition "requires no dedicated metacognitive reasoning modules": it reuses the model's existing capabilities, adding only explicit working-memory representations of the agent's cognitive state, capabilities and processes, plus episodic memory for historical self-knowledge. This is Soar's position generalised — impasses and substates already give a representation independent of the task state, and chunking already compiles metareasoning back down into ordinary reasoning.</div>
+  <p class="trelated">See also <a href="#common-model-of-cognition">common model of cognition</a>, <a href="#impasse">impasse</a>, <a href="#substate">substate</a>, <a href="#episodic-memory">episodic memory</a>, <a href="#decision-cycle">decision cycle</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">current work</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-33195-3_1" rel="noopener noreferrer">Laird, J.E., Lebiere, C., Rosenbloom, P.S. &amp; Stocco, A. (2026) &quot;Unified, Comprehensive Metacognition within the Common Model of Cognition.&quot; Artificial General Intelligence (AGI 2026), LNCS, ch. 1, pp. 1-15. DOI 10.1007/978-3-032-33195-3_1</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LO">O</h2><article class="term" id="operator">
+  <h3 class="tterm">Operator
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the unit of deliberate action — proposed, evaluated, applied</p>
+  <div class="tbody">An operator is the thing a Soar agent decides to do. It can be external — move forward, unstack a block — or entirely internal: add two numbers, rotate an image, cue a memory retrieval. Knowledge about an operator is deliberately split across three kinds of rule: proposal rules test whether it is relevant to the situation and create it, evaluation rules say how it stands against its competitors, application rules carry it out once it has been chosen. Exactly one operator is selected per decision cycle.
+    <br><br>
+    <strong>In Laird's work:</strong> he contrasts this with ordinary rule-based systems, where the cycle is match, resolve conflicts, fire — and a single rule both decides and acts. Splitting decision from action is what makes operators objects the agent can reason <em>about</em>: a proposed operator is represented explicitly in working memory alongside its acceptable preference, so a substate can compare candidates, simulate their outcomes, or plan over them. Abstract operators such as <em>fetch</em> need no predeclared decomposition — selecting one with no implementation rules simply raises an impasse, and the hierarchy is assembled at run time from whatever knowledge is available.</div>
+  <p class="trelated">See also <a href="#problem-space">problem space</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#preference">preference</a>, <a href="#impasse">impasse</a>, <a href="#chunking">chunking</a>, <a href="#substate">substate</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2205.03854" rel="noopener noreferrer">Laird, J.E. (2022) &quot;Introduction to Soar.&quot; arXiv:2205.03854 [cs.AI], section 2</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="preference">
+  <h3 class="tterm">Preference
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">knowledge about a choice, stated so independent rules may disagree</p>
+  <div class="tbody">A preference is Soar's one special-purpose data structure: a statement, created by a rule, about whether an object should be selected. Three primitive notions underlie them — acceptability (this is a candidate at all), rejection (do not choose this), and desirability (this is better than, worse than, or indifferent to that). The 1987 scheme spells them out as seven values: acceptable, reject, best, better, indifferent, worse, worst. Acceptance and rejection fix the candidate set; desirability preferences partially order it. Modern Soar adds numeric preferences carrying expected reward.
+    <br><br>
+    <strong>In Laird's work:</strong> preferences exist because the elaboration phase has no conflict resolution. Every matching rule fires, each an independent source of knowledge, and there is no joint constraint on what they assert — so their outputs can only be conjoined. Laird, Newell and Rosenbloom accept the consequences rather than legislate them away: an object can be both acceptable and rejected (rejection wins by eliminating it), and both better and worse than another, so the desirability order is transitive but neither irreflexive nor antisymmetric. This is what makes search control genuinely additive — and when preferences do not settle the choice, an impasse follows.</div>
+  <p class="trelated">See also <a href="#decision-cycle">decision cycle</a>, <a href="#operator">operator</a>, <a href="#impasse">impasse</a>, <a href="#production-memory">production memory</a>, <a href="#universal-weak-method">universal weak method</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">formal machinery</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/0004-3702(87)90050-6" rel="noopener noreferrer">Laird, J.E., Newell, A. &amp; Rosenbloom, P.S. (1987) &quot;Soar: An architecture for general intelligence.&quot; Artificial Intelligence 33(1):1-64, section 2.3.2. DOI 10.1016/0004-3702(87)90050-6</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="problem-space">
+  <h3 class="tterm">Problem Space
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">every goal recast as a search for a desired state</p>
+  <div class="tbody">A problem space is a set of states together with operators that transform one state into another. To formulate a task in a problem space is to cast it as finding a desired state from an initial one by applying operators — so every task takes the form of heuristic search. Routine behaviour is not a different kind of activity under this scheme: it is search in which the available knowledge is complete enough to determine the correct operator at every step, so no searching is visible from outside.
+    <br><br>
+    <strong>In Laird's work:</strong> the Problem Space Hypothesis is Newell's (1980), and the 1987 Soar paper lists it among the eleven hypotheses the architecture embodies — problem spaces as the fundamental organisational unit of all goal-directed behaviour. Laird, Newell and Rosenbloom push it past normal practice, which reserved problem spaces for genuine problem solving and wrote routine operators as Lisp code; in Soar a complex operator is itself implemented by a problem space, so behaviour becomes a tree of goals and spaces. Rosenbloom shares this vocabulary from the same joint work; the emphasis here is Laird's architectural one.</div>
+  <p class="trelated">See also <a href="#operator">operator</a>, <a href="#universal-weak-method">universal weak method</a>, <a href="#impasse">impasse</a>, <a href="#universal-subgoaling">universal subgoaling</a>, <a href="#decision-cycle">decision cycle</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">framing</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/0004-3702(87)90050-6" rel="noopener noreferrer">Laird, J.E., Newell, A. &amp; Rosenbloom, P.S. (1987) &quot;Soar: An architecture for general intelligence.&quot; Artificial Intelligence 33(1):1-64, section 1.1. DOI 10.1016/0004-3702(87)90050-6</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="production-memory">
+  <h3 class="tterm">Production Memory
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">one long-term memory, made only of rules</p>
+  <div class="tbody">Production memory is Soar's long-term store of rules — condition-action pairs matched against working memory, firing in parallel with no conflict resolution beyond the requirement that an instantiation fires once. In the original architecture it was the only long-term memory there was: procedural and declarative knowledge alike lived in it, and a rule firing was the sole route by which anything reached working memory. Rules add structure during elaboration, and their additions retract when the match that produced them stops holding.
+    <br><br>
+    <strong>In Laird's work:</strong> the Production-System Hypothesis — that productions are the right organisation for all long-term knowledge — is one of the eleven Soar rests on, and the 1987 paper notes that other systems took productions this far only as pure performance systems, never testing them under learning. Modern Soar renames the module procedural memory and has dropped the exclusivity claim: semantic and episodic memory were added because match cost grows sharply with working-memory size, so long-term declarative content had to move out and be retrieved by cue instead. Chunking remains the only mechanism that writes new rules.</div>
+  <p class="trelated">See also <a href="#decision-cycle">decision cycle</a>, <a href="#chunking">chunking</a>, <a href="#semantic-memory">semantic memory</a>, <a href="#episodic-memory">episodic memory</a>, <a href="#preference">preference</a>, <a href="#operator">operator</a></p>
+  <div class="chips"><span class="chip">memory</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/0004-3702(87)90050-6" rel="noopener noreferrer">Laird, J.E., Newell, A. &amp; Rosenbloom, P.S. (1987) &quot;Soar: An architecture for general intelligence.&quot; Artificial Intelligence 33(1):1-64, sections 1.3 and 2.3. DOI 10.1016/0004-3702(87)90050-6</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LS">S</h2><article class="term" id="semantic-memory">
+  <h3 class="tterm">Semantic Memory
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">facts, retrieved by partial cue and biased by activation</p>
+  <div class="tbody">Semantic memory holds what an agent knows independently of when it learned it: general world knowledge, plus specifics about its environment, its own capabilities and its long-term goals. Concepts are stored as symbolic graph structures — the same representation working memory uses. Retrieval is deliberate rather than automatic: procedural knowledge writes a cue into the semantic buffer, a partial specification such as "a room with a trash can in it", and the concept that best matches is retrieved whole into that buffer, where rules can test it and let it influence behaviour.
+    <br><br>
+    <strong>In Laird's work:</strong> his reason for separating semantic memory from production memory is a cost argument rather than a philosophical one — rule matching degrades badly as working memory grows, so long-term knowledge has to live outside it. Best match is settled by base-level activation (recency and frequency, borrowed from ACT-R) combined with spreading activation from what is currently in working memory, so "bank" retrieves the financial or the riverside sense according to context. Soar has no automatic semantic learning mechanism; an agent stores deliberately, which is how instructed task knowledge is kept.</div>
+  <p class="trelated">See also <a href="#episodic-memory">episodic memory</a>, <a href="#production-memory">production memory</a>, <a href="#operator">operator</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#interactive-task-learning">interactive task learning</a></p>
+  <div class="chips"><span class="chip">memory</span><span class="chip">mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2205.03854" rel="noopener noreferrer">Laird, J.E. (2022) &quot;Introduction to Soar.&quot; arXiv:2205.03854 [cs.AI], section 6</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="spatial-visual-system">
+  <h3 class="tterm">Spatial-Visual System (SVS)
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the non-symbolic side of the mind, and the interface to it</p>
+  <div class="tbody">SVS is Soar's module for modality-specific, non-symbolic representation, sitting between symbolic working memory and perception, motor control and long-term modality-specific memories. It holds depictive two-dimensional images and three-dimensional scene graphs with metric spatial information. Information flows both ways. Bottom-up, an agent issues operators that install <em>filters</em>, which extract symbols and relations from the scene — this object is a box, that one is to the left of it. Top-down, the agent projects hypothetical structures into SVS and rotates, scales or moves them.
+    <br><br>
+    <strong>In Laird's work:</strong> Soar is a symbolic architecture, and SVS is his answer to what symbols abstract away. The argument is functional rather than phenomenological: some reasoning is simply cheaper in a spatial representation — simulating a vehicle's path to detect a collision before committing to the motion, or keeping track of an object the robot's own arm has just occluded. He deliberately keeps the two representations separate rather than unifying them in one memory, paying the cost of an interface in exchange for specialised processing on each side; the symbolic level only ever sees what a filter extracted.</div>
+  <p class="trelated">See also <a href="#cognitive-architecture">cognitive architecture</a>, <a href="#operator">operator</a>, <a href="#production-memory">production memory</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#substate">substate</a></p>
+  <div class="chips"><span class="chip">module</span><span class="chip">representation</span></div>
+  <p class="tprov"><a class="tsource" href="https://raw.githubusercontent.com/SoarGroup/website-downloads/main/pubs/Lathrop_Wintermute_Laird_2011-ExploringSVS.pdf" rel="noopener noreferrer">Lathrop, S.D., Wintermute, S. &amp; Laird, J.E. (2011) &quot;Exploring the Functional Advantages of Spatial and Visual Cognition From an Architectural Perspective.&quot; Topics in Cognitive Science 3(4):796-818. DOI 10.1111/j.1756-8765.2010.01130.x</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="substate">
+  <h3 class="tterm">Substate
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a fresh state in which the missing knowledge can be worked out</p>
+  <div class="tbody">When an impasse arises, Soar automatically creates a new state in working memory — a substate — linked to the state that could not proceed, which becomes its superstate. The substate has its own preference memory and selects and applies its own operators, while seeing everything in the superstate through the link, so it can reason about the stuck decision without disturbing it. Further impasses inside it create further substates, producing a stack. Whatever it writes back into a superstate counts as a result; when the impasse clears, everything else is discarded.
+    <br><br>
+    <strong>In Laird's work:</strong> Laird prefers "substate" to the older "subgoal" on the grounds that it is technically more correct — goal information is only a subset of what a state holds. The substate is where Soar's reflection lives: look-ahead planning, retrospective analysis and reasoning about other agents all run as ordinary operator selection one level down, which is why the architecture needs no separate metareasoning module. Substates get no perceptual or motor buffers of their own, so all contact with the world routes through the top state, and the decision cycle stays live across the whole stack — an agent deep in reflection stays reactive.</div>
+  <p class="trelated">See also <a href="#impasse">impasse</a>, <a href="#universal-subgoaling">universal subgoaling</a>, <a href="#chunking">chunking</a>, <a href="#operator">operator</a>, <a href="#metacognition">metacognition</a>, <a href="#decision-cycle">decision cycle</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2205.03854" rel="noopener noreferrer">Laird, J.E. (2022) &quot;Introduction to Soar.&quot; arXiv:2205.03854 [cs.AI], section 3</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LU">U</h2><article class="term" id="universal-subgoaling">
+  <h3 class="tterm">Universal Subgoaling
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">any decision can become an object of goal-directed attention</p>
+  <div class="tbody">Universal subgoaling is the property that a subgoal can be set up for <em>any</em> decision the system cannot immediately make: which operator to choose, how to apply one, how to evaluate a result, how to satisfy an unmet precondition, which problem space to enter. Nothing is sealed off as a fixed body of knowledge — there is no built-in evaluation function or selection routine the system cannot open up and reason about. Because subgoals can arise inside subgoals, the system can reflect on its own problem solving to arbitrary depth.
+    <br><br>
+    <strong>In Laird's work:</strong> this is his doctoral contribution, published with Rosenbloom and Newell in the 1986 volume that pairs it with chunking — two halves of one claim, since chunking learns precisely from what subgoaling opens up. Soar makes subgoaling automatic as well as universal: goals are never posted deliberately, they arise from architecturally detected impasses and terminate the moment the impasse clears. The 1987 paper accordingly lists universal subgoaling and automatic subgoaling as two separate hypotheses. Rosenbloom's own dictionary covers the chunking half of the same book.</div>
+  <p class="trelated">See also <a href="#impasse">impasse</a>, <a href="#substate">substate</a>, <a href="#chunking">chunking</a>, <a href="#problem-space">problem space</a>, <a href="#operator">operator</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">founding claim</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-1-4613-2277-1" rel="noopener noreferrer">Laird, J.E., Rosenbloom, P.S. &amp; Newell, A. (1986) &quot;Universal Subgoaling and Chunking: The Automatic Generation and Learning of Goal Hierarchies.&quot; Kluwer International Series in Engineering and Computer Science. DOI 10.1007/978-1-4613-2277-1</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="universal-weak-method">
+  <h3 class="tterm">Universal Weak Method
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">search strategies as behaviour that emerges, not code that is stored</p>
+  <div class="tbody">The weak methods are the general, knowledge-poor search strategies of classical AI: depth-first search, hill climbing, means-ends analysis, alpha-beta. In most systems each is a stored procedure that is selected and then run. The universal weak method is the claim that they need not be stored at all. Given only the relevant knowledge about a task, a system whose behaviour is problem-space search under additive control knowledge will simply behave according to the corresponding method, with none of them written down anywhere.
+    <br><br>
+    <strong>In Laird's work:</strong> the early Soar systems were where this was demonstrated method by method, and the 1987 paper raises it to the <em>weak-method emergence hypothesis</em> — which the authors identify as the one hypothesis on their list unique to Soar. The mechanics are the preference scheme. Hill climbing needs only a way of comparing states plus rules preferring operators that produce better ones; that there are operators at all, and that one must be selected, is already implicit in the problem space, so no program synthesis is required. The payoff is for learning: chunking can only compile behaviour some method actually generated.</div>
+  <p class="trelated">See also <a href="#problem-space">problem space</a>, <a href="#preference">preference</a>, <a href="#operator">operator</a>, <a href="#decision-cycle">decision cycle</a>, <a href="#chunking">chunking</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">founding claim</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/0004-3702(87)90050-6" rel="noopener noreferrer">Laird, J.E., Newell, A. &amp; Rosenbloom, P.S. (1987) &quot;Soar: An architecture for general intelligence.&quot; Artificial Intelligence 33(1):1-64, section 3.2. DOI 10.1016/0004-3702(87)90050-6</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

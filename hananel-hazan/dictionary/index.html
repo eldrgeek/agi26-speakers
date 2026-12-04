@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hananel Hazan — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Hananel Hazan · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/hananel-hazan/'>Hananel Hazan</a> &middot; concept dictionary</p>
+    <h1>Reading Hananel Hazan in the original</h1>
+    <p class="tagline">18 terms, 5 of them Hazan&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LA">A</a> <a href="#LB">B</a> <a href="#LC">C</a> <a href="#LD">D</a> <a href="#LF">F</a> <a href="#LL">L</a> <a href="#LM">M</a> <a href="#LN">N</a> <a href="#LR">R</a> <a href="#LS">S</a> <a href="#LW">W</a></p>
+  </header>
+  <h2 class="tletter" id="LA">A</h2><article class="term" id="ann-to-snn-conversion">
+  <h3 class="tterm">ANN-to-SNN Conversion
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">taking a trained conventional network and rebuilding it out of spikes</p>
+  <div class="tbody">Conversion sidesteps the hard problem of training spiking networks directly. Train a conventional network with backpropagation, then map its units onto spiking neurons whose firing rates approximate the original activations; ReLU units convert particularly cleanly. The converted network runs on spiking or neuromorphic substrate without the accuracy loss that training from scratch with local rules usually costs — the deep-learning pipeline does the learning, the spiking substrate does the inference.
+    <br><br>
+    <strong>In Hazan's work:</strong> Earlier conversion results covered supervised image classifiers; Hazan and Patel extend them to Q-learning policies, converting a full-scale Deep Q-Network trained on Atari Breakout and supplying a proof of principle for the conversion. The finding they press is not parity but improvement: the spiking version is measurably more robust to occluded and degraded input than the network it came from. That reframes spikes as a robustness mechanism rather than an efficiency compromise — the same argument he makes about topology in reservoirs, transplanted into deep reinforcement learning.</div>
+  <p class="trelated">See also <a href="#spiking-neural-network">spiking neural network</a>, <a href="#bindsnet">bindsnet</a>, <a href="#spike-timing-dependent-plasticity">spike timing dependent plasticity</a></p>
+  <div class="chips"><span class="chip">method</span><span class="chip">reinforcement learning</span><span class="chip">robustness</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.neunet.2019.08.009" rel="noopener noreferrer">Patel, Hazan, Saunders, Siegelmann &amp; Kozma (2019) &quot;Improved robustness of reinforcement learning policies upon conversion to spiking neuronal network platforms applied to Atari Breakout game.&quot; Neural Networks 120:108-115. DOI 10.1016/j.neunet.2019.08.009</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LB">B</h2><article class="term" id="basal-cognition">
+  <h3 class="tterm">Basal Cognition
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">learning and memory in systems with no brain to put them in</p>
+  <div class="tbody">Basal cognition studies the cognitive-looking capacities — habituation, sensitization, associative conditioning, memory — in systems far below the complexity of a brain: single cells, molecular networks, tissues, plants. The test is behavioural rather than architectural. If a system's response to a repeated stimulus shrinks it has habituated; if it grows it has sensitized; and those verdicts hold regardless of what physical machinery is doing the work, which is what makes the assays portable to unfamiliar substrates.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan pushes the frame in a direction the field mostly has not: upward, above the organism, and toward memory with no explicit memory medium at all. With Samanta and Levin he takes a plain predator-prey model — no cells, no molecules, only coupled equations — sweeps more than 220,000 parameter combinations, and finds habituation, sensitization and a form of discrete number learning in the recovery times, scale-invariantly. The conclusion is deliberately deflationary about substrate: the propensity to learn, they write, "arises from mathematics, not depending on the details of physics or biology."</div>
+  <p class="trelated">See also <a href="#diverse-intelligence">diverse intelligence</a>, <a href="#non-neuronal-computation">non neuronal computation</a>, <a href="#bioelectric-circuit">bioelectric circuit</a>, <a href="#weightless-spiking-neural-network">weightless spiking neural network</a></p>
+  <div class="chips"><span class="chip">Levin lab overlap</span><span class="chip">core concept</span><span class="chip">learning</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2605.30109" rel="noopener noreferrer">Samanta, Hazan &amp; Levin (2026) &quot;Training Ecosystems: A Computational Approach to Uncovering Learning Behavior in Unconventional Contexts.&quot; arXiv:2605.30109</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="bindsnet">
+  <h3 class="tterm">BindsNET
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">his spiking-network simulator, built on PyTorch and pointed at machine learning</p>
+  <div class="tbody">BindsNET is an open-source Python package for building and simulating spiking neural networks. It is written on top of PyTorch, so spiking simulations inherit fast CPU and GPU tensor computation and the surrounding deep-learning tooling, and it ships an interface to the OpenAI Gym so spiking networks can be trained and evaluated on reinforcement-learning problems. Hazan started it at the BINDS lab at UMass Amherst and remains its lead maintainer; it is his most-cited work.
+    <br><br>
+    <strong>In Hazan's work:</strong> BindsNET is his position on spiking networks turned into an artifact. The established simulators optimise for biological detail and layered software abstraction; Hazan's stated target is rapid prototyping and application to machine-learning problems, with concise syntax and enough speed for large networks — naming the machine-learning orientation in the title is the argument. Much of his later spiking work is built in it, from the lattice-map networks to the policy conversions to the weightless delay networks, which makes the library simultaneously his headline paper and his infrastructure bet.</div>
+  <p class="trelated">See also <a href="#spiking-neural-network">spiking neural network</a>, <a href="#spike-timing-dependent-plasticity">spike timing dependent plasticity</a>, <a href="#lattice-map-spiking-neural-network">lattice map spiking neural network</a>, <a href="#ann-to-snn-conversion">ann to snn conversion</a></p>
+  <div class="chips"><span class="chip">software</span><span class="chip">spiking networks</span><span class="chip">coined</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.3389/fninf.2018.00089" rel="noopener noreferrer">Hazan, Saunders, Khan, Patel, Sanghavi, Siegelmann &amp; Kozma (2018) &quot;BindsNET: A Machine Learning-Oriented Spiking Neural Networks Library in Python.&quot; Frontiers in Neuroinformatics 12:89. DOI 10.3389/fninf.2018.00089</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="bioelectric-circuit">
+  <h3 class="tterm">Bioelectric Circuit
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the pattern of resting voltages across a tissue, treated as a programmable circuit</p>
+  <div class="tbody">Cells hold a resting voltage across their membranes, set by the ion channels they express, and neighbouring cells couple electrically through gap junctions. The spatial pattern of those voltages across a tissue is not a by-product: it acts as an instructive prepattern regulating embryonic and regenerative morphogenesis, and its disruption is implicated in cancer. Change the pattern — with channel-targeting drugs, channel misexpression, or optogenetics — and downstream growth and form change with it.
+    <br><br>
+    <strong>In Hazan's work:</strong> The vocabulary is shared with the Levin lab; Hazan's contribution is the search problem rather than the biology. Given a set of channels expressed on a tissue, nobody can predict which large-scale pattern will emerge from symmetry breaking or how it will move under an intervention. He asks whether a heuristic search algorithm can explore that space by tuning the parameters of simulated cells, and reports the result without varnish: bioelectrical space is not easy to search, yet it does contain parameter sets encoding rich patterning behaviours. Proof of principle for machine-learning tools that find circuits with desired properties.</div>
+  <p class="trelated">See also <a href="#non-neuronal-computation">non neuronal computation</a>, <a href="#basal-cognition">basal cognition</a>, <a href="#diverse-intelligence">diverse intelligence</a>, <a href="#diffusion-evolution">diffusion evolution</a></p>
+  <div class="chips"><span class="chip">Levin lab overlap</span><span class="chip">morphogenesis</span><span class="chip">biological computation</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1089/bioe.2022.0033" rel="noopener noreferrer">Hazan &amp; Levin (2022) &quot;Exploring the Behavior of Bioelectric Circuits Using Evolution Heuristic Search.&quot; Bioelectricity 4(4):207-227. DOI 10.1089/bioe.2022.0033</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LC">C</h2><article class="term" id="closed-loop-experiment-manager">
+  <h3 class="tterm">Closed Loop Experiment Manager
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">CLEM — cheap open hardware that lets a computer argue with a living neuronal culture in real time</p>
+  <div class="tbody">A closed-loop electrophysiology rig records from many electrodes in a living neuronal preparation, analyses the incoming activity as it arrives, and feeds stimulation back fast enough to influence what happens next. That loop converts passive observation into an experiment about causation, and it is what neuro-prosthetic and optogenetic work requires. CLEM is Hazan and Ziv's open, inexpensive implementation of one, designed to be assembled and maintained by a lab rather than bought as a closed commercial instrument.
+    <br><br>
+    <strong>In Hazan's work:</strong> CLEM is where his machine learning meets wetware. Built during his Technion postdoc in the Network Biology Research Laboratories, it let him classify the real-time activity of cultured cortical networks and act on that classification inside the culture's own timescale. Two of his commitments are visible in it: that the interesting object is a system you can interact with rather than only record from, and that scientific tooling should be cheap, open and long-lived in the face of changing computing environments — the same case he later makes for BindsNET in software.</div>
+  <p class="trelated">See also <a href="#non-neuronal-computation">non neuronal computation</a>, <a href="#spiking-neural-network">spiking neural network</a>, <a href="#basal-cognition">basal cognition</a></p>
+  <div class="chips"><span class="chip">coined</span><span class="chip">instrumentation</span><span class="chip">electrophysiology</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.3389/fnins.2017.00579" rel="noopener noreferrer">Hazan &amp; Ziv (2017) &quot;Closed Loop Experiment Manager (CLEM) — An Open and Inexpensive Solution for Multichannel Electrophysiological Recordings and Closed Loop Experiments.&quot; Frontiers in Neuroscience 11:579. DOI 10.3389/fnins.2017.00579</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LD">D</h2><article class="term" id="differentiating-neuron">
+  <h3 class="tterm">Differentiating Neuron
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a unit that fires on change rather than on accumulated input</p>
+  <div class="tbody">Standard artificial and spiking units integrate: their output depends on accumulated internal state, so sustaining an output means sustaining a current. A differentiating neuron computes its output from the derivative of its internal state instead — it responds while the input is changing and goes quiet when the input holds steady. Wire a few into a ring and the ring oscillates unprompted; couple many rings into a lattice and the oscillators synchronise locally, in the manner of the Kuramoto model of coupled oscillators.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan's group treats differentiating neurons as a candidate reservoir substrate that does not need a steady current to stay alive, which is the energy case for them. Earlier work on such units was confined to hand-designed circuits of fewer than a hundred neurons; the contribution here is showing that large lattices behave coherently — correlated domains grow over time, out-of-phase regions separate at thin boundaries — and then reading MNIST off those transients at accuracy comparable to conventional reservoirs. Substrate first, task second, as usual with him.</div>
+  <p class="trelated">See also <a href="#reservoir-computing">reservoir computing</a>, <a href="#small-world-topology">small world topology</a>, <a href="#spiking-neural-network">spiking neural network</a>, <a href="#non-neuronal-computation">non neuronal computation</a></p>
+  <div class="chips"><span class="chip">neuron model</span><span class="chip">reservoir computing</span><span class="chip">energy efficiency</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2506.07253" rel="noopener noreferrer">DelMastro, Karuvally, Hazan, Siegelmann &amp; Rietman (2025) &quot;Transient Dynamics in Lattices of Differentiating Ring Oscillators.&quot; arXiv:2506.07253</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="diffusion-evolution">
+  <h3 class="tterm">Diffusion Evolution
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the claim that a diffusion model is already an evolutionary algorithm</p>
+  <div class="tbody">Diffusion models generate by learning to reverse a noising process, denoising a random sample step by step into a plausible one. Zhang, Hartl, Hazan and Levin argue this is not merely analogous to evolution but structurally identical: treat evolution as a denoising process and reversed evolution as diffusion, and the mathematics of a diffusion model is already performing selection, mutation and reproductive isolation. Diffusion Evolution is the optimiser that falls out of the equivalence — an evolutionary algorithm that refines candidate solutions by iterative denoising.
+    <br><br>
+    <strong>In Hazan's work:</strong> The move is characteristic of him: notice that two fields have been describing the same process under different names, then take the transfer in both directions. Practically, Diffusion Evolution holds on to multiple optima instead of collapsing onto one, which matters for a lab interested in populations rather than a single best answer, and Latent Space Diffusion Evolution cuts the step count in high-dimensional parameter spaces. Conceptually it files a generative-AI method and a biological process under one description — the same manoeuvre his non-neuronal computation work makes about substrates.</div>
+  <p class="trelated">See also <a href="#diverse-intelligence">diverse intelligence</a>, <a href="#bioelectric-circuit">bioelectric circuit</a>, <a href="#basal-cognition">basal cognition</a></p>
+  <div class="chips"><span class="chip">coined</span><span class="chip">machine learning</span><span class="chip">evolution</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2410.02543" rel="noopener noreferrer">Zhang, Hartl, Hazan &amp; Levin (2025) &quot;Diffusion Models are Evolutionary Algorithms.&quot; ICLR 2025 conference paper; arXiv:2410.02543</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="diverse-intelligence">
+  <h3 class="tterm">Diverse Intelligence
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the research programme that refuses to reserve cognition for brains</p>
+  <div class="tbody">Diverse intelligence is the study of problem-solving, goal-directedness and learning wherever they occur — in cells, tissues, swarms, ecosystems, synthetic organisms and machines — rather than only in the animals that resemble us. It is a comparative programme more than a theory: the same behavioural assays are pointed at unfamiliar systems, and whatever passes is admitted to the category. It carries the working assumption that the same competencies are implemented over and over in unrelated substrates.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan's angle on the shared Allen Discovery Center vocabulary is a computer scientist's. Where Levin frames diverse intelligence around the scaling of goals and the size of a system's cognitive light cone, Hazan asks what minimal dynamics suffice for a given competency and then hunts for the cheapest system that has them. He takes the field as having established learning below the organism level — single cells, molecular networks — and identifies the gap above it, at the level of ecological interaction, as the one he works in. The overlap with Levin is real; the insistence on minimal sufficient dynamics is his.</div>
+  <p class="trelated">See also <a href="#basal-cognition">basal cognition</a>, <a href="#non-neuronal-computation">non neuronal computation</a>, <a href="#bioelectric-circuit">bioelectric circuit</a>, <a href="#diffusion-evolution">diffusion evolution</a></p>
+  <div class="chips"><span class="chip">Levin lab overlap</span><span class="chip">framing</span><span class="chip">cognition</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.48550/arXiv.2605.30109" rel="noopener noreferrer">Samanta, Hazan &amp; Levin (2026) &quot;Training Ecosystems: A Computational Approach to Uncovering Learning Behavior in Unconventional Contexts.&quot; arXiv preprint, DOI 10.48550/arXiv.2605.30109</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LF">F</h2><article class="term" id="fading-memory">
+  <h3 class="tterm">Fading Memory
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the property that lets a pond of ripples compute on time</p>
+  <div class="tbody">A recurrent network has fading memory when its present state depends strongly on recent input, weakly on older input, and not at all on the distant past. The trace of a stimulus persists for a while and then dies away. This is what allows an untrained reservoir to act as a memory: a readout inspecting the network state at one instant can recover a signal that arrived milliseconds earlier, together with the order and relative timing of a sequence, without anything having been explicitly stored.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan calls it the "persistence of the trace" and credits the phrase "fading memory" to Maass; his 2012 paper glosses it as the property that "allows one to recognize at a temporal distance the signal that was sent to the liquid." He uses it to mark what an LSM is not: information lives in the ongoing activity pattern of all the neurons, not in an attractor the network settles into. That framing sets up his robustness argument — a memory carried by distributed transients ought to survive losing some of its carriers, and in a randomly wired liquid it does not.</div>
+  <p class="trelated">See also <a href="#liquid-state-machine">liquid state machine</a>, <a href="#reservoir-computing">reservoir computing</a>, <a href="#small-world-topology">small world topology</a>, <a href="#weightless-spiking-neural-network">weightless spiking neural network</a></p>
+  <div class="chips"><span class="chip">reservoir computing</span><span class="chip">temporal dynamics</span><span class="chip">borrowed term</span></div>
+  <p class="tprov"><a class="tsource" href="https://cs.haifa.ac.il/~manevitz/Publication/HazanManevitz.pdf" rel="noopener noreferrer">Hazan &amp; Manevitz (2012) &quot;Topological constraints and robustness in liquid state machines.&quot; Expert Systems with Applications 39(2):1597-1606 (author full text). DOI 10.1016/j.eswa.2011.06.052</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LL">L</h2><article class="term" id="lattice-map-spiking-neural-network">
+  <h3 class="tterm">Lattice Map Spiking Neural Network
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a self-organising map made out of spiking neurons (LM-SNN)</p>
+  <div class="tbody">An LM-SNN arranges spiking neurons on a lattice and trains them with STDP under inhibition whose strength grows with the distance between neurons. The result is a spiking version of a Kohonen self-organising map: neurons compete winner-take-all for each input, but near neighbours are punished less, so they end up learning similar filters and the learned features come out arranged smoothly across the grid instead of scattered arbitrarily through the population.
+    <br><br>
+    <strong>In Hazan's work:</strong> The distinctive engineering is the inhibition schedule. Strong global inhibition gives each neuron a clean unique filter but spends capacity on frequent patterns; weak inhibition gives topography but blurry filters. Hazan's two-level inhibition trains at a low level for a fixed fraction of the run then switches to a high level, removing the need to recompute inhibitory strengths continuously. Labels are attached only after unsupervised training and read out by population-level confidence ratings and n-gram-style spike-motif voting — evaluation rules he insists should themselves stay biologically plausible.</div>
+  <p class="trelated">See also <a href="#spike-timing-dependent-plasticity">spike timing dependent plasticity</a>, <a href="#spiking-neural-network">spiking neural network</a>, <a href="#bindsnet">bindsnet</a></p>
+  <div class="chips"><span class="chip">coined</span><span class="chip">unsupervised learning</span><span class="chip">spiking networks</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/s10472-019-09665-3" rel="noopener noreferrer">Hazan, Saunders, Sanghavi, Siegelmann &amp; Kozma (2019) &quot;Lattice map spiking neural networks (LM-SNNs) for clustering and classifying image data.&quot; Annals of Mathematics and Artificial Intelligence 88(11-12):1237-1260. DOI 10.1007/s10472-019-09665-3</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="liquid-state-machine">
+  <h3 class="tterm">Liquid State Machine
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a recurrent tangle of spiking neurons used as a computing medium, not as a trained model</p>
+  <div class="tbody">A liquid state machine computes with time. A pool of spiking neurons wired recurrently — the "liquid" — is never trained; input arrives as a stimulus and the pool's spatiotemporal activity carries the recent history of that input the way ripples carry the record of rocks thrown into a pond. A simple classifier, called a detector or readout, is then trained on a snapshot of that activity. Because only the readout learns, one liquid can serve many tasks, and intrinsically temporal data can be classified directly instead of being flattened into static feature vectors.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan treats the LSM as both an engineering device and a claim about brains, and he tests the claim adversarially. His result with Manevitz is negative first: LSMs as normally defined — random connectivity, or random biased toward nearby neighbours — are so vulnerable to the loss of their own components that they cannot serve as a natural model of brain function. That stands deliberately against Maass, who showed robustness to noise in the input. Hazan's criterion is robustness to damage inside the model, not outside it, and what restores it is topology.</div>
+  <p class="trelated">See also <a href="#fading-memory">fading memory</a>, <a href="#small-world-topology">small world topology</a>, <a href="#reservoir-computing">reservoir computing</a>, <a href="#spiking-neural-network">spiking neural network</a>, <a href="#memristor-liquid-state-machine">memristor liquid state machine</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">reservoir computing</span><span class="chip">spiking networks</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.eswa.2011.06.052" rel="noopener noreferrer">Hazan &amp; Manevitz (2012) &quot;Topological constraints and robustness in liquid state machines.&quot; Expert Systems with Applications 39(2):1597-1606. DOI 10.1016/j.eswa.2011.06.052</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LM">M</h2><article class="term" id="memristor-liquid-state-machine">
+  <h3 class="tterm">Memristor Liquid State Machine
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a reservoir built from analog devices instead of simulated neurons</p>
+  <div class="tbody">A memristor is a two-terminal device whose resistance depends on the history of current through it, which makes an array of them a natural analog stand-in for synapses. Building a liquid state machine on memristor circuitry means the reservoir's dynamics are physical rather than simulated and the readout weights are conductances. The live design question is where training happens: ex situ, offline in simulation and then programmed into the hardware, or in situ, on the chip itself while it runs.
+    <br><br>
+    <strong>In Hazan's work:</strong> This is the hardware end of his reservoir programme, pursued with Taha's group at Dayton. The earlier paper works out circuit optimisations for efficient ex-situ training of a robust memristor LSM; the 2024 paper supplies an in-situ training method so the device can learn without a simulator in the loop. Both inherit the concern that runs through all his LSM work: device variability and component failure are the normal condition, so a reservoir has to be robust to its own imperfect parts, not merely to noisy input.</div>
+  <p class="trelated">See also <a href="#liquid-state-machine">liquid state machine</a>, <a href="#reservoir-computing">reservoir computing</a>, <a href="#non-neuronal-computation">non neuronal computation</a>, <a href="#differentiating-neuron">differentiating neuron</a></p>
+  <div class="chips"><span class="chip">hardware</span><span class="chip">unconventional substrate</span><span class="chip">reservoir computing</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1109/TNANO.2024.3381008" rel="noopener noreferrer">Henderson, Yakopcic, Merkel, Hazan, Harbour &amp; Taha (2024) &quot;Memristor Based Liquid State Machine With Method for In-Situ Training.&quot; IEEE Transactions on Nanotechnology 23:376-385. DOI 10.1109/TNANO.2024.3381008</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LN">N</h2><article class="term" id="non-neuronal-computation">
+  <h3 class="tterm">Non-Neuronal Computation
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">computation and learning in cells and tissues that are not neurons</p>
+  <div class="tbody">Non-neuronal computation is the study of information processing carried out by biological material that has no nervous system — single cells, gene-regulatory and signalling networks, epithelial sheets, whole tissues. The claim is not metaphorical: such systems hold state, respond to context, and change their response with experience, which are the operations a computer scientist recognises as computing. The hard part is identifying which physical variables carry the computation when there are no synapses to point at.
+    <br><br>
+    <strong>In Hazan's work:</strong> This is how Hazan names his own field — his site lists "Neuronal and Non-Neuronal Computation" among his research interests, and his Levin-lab role is described as exploring the computational abilities of non-neuronal cells. Method matters to him as much as the claim: he writes that he uses "a reductional simulation to demonstrate their computational characteristics," building a minimal model that exhibits the property and arguing back to the biology from there. It is the instinct behind his reservoir work — take the substrate as given, ask what it can be made to compute — moved from silicon to cells.</div>
+  <p class="trelated">See also <a href="#basal-cognition">basal cognition</a>, <a href="#bioelectric-circuit">bioelectric circuit</a>, <a href="#diverse-intelligence">diverse intelligence</a>, <a href="#closed-loop-experiment-manager">closed loop experiment manager</a>, <a href="#memristor-liquid-state-machine">memristor liquid state machine</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">unconventional substrate</span><span class="chip">biological computation</span></div>
+  <p class="tprov"><a class="tsource" href="https://hananel.hazan.org.il/" rel="noopener noreferrer">Hazan, &quot;Welcome&quot; and &quot;About me,&quot; personal site (hananel.hazan.org.il), listing &quot;Neuronal and Non-Neuronal Computation&quot; among his research interests; Research Scientist, Allen Discovery Center at Tufts University</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LR">R</h2><article class="term" id="reservoir-computing">
+  <h3 class="tterm">Reservoir Computing
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">borrow the dynamics of a complex system; train only the last layer</p>
+  <div class="tbody">Reservoir computing is the umbrella over liquid state machines and echo state networks: use the rich repertoire of a complex dynamical system for function approximation, and train only a simple, usually linear, readout on top of it. The reservoir itself stays fixed. What matters is whether its dynamics push different inputs onto different trajectories and hold the difference long enough to be read off — separation and memory, bought from physics rather than from gradient descent.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan's use of the frame is deliberately substrate-agnostic. His reservoirs have been pools of leaky integrate-and-fire neurons, memristor crossbars, and lattices of coupled ring oscillators built from differentiating neurons; the recurring question is which physical medium can be made to hold a usable transient. In the 2025 paper he also states the working regime explicitly — best performance at intermediate neural entropy and input sensitivity, consistent with the edge-of-chaos hypothesis — and frames the whole approach as an energy argument against power-hungry trained networks.</div>
+  <p class="trelated">See also <a href="#liquid-state-machine">liquid state machine</a>, <a href="#small-world-topology">small world topology</a>, <a href="#differentiating-neuron">differentiating neuron</a>, <a href="#memristor-liquid-state-machine">memristor liquid state machine</a>, <a href="#fading-memory">fading memory</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">machine learning</span><span class="chip">substrate</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.3390/analytics4040028" rel="noopener noreferrer">Yeung, DelMastro, Karuvally, Siegelmann, Rietman &amp; Hazan (2025) &quot;Reservoir Computation with Networks of Differentiating Neuron Ring Oscillators.&quot; Analytics 4(4):28. DOI 10.3390/analytics4040028 (preprint arXiv:2507.21377)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LS">S</h2><article class="term" id="small-world-topology">
+  <h3 class="tterm">Small-World Topology
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the wiring constraint that lets a reservoir survive its own damage</p>
+  <div class="tbody">A small-world network combines dense local clustering with a few long-range shortcuts, so any two nodes sit a short path apart while most connections stay local; hub-dominated architectures are a close relative. Neural connectomes have repeatedly been argued to have this character, which is why the constraint shows up in models that want to claim biological plausibility rather than mere convenience. In a reservoir, topology is not a detail — it is the thing that determines how activity propagates and how failures spread.
+    <br><br>
+    <strong>In Hazan's work:</strong> For Hazan the small-world assumption is not decoration but a repair for a specific failure. Randomly connected liquids degrade catastrophically when neurons or synapses are removed, because recurrence feeds the damage back on itself. Imposing hub or small-world constraints on the same reservoir restores graceful degradation, so the network keeps classifying after losing parts of itself. He treats that as the decisive test: a model offered as brain-like must tolerate losing components, and the fix is structural — not the learning rule, not the neuron model, but the wiring.</div>
+  <p class="trelated">See also <a href="#liquid-state-machine">liquid state machine</a>, <a href="#reservoir-computing">reservoir computing</a>, <a href="#fading-memory">fading memory</a>, <a href="#differentiating-neuron">differentiating neuron</a></p>
+  <div class="chips"><span class="chip">network topology</span><span class="chip">robustness</span><span class="chip">reservoir computing</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-642-16773-7_21" rel="noopener noreferrer">Manevitz &amp; Hazan (2010) &quot;Stability and Topology in Reservoir Computing.&quot; MICAI 2010, Lecture Notes in Computer Science, pp. 245-256. DOI 10.1007/978-3-642-16773-7_21</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="spike-timing-dependent-plasticity">
+  <h3 class="tterm">Spike-Timing-Dependent Plasticity
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">a local learning rule keyed to the order of two spikes</p>
+  <div class="tbody">STDP adjusts a synapse according to the relative timing of the pre- and post-synaptic spikes: fire just before the target and the connection strengthens, fire just after and it weakens. It is Hebb's rule made temporal. Crucially it is local — each synapse needs only the two spike traces at its own ends — and unsupervised, requiring no error signal propagated backwards through the network, which is what makes it attractive both as biology and as something implementable in hardware.
+    <br><br>
+    <strong>In Hazan's work:</strong> STDP is Hazan's standing answer to "how does this learn without backpropagation." He frames it explicitly as a trade: unsupervised local rules give up classification accuracy and get back the distributed, hardware-friendly properties deep learning lacks, building on the Diehl–Cook lineage of STDP-trained digit recognition. Two extensions are his own — combining STDP with self-organising-map dynamics so learned filters arrange themselves topographically across a lattice, and, in the weightless networks, pointing the same rule at synaptic delays instead of synaptic weights.</div>
+  <p class="trelated">See also <a href="#spiking-neural-network">spiking neural network</a>, <a href="#lattice-map-spiking-neural-network">lattice map spiking neural network</a>, <a href="#weightless-spiking-neural-network">weightless spiking neural network</a>, <a href="#bindsnet">bindsnet</a></p>
+  <div class="chips"><span class="chip">learning rule</span><span class="chip">biologically plausible</span><span class="chip">unsupervised</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1807.09374" rel="noopener noreferrer">Hazan, Saunders, Sanghavi, Siegelmann &amp; Kozma (2018) &quot;Unsupervised Learning with Self-Organizing Spiking Neural Networks.&quot; IJCNN 2018. arXiv:1807.09374; DOI 10.1109/IJCNN.2018.8489673</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="spiking-neural-network">
+  <h3 class="tterm">Spiking Neural Network
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">networks whose only currency is the timing of discrete events</p>
+  <div class="tbody">In a spiking neural network, neurons communicate by emitting discrete spikes at particular moments rather than by passing continuous activation values. The workhorse unit is the leaky integrate-and-fire neuron: it accumulates input, leaks it away, and fires when it crosses threshold. Because information sits in when spikes occur and not only in how large a number is, SNNs handle temporal data natively; because activity is sparse and event-driven, they map cleanly onto low-power neuromorphic hardware.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan approaches SNNs as machine-learning objects rather than as biophysical models, and his standing complaint is that the available simulators were built for biological fidelity and are unsuited to rapid prototyping. He pairs spiking networks with learning rules that are local and biologically motivated — STDP, Hebbian plasticity, evolutionary search — instead of backpropagation, and evaluates them on machine-learning benchmarks and motor-control tasks. The claim he defends is not that spikes classify more accurately, but that they buy robustness, sparsity and energy efficiency a dense trained network does not have.</div>
+  <p class="trelated">See also <a href="#bindsnet">bindsnet</a>, <a href="#spike-timing-dependent-plasticity">spike timing dependent plasticity</a>, <a href="#ann-to-snn-conversion">ann to snn conversion</a>, <a href="#liquid-state-machine">liquid state machine</a>, <a href="#weightless-spiking-neural-network">weightless spiking neural network</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">spiking networks</span><span class="chip">neuromorphic</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.3389/fncom.2022.1017284" rel="noopener noreferrer">Haşegan, Deible, Earl, D&#x27;Onofrio, Hazan, Anwar &amp; Neymotin (2022) &quot;Training spiking neuronal networks to perform motor control using reinforcement and evolutionary learning.&quot; Frontiers in Computational Neuroscience 16:1017284. DOI 10.3389/fncom.2022.1017284</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LW">W</h2><article class="term" id="weightless-spiking-neural-network">
+  <h3 class="tterm">Weightless Spiking Neural Network
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">memory stored in the delays between neurons instead of in connection strengths</p>
+  <div class="tbody">Almost every artificial neural network stores what it has learned in connection weights. A weightless spiking network has no weights to learn: every connection is equivalent in strength, and what differs is how long a spike takes to travel along it. Learning changes those transmission delays. A pattern is recognised because spikes launched at different times arrive at a downstream neuron simultaneously and drive it over threshold — the memory is in the geometry of arrival, not in a stored magnitude.
+    <br><br>
+    <strong>In Hazan's work:</strong> Hazan names the target directly: the view that memory is encoded in connection strength is a community assumption, and it is the assumption that pushed artificial networks to treat weights as the only variable worth modulating. His prototype trains delays with a Hebbian STDP rule and performs a simple classification task, offered as proof that the timing channel alone suffices. Co-authored with Levin, it belongs to his wider habit of asking which physical variable in a given substrate is actually carrying the memory.</div>
+  <p class="trelated">See also <a href="#spike-timing-dependent-plasticity">spike timing dependent plasticity</a>, <a href="#spiking-neural-network">spiking neural network</a>, <a href="#fading-memory">fading memory</a>, <a href="#basal-cognition">basal cognition</a></p>
+  <div class="chips"><span class="chip">coined</span><span class="chip">memory</span><span class="chip">spiking networks</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2202.07132" rel="noopener noreferrer">Hazan, Caby, Earl, Siegelmann &amp; Levin (2022) &quot;Memory via Temporal Delays in weightless Spiking Neural Network.&quot; arXiv:2202.07132</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

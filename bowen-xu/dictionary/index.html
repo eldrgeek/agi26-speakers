@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bowen Xu — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Bowen Xu · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/bowen-xu/'>Bowen Xu</a> &middot; concept dictionary</p>
+    <h1>Reading Bowen Xu in the original</h1>
+    <p class="tagline">17 terms, 11 of them Xu&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LA">A</a> <a href="#LC">C</a> <a href="#LG">G</a> <a href="#LH">H</a> <a href="#LO">O</a> <a href="#LP">P</a> <a href="#LS">S</a> <a href="#LT">T</a></p>
+  </header>
+  <h2 class="tletter" id="LA">A</h2><article class="term" id="anti-goal">
+  <h3 class="tterm">Anti-Goal
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">wanting something not to happen, given its own notation</p>
+  <div class="tbody">An anti-goal, written "G¡", is a sentence naming an event the system wants not to happen — as against a goal, "G!", naming an event it wants to bring about. The two are routinely collapsed: NARS practice has long written "avoid G" as "¬G!", the goal whose content is the negated event. Xu argues those readings come apart. Pursuing ¬G licenses acting on anything predicted to produce ¬G; avoiding G forbids acting on anything predicted to produce G. Anti-goals give avoidance its own notation, and its own inference rules.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> the anti-goal falls out of a paradox he constructs. Given the belief that pressing a button is usually followed by no hurt, and the avoidance goal "¬hurt!", ordinary backward inference derives "⇑press!" — so the system presses in order to avoid hurt, even under a light signal that its other belief says makes pressing the cause of hurt. He traces this to where the negation lands: on the event G, or on the virtual desired-state term that defines desire-value. Anti-goals put it on the latter, making goal and anti-goal exact evidential opposites, each goal rule acquiring a symmetric twin.</div>
+  <p class="trelated">See also <a href="#aversion-value">aversion value</a>, <a href="#prevent">prevent</a>, <a href="#temporal-induction">temporal induction</a>, <a href="#causation">causation</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">formal theory</span><span class="chip">motivation</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2607.20902" rel="noopener noreferrer">Xu, Bowen (2026) &quot;Anti-Goal Reasoning: Rethinking the Theory of Goal Reasoning in Non-Axiomatic Logic.&quot; arXiv:2607.20902 [cs.LO], 23 July 2026.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="anticipation">
+  <h3 class="tterm">Anticipation
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a prediction the system commits to, and can be wrong about</p>
+  <div class="tbody">An anticipation is a prediction the system has actually committed to. Holding a predictive belief and observing its antecedent, it marks the expected consequent as due. This matters in NARS because an anticipation can fail, and a failed anticipation is itself negative evidence — the non-arrival of the expected event feeds back into the truth-value of the belief that produced it. Anticipation is therefore both the output of prediction and the mechanism by which prediction gets corrected.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> in his sequence-learning model anticipation is the whole engine. Temporal deduction generates it, and a node holding one is <em>depolarized</em> — the spiking-neuron state between resting and active. When a concept next fires, depolarized nodes are activated preferentially and resting ones laterally inhibited, so anticipation is what tells the system which sequence it is in. He also makes it the yardstick: anticipation accuracy, the proportion of correctly anticipated events over a recent window, is how the model is scored, against a synthetic stream that is deliberately only half predictable.</div>
+  <p class="trelated">See also <a href="#temporal-induction">temporal induction</a>, <a href="#conceptual-network">conceptual network</a>, <a href="#contextual-concept">contextual concept</a>, <a href="#hypothesizing-revising-recycling">hypothesizing revising recycling</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">prediction</span><span class="chip">control mechanism</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1038/s41598-025-97777-8" rel="noopener noreferrer">Xu, Bowen (2025) &quot;A brain-inspired sequence learning model based on a logic.&quot; Scientific Reports 15:13573. DOI 10.1038/s41598-025-97777-8</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="artificial-open-world">
+  <h3 class="tterm">Artificial Open World
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a test you cannot pre-solve, because the world keeps being regenerated</p>
+  <div class="tbody">The Artificial Open World is a proposed evaluation environment for AGI: a synthetic world generated the way the actual world is generated, rather than a fixed benchmark task. The point is that developers should not be able to perceive the world or solve its problems in advance out of ordinary human experience. Implicitly infinite instances can be generated, so knowledge of one instance does not transfer to the next; after a run the developers may inspect all the data, but that inspection buys them nothing for the following instance.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> it is his structural answer to the trap of developers' experience. He specifies openness concretely — the causal regularities of the world are time-varying at some abstract level, and the problems to be solved keep changing — so past experience is never a guarantee for either agent or developer. Alongside the world he proposes a general form of problems and a metric intended to track research progress rather than task performance. He is explicit that the paper is a conceptual design; formalisation and implementation are left to later work.</div>
+  <p class="trelated">See also <a href="#trap-of-developers-experience">trap of developers experience</a>, <a href="#open-world-assumption">open world assumption</a>, <a href="#general-intelligence">general intelligence</a></p>
+  <div class="chips"><span class="chip">evaluation</span><span class="chip">AGI theory</span><span class="chip">benchmark design</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2206.01044" rel="noopener noreferrer">Xu, Bowen &amp; Ren, Quansheng (2022) &quot;Artificial Open World for Evaluating AGI: a Conceptual Design.&quot; Artificial General Intelligence (AGI-22), Springer LNAI. arXiv:2206.01044</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="aversion-value">
+  <h3 class="tterm">Aversion-Value
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">how badly the system wants an event not to occur</p>
+  <div class="tbody">Aversion-value is to an anti-goal what desire-value is to a goal. Pei Wang defines the desire-value of an event S as the truth-value of the implication "S ⇒ D̃", where D̃ is a virtual statement summarising everything the system currently wants. Xu adds the mirror: the aversion-value of S is the truth-value of "S ⇒ ¬D̃", the extent to which S implies the opposite of the desired state. Because a goal and an anti-goal are evidential opposites, the two values convert into each other by swapping positive and negative evidence.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> introducing ¬D̃ is the move that makes avoidance formally definable rather than merely intuitive. He argues the previous account left it unspecified — D̃ is a meta-level construct with no defined negation, so the gloss "G leads to an undesired state" had no NAL meaning at all. Aversion-value supplies one, and with it a recipe for the desire-value functions Wang never specified: rewrite a goal as "G ⇒ D̃" or an anti-goal as "G ⇒ ¬D̃", find the corresponding forward rule, and copy its truth-value function.</div>
+  <p class="trelated">See also <a href="#anti-goal">anti goal</a>, <a href="#prevent">prevent</a>, <a href="#temporal-induction">temporal induction</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">motivation</span><span class="chip">truth-value</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2607.20902" rel="noopener noreferrer">Xu, Bowen (2026) &quot;Anti-Goal Reasoning: Rethinking the Theory of Goal Reasoning in Non-Axiomatic Logic.&quot; arXiv:2607.20902 [cs.LO], 23 July 2026.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LC">C</h2><article class="term" id="causation">
+  <h3 class="tterm">Causation
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">not a relation in the world, but a usable basis for prediction</p>
+  <div class="tbody">Causation here is not an objective relation between events but one a cognitive subject finds usable for prediction — from "A has happened" infer "B is about to happen". The other demands people attach to the word are real but contextual: necessity, controllability, reproducibility, exclusivity, temporal distance, and whether a mechanism must be exhibited before a correlation counts. None is universally required, so no single formal definition covers the word's use, and the specific meaning of "cause" has to be learned separately in physics, medicine, law and economics.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> this is a rejection of Judea Pearl's programme, not an extension of it. Structural causal models and causal discovery both presuppose a true causal graph and that future observations obey past regularity; under insufficient knowledge and resources neither survives. So causation is represented as an ordinary acquired implication with temporal order, "A ⇒/ B", and intervention is nothing but operation. Working Simpson's paradox through the logic, he concludes both conflicting beliefs are reasonable for a mind to hold — there is no true cause, only satisfactory explanations, and the explanation chain has no bottom.</div>
+  <p class="trelated">See also <a href="#temporal-induction">temporal induction</a>, <a href="#prevent">prevent</a>, <a href="#anticipation">anticipation</a>, <a href="#open-world-assumption">open world assumption</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">causal inference</span><span class="chip">AGI theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/tagit/publications/causal_inference.pdf" rel="noopener noreferrer">Xu, Bowen &amp; Wang, Pei (2024) &quot;Causal Inference in NARS.&quot; Artificial General Intelligence (AGI-24), Springer LNCS. DOI 10.1007/978-3-031-65572-2_22</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="concept-centered-representation">
+  <h3 class="tterm">Concept-Centered Representation
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">knowledge stored locally, so new learning cannot overwrite old</p>
+  <div class="tbody">A concept-centered representation stores knowledge locally: each item belongs to a named concept and to the links hanging off it, rather than being smeared across a shared parameter vector. It is the opposite of the distributed representation neural networks use, and of the sparse distributed representation of Hierarchical Temporal Memory. Its practical consequence is containment — updating one concept touches only that concept's neighbourhood, and the rest of memory is provably unaffected by the update.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> he uses it to explain a specific experimental result. His sequence model shows no catastrophic forgetting without any of the standard mitigations: re-exposed to sequence prototypes it learned three episodes earlier, its anticipation accuracy does not drop. Because memory updates are confined to a limited set of concepts, interference with unrelated regions is ruled out in principle rather than trained away. He is careful about the limit of the claim — some forgetting remains unavoidable, since the total number of links is capped by insufficient resources.</div>
+  <p class="trelated">See also <a href="#conceptual-network">conceptual network</a>, <a href="#contextual-concept">contextual concept</a>, <a href="#hypothesizing-revising-recycling">hypothesizing revising recycling</a></p>
+  <div class="chips"><span class="chip">knowledge representation</span><span class="chip">continual learning</span><span class="chip">contrast with deep learning</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1038/s41598-025-97777-8" rel="noopener noreferrer">Xu, Bowen (2025) &quot;A brain-inspired sequence learning model based on a logic.&quot; Scientific Reports 15:13573. DOI 10.1038/s41598-025-97777-8</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="conceptual-network">
+  <h3 class="tterm">Conceptual Network
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the same object a spiking network is, read as logic</p>
+  <div class="tbody">A conceptual network is a graph whose nodes are concepts and whose links are relations between them, every link being a statement in Non-Axiomatic Logic that carries a truth-value. It looks like a semantic network or a knowledge graph and differs in what fixes its structure: nothing is hand-organised, the graph self-organises from experience under NAL's inference rules, and a node's meaning is nothing but its acquired relations to other nodes. The network starts empty, builds links at runtime, and recycles them when memory fills.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> the term names the logical face of a model that also has a neural face. The same object is a spiking network of mini-columns and neurons and a conceptual network of concepts and their contextual readings; he insists these are "two sides of the same coin" rather than one being built on or emerging from the other. That identity is what buys interpretability — every link converts to Narsese, so a human can read out the learned knowledge and audit each inference step — and it is his answer to how concepts arise from neural activity.</div>
+  <p class="trelated">See also <a href="#contextual-concept">contextual concept</a>, <a href="#concept-centered-representation">concept centered representation</a>, <a href="#temporal-induction">temporal induction</a>, <a href="#anticipation">anticipation</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">knowledge representation</span><span class="chip">neuro-symbolic</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1038/s41598-025-97777-8" rel="noopener noreferrer">Xu, Bowen (2025) &quot;A brain-inspired sequence learning model based on a logic.&quot; Scientific Reports 15:13573. DOI 10.1038/s41598-025-97777-8</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="contextual-concept">
+  <h3 class="tterm">Contextual Concept
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">one reading of a concept, held by one node in its column</p>
+  <div class="tbody">A contextual concept is one reading of a concept — the same term taken in a particular surrounding. "Bank" names a single concept, but "bank of America" and "the bank of the river" pick out different contextual concepts beneath it. Structurally, a concept is a cortical mini-column and its contextual concepts are the nodes inside that column; each node carries its own truth-value and its own links, so one event type can belong to many different sequences without those sequences contaminating each other.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> contextual concepts are how a logic-based sequence learner handles ambiguity without statistics. Knowing that B occurred does not say whether D or Y follows; knowing which node of B fired does. When a concept activates with no context, every node in its column activates at once — the system entertains all candidate sequences simultaneously — and each round of anticipation inhibits the unanticipated ones until usually a single node survives. He describes the narrowing as a filter that reduces superposed sequences to the correct one.</div>
+  <p class="trelated">See also <a href="#conceptual-network">conceptual network</a>, <a href="#anticipation">anticipation</a>, <a href="#concept-centered-representation">concept centered representation</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">knowledge representation</span><span class="chip">brain-inspired</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1038/s41598-025-97777-8" rel="noopener noreferrer">Xu, Bowen (2025) &quot;A brain-inspired sequence learning model based on a logic.&quot; Scientific Reports 15:13573. DOI 10.1038/s41598-025-97777-8</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="convolutional-concept-network">
+  <h3 class="tterm">Convolutional Concept Network (CCN)
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">seeing as inference, with every layer still readable</p>
+  <div class="tbody">The Convolutional Concept Network is a visual-recognition architecture in which recognising something is inference rather than classification. Images are encoded into primitive concepts; local patches are matched against interpretable prototypes; higher-level concepts are learned as explicit spatial compositions of lower-level ones. Convolution supplies the sweep across positions, Non-Axiomatic Logic supplies the representation and the update — evidence accumulates, beliefs are revised. Objects come out as compositional concepts defined by their parts and the spatial relations among them, not as points in a feature space.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> the CCN is his standing bet that logic-based systems are not intrinsically unfit for perception, the claim his AGI-26 paper opens by naming. Two layers suffice to show the shape: layer 1 learns edge-like and corner-like primitives from raw pixels, layer 2 composes those prototypes into stroke fragments, and MNIST digits fall out as hierarchies of concepts. The reported 99.3% train / 95.5% test accuracy is modest beside deep networks, and deliberately not the point — what is new is that every intermediate representation is legible.</div>
+  <p class="trelated">See also <a href="#spatial-sense">spatial sense</a>, <a href="#conceptual-network">conceptual network</a>, <a href="#concept-centered-representation">concept centered representation</a></p>
+  <div class="chips"><span class="chip">architecture</span><span class="chip">visual recognition</span><span class="chip">neuro-symbolic</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-33195-3_30" rel="noopener noreferrer">Xu, Bowen, Xu, Boyang &amp; Wang, Pei (2026) &quot;Vision by Logic: A Naïve Visual Recognition Model with Non-axiomatic Logic.&quot; Artificial General Intelligence (AGI-26), Springer LNCS, ch. 30. DOI 10.1007/978-3-032-33195-3_30</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LG">G</h2><article class="term" id="general-intelligence">
+  <h3 class="tterm">General Intelligence
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">adaptation to an open environment on limited resources</p>
+  <div class="tbody">General intelligence, on this definition, is the capability of an information system to adapt to an <em>open</em> environment using limited computational resources, according to some collection of principles. "Open" means the system's lifetime activity is confined to a small region of a world it cannot see past, so the environment may change fundamentally and regularities it has learned may be overturned. Adaptation is what makes the definition bite: a system that cannot learn is not intelligent, however many hard problems it has been programmed to solve.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> he sets this beside Pei Wang's definition — adaptation with insufficient knowledge and resources — and marks the difference deliberately. His plain "intelligence" requires only <em>limited</em> resources, not insufficient ones, so ordinary machine learning stays inside the tent; "general" is what adds the open environment, and with it insufficiency. The contested material is quarantined in the set of principles, which neuroscience, cognitive science and computer science each describe in their own language. He calls the learning requirement an axiom rather than an assumption, being, he says, too intuitive to argue for.</div>
+  <p class="trelated">See also <a href="#open-world-assumption">open world assumption</a>, <a href="#artificial-open-world">artificial open world</a>, <a href="#trap-of-developers-experience">trap of developers experience</a></p>
+  <div class="chips"><span class="chip">definition</span><span class="chip">AGI theory</span><span class="chip">foundational</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2404.10731" rel="noopener noreferrer">Xu, Bowen (2024) &quot;What is Meant by AGI? On the Definition of Artificial General Intelligence.&quot; arXiv:2404.10731 [cs.AI], 16 April 2024.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LH">H</h2><article class="term" id="hypothesizing-revising-recycling">
+  <h3 class="tterm">Hypothesizing, Revising, Recycling
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">birth, survival and death of a piece of knowledge</p>
+  <div class="tbody">The three-step learning cycle of his sequence-learning model, matching the three stages in the life of an item in memory. <em>Hypothesizing</em>: on a new event, build the concept and guess at a cause, creating a link whose truth-value is deliberately weak. <em>Revising</em>: when both ends of a link activate, strengthen or weaken it by temporal induction and revision. <em>Recycling</em>: because the number of links per concept is capped, prune the least valuable to free space. Every working cycle runs all three.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> the cycle is what makes Pei Wang's Assumption of Insufficient Knowledge and Resources operational rather than rhetorical. Two hard constraints drive it — memory capacity must be constant, and the processing time for one input event must not exceed a small constant — so the model cannot enumerate possible event combinations, and forgetting becomes a designed step rather than a failure mode. Hypothesizing and recycling are the resource-allocation halves; only revising does logic. He summarises the resulting bias in one line: computational resources converge toward knowledge with lower uncertainty.</div>
+  <p class="trelated">See also <a href="#conceptual-network">conceptual network</a>, <a href="#temporal-induction">temporal induction</a>, <a href="#anticipation">anticipation</a>, <a href="#concept-centered-representation">concept centered representation</a></p>
+  <div class="chips"><span class="chip">learning mechanism</span><span class="chip">resource allocation</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1038/s41598-025-97777-8" rel="noopener noreferrer">Xu, Bowen (2025) &quot;A brain-inspired sequence learning model based on a logic.&quot; Scientific Reports 15:13573. DOI 10.1038/s41598-025-97777-8</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LO">O</h2><article class="term" id="open-world-assumption">
+  <h3 class="tterm">Open World Assumption
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the environment is unbounded, so no training set covers it</p>
+  <div class="tbody">The Open World assumption, in his usage, holds that an intelligent system must cope with unbounded space, time and tasks — that no finite training distribution adequately represents the environment it will meet. He flags explicitly that this is not the closed-world assumption of logic, which says any statement absent from a knowledge base is false. Its foil is the Closed World assumption implicit in most machine-learning analysis: training and test distributions agree, so error can be driven low by more data, better inference, or a well-timed "I don't know".
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> the assumption is the hinge of his argument that hallucination in language models is inevitable rather than defective. Under closed-world conditions hallucination is controllable; under open-world conditions no finite past can guarantee correctness in an infinite future, so generalisation is at once indispensable and fallible. The same assumption runs through the rest of his output — it is why a fixed benchmark measures the developers' experience rather than the agent's, and why his definition of general intelligence requires an open environment rather than merely a hard one.</div>
+  <p class="trelated">See also <a href="#type-ii-hallucination">type ii hallucination</a>, <a href="#general-intelligence">general intelligence</a>, <a href="#artificial-open-world">artificial open world</a></p>
+  <div class="chips"><span class="chip">foundational assumption</span><span class="chip">AGI theory</span><span class="chip">LLM critique</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2510.05116" rel="noopener noreferrer">Xu, Bowen (2025) &quot;Hallucination is Inevitable for LLMs with the Open World Assumption.&quot; arXiv:2510.05116 [cs.CL], 29 September 2025.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="prevent">
+  <h3 class="tterm">Prevent (⇑prevent)
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the mental operation that turns avoidance into action</p>
+  <div class="tbody">⇑prevent is a mental operation that converts between goals and anti-goals. Having "prevent(G)" as a goal is exactly having G as an anti-goal; having "prevent(G)" as an anti-goal is exactly having G as a goal. It exists to cover the case ordinary avoidance reasoning cannot reach: not merely refraining from causing something, but acting so that it does not occur. Turning on a fan to stop overheating is not the same act as declining to turn on a heater, and only the first needs prevention.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> he adds ⇑prevent deliberately as a local, object-level knowledge item rather than a new global inference rule with system-wide effects. A conditional statement written with NAL independent variables says that if doing A under condition C is followed by not-R, while not doing A under C is followed by R, then doing A under C prevents R — a contrastive procedure attached to the operation and triggered conditionally. He presents this as an extension of his own earlier causal-inference theory for NARS, which had not addressed prevention at all.</div>
+  <p class="trelated">See also <a href="#anti-goal">anti goal</a>, <a href="#aversion-value">aversion value</a>, <a href="#causation">causation</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">operation</span><span class="chip">motivation</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2607.20902" rel="noopener noreferrer">Xu, Bowen (2026) &quot;Anti-Goal Reasoning: Rethinking the Theory of Goal Reasoning in Non-Axiomatic Logic.&quot; arXiv:2607.20902 [cs.LO], 23 July 2026.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LS">S</h2><article class="term" id="spatial-sense">
+  <h3 class="tterm">Spatial Sense
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">space as something a mind builds, not a box it sits in</p>
+  <div class="tbody">Spatial sense is his name for whatever a system must have in order for space to exist for it at all. Standard AI practice assumes the reverse order: objective three-dimensional space is a prerequisite for perception, a frame within which objects reside, and perceiving is constructing internal representations that mirror external objects. He and Wang argue this works for applications and fails for AGI, and propose a normative theory in which a system can come to understand space and objects without a predetermined-dimensional space or external objects being assumed at the outset.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> this is the paper that took Best Paper at AGI-25 and the direct predecessor of his visual-recognition work. In the accompanying code, position lives inside Narsese rather than in an array index: a 28×28 image becomes 784 statements with frequency and confidence, and two positioned concepts count as similar only when their positions coincide, so digit prototypes are refined by induction and revision instead of gradient descent. A second example recognises triangles by prototype matching driven by simulated eye movement. He grants that a complete perception system on this basis is still open, the hard part being efficient learning.</div>
+  <p class="trelated">See also <a href="#convolutional-concept-network">convolutional concept network</a>, <a href="#conceptual-network">conceptual network</a>, <a href="#contextual-concept">contextual concept</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">perception</span><span class="chip">AGI theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-00800-8_31" rel="noopener noreferrer">Xu, Bowen &amp; Wang, Pei (2025) &quot;On the Essence of Spatial Sense and Objects in Intelligence.&quot; Artificial General Intelligence (AGI-25), Springer LNCS, pp. 350-360. DOI 10.1007/978-3-032-00800-8_31 — AGI-25 Best Paper.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LT">T</h2><article class="term" id="temporal-induction">
+  <h3 class="tterm">Temporal Induction
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">turning what happened twice into what is expected next</p>
+  <div class="tbody">Temporal induction is the Non-Axiomatic Logic rule — Pei Wang's, part of NAL's temporal layer — that converts co-occurrence into a predictive belief. Observing event A and then event C, the system concludes "A ⇒/ C", A predicts C, with a truth-value computed by an induction function from the two premises. The conclusion is deliberately weak: one observation yields a fraction of a unit of evidence where a settled belief holds tens or hundreds, so an induced implication is best read as a hypothesis, to be strengthened by revision or left to decay.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> temporal induction is the learning rule in both his sequence model and his account of causal knowledge. In the sequence model it writes each link between nodes, paired with revision to accumulate evidence and with temporal deduction to spend it on anticipations; three variants of the rule yield predictive implication, retrospective implication and predictive equivalence. In the causal paper it is why NARS needs no separate causal-reasoning module — induction over temporal order already performs both causal discovery and causal estimation, which traditional models handle apart.</div>
+  <p class="trelated">See also <a href="#anticipation">anticipation</a>, <a href="#causation">causation</a>, <a href="#conceptual-network">conceptual network</a>, <a href="#hypothesizing-revising-recycling">hypothesizing revising recycling</a></p>
+  <div class="chips"><span class="chip">inference rule</span><span class="chip">learning mechanism</span><span class="chip">NAL</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1038/s41598-025-97777-8" rel="noopener noreferrer">Xu, Bowen (2025) &quot;A brain-inspired sequence learning model based on a logic.&quot; Scientific Reports 15:13573. DOI 10.1038/s41598-025-97777-8</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="trap-of-developers-experience">
+  <h3 class="tterm">Trap of Developers&#x27; Experience
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the benchmark stops testing the agent the moment you debug against it</p>
+  <div class="tbody">The trap is a structural problem in evaluating general intelligence. An AGI system is meant to solve problems neither it nor its developers have met before. But the instant a developer tests and debugs an agent against such a problem, the problem has been met — and the developer's experience of it leaks into the code. What the agent then solves has been partly solved for it. Benchmarks therefore reward problem-specific engineering over generality, and choosing the problems more carefully does not escape this.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> he names the trap in order to argue that the obvious remedy — keep inventing new problems — is insufficient, because developers must be allowed to inspect results afterwards or the research cannot advance at all. His alternative moves the openness into the world instead of the problem list. He points at ImageNet, chess and Go as cases where the trap has already closed: the resulting techniques did not generalise, and by the time a problem is solved people look back and doubt it ever required intelligence.</div>
+  <p class="trelated">See also <a href="#artificial-open-world">artificial open world</a>, <a href="#general-intelligence">general intelligence</a>, <a href="#open-world-assumption">open world assumption</a></p>
+  <div class="chips"><span class="chip">evaluation</span><span class="chip">AGI theory</span><span class="chip">methodology</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2206.01044" rel="noopener noreferrer">Xu, Bowen &amp; Ren, Quansheng (2022) &quot;Artificial Open World for Evaluating AGI: a Conceptual Design.&quot; Artificial General Intelligence (AGI-22), Springer LNAI. arXiv:2206.01044</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="type-ii-hallucination">
+  <h3 class="tterm">Type-I and Type-II Hallucination
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">misremembering, which is fixable; over-generalising, which is not</p>
+  <div class="tbody">A two-way split of what gets called hallucination in language models. Type-I hallucination is <em>false memorization</em>: the model produces an answer inconsistent with facts already present in its training data. Such errors are in principle corrigible — better data, better training, better retrieval. Type-II hallucination is <em>false generalization</em>: the model extends to cases the training set does not contain, and gets them wrong. Plain error from a shifting external standard is set aside as a third category and not counted as hallucination at all.
+    <br><br>
+    <strong>In Bowen Xu's work:</strong> the split carries the argument. Type-II hallucination is inescapable under the Open World assumption, because no finite past can guarantee correctness in an infinite future — so it is a structural byproduct of generalisation rather than an engineering defect, and the right response is a change of goal, not a fix: tolerate it, keep systems adaptive on limited experience, and align their error patterns with reasoning humans find intelligible. He explicitly separates his argument from earlier inevitability proofs by other authors, which he faults for counting arbitrary error as hallucination.</div>
+  <p class="trelated">See also <a href="#open-world-assumption">open world assumption</a>, <a href="#general-intelligence">general intelligence</a></p>
+  <div class="chips"><span class="chip">classification</span><span class="chip">LLM critique</span><span class="chip">AGI theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2510.05116" rel="noopener noreferrer">Xu, Bowen (2025) &quot;Hallucination is Inevitable for LLMs with the Open World Assumption.&quot; arXiv:2510.05116 [cs.CL], 29 September 2025.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

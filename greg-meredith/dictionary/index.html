@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greg Meredith — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Greg Meredith · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/greg-meredith/'>Greg Meredith</a> &middot; concept dictionary</p>
+    <h1>Reading Greg Meredith in the original</h1>
+    <p class="tagline">18 terms, 8 of them Meredith&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LC">C</a> <a href="#LD">D</a> <a href="#LL">L</a> <a href="#LM">M</a> <a href="#LN">N</a> <a href="#LO">O</a> <a href="#LP">P</a> <a href="#LR">R</a> <a href="#LS">S</a> <a href="#LU">U</a> <a href="#LW">W</a></p>
+  </header>
+  <h2 class="tletter" id="LC">C</h2><article class="term" id="correct-by-construction">
+  <h3 class="tterm">Correct-by-Construction
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">prove it as you build it, rather than testing for bugs afterwards</p>
+  <div class="tbody">A development methodology in which an artefact's correctness argument is produced together with the artefact instead of sought afterwards by testing. In formal-methods practice this means deriving an implementation from a specification by steps that each preserve meaning, so the finished program arrives with its proof attached. The benefits he lists are concrete rather than aesthetic: no bytecode injection attacks, none of the concurrency bugs the derivation rules out, and no accumulation of technical debt from assumptions that were never written down.
+    <br><br>
+    <strong>In Meredith's work:</strong> he treats a written operational semantics as the precondition for the method being a real practice rather than an ideal to be striven for. His MeTTa compiler is the demonstration: the translation into the rho-calculus is defined so that the bisimulation between source and target is exhibited <em>by the definitions themselves</em> — for each kind of state, the two sides of the defining equation are the two sides of a bisimulation pair — so correctness is the construction and not a separate theorem. It is also F1R3FLY's product claim, applied to smart contracts and to agent systems.</div>
+  <p class="trelated">See also <a href="#wysiwyg-operational-semantics">wysiwyg operational semantics</a>, <a href="#rholang">rholang</a>, <a href="#oslf">oslf</a>, <a href="#metta">metta</a>, <a href="#spatial-behavioural-types">spatial behavioural types</a></p>
+  <div class="chips"><span class="chip">methodology</span><span class="chip">verification</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2305.17218" rel="noopener noreferrer">Lucius Gregory Meredith, Ben Goertzel, Jonathan Warrell &amp; Adam Vandervorst, &quot;Meta-MeTTa: an operational semantics for MeTTa,&quot; arXiv:2305.17218 (2023), section 3.1 and Theorem 1</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LD">D</h2><article class="term" id="dynamical-data">
+  <h3 class="tterm">Dynamical Data
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">data whose content is behaviour — and the query language it still lacks</p>
+  <div class="tbody">Data whose content is behaviour over time rather than static attributes: pathways, protocols, interactions, programs. His worked example is a biological pathway database such as KEGG. The dynamics are already sitting in it, but a biologist can only search by name, so she has to know in advance that the thing she wants is called the TCA cycle — and, he observes, naming conventions for processes are agreed on about as well as the genre labels of popular music. Relational search is blind to dynamics by construction.
+    <br><br>
+    <strong>In Meredith's work:</strong> he states the gap as a proportion — relational algebra is to SQL as process algebra is to X — and treats solving for X as the task. The query he wants a biologist to be able to write is behavioural: find every pathway P and small molecule D such that introducing D into P eventually blocks a communication and the combination reaches a state decomposing into a healthy part and a toxic part at given concentrations. That is a formula in a process logic. Namespace logic, spatial-behavioural types and OSLF are the same ambition, later, aimed at code instead of cells.</div>
+  <p class="trelated">See also <a href="#mobile-process-calculi">mobile process calculi</a>, <a href="#namespace-logic">namespace logic</a>, <a href="#spatial-behavioural-types">spatial behavioural types</a>, <a href="#oslf">oslf</a>, <a href="#rho-calculus">rho calculus</a></p>
+  <div class="chips"><span class="chip">biology</span><span class="chip">search</span></div>
+  <p class="tprov"><a class="tsource" href="https://vcp.upf.edu/abstracts/meredith.html" rel="noopener noreferrer">Greg Meredith (Biosimilarity LLC), &quot;Convergent revolutions: computer science and biology,&quot; Theory Lunch, Department of Systems Biology, Harvard Medical School, 17 February 2006</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LL">L</h2><article class="term" id="logic-as-a-distributive-law">
+  <h3 class="tterm">Logic as a Distributive Law
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">LADL — derive the type system from the calculus, mechanically</p>
+  <div class="tbody">An algorithm, developed with Mike Stay, that takes a formal presentation of a computational calculus and returns a spatial-behavioural type system for it. The construction is categorical: a 2-monad for the free calculus on a category of terms and rewrites, a 2-monad for the free Boolean algebra, their sum giving a category of formulae and proofs, and a distributive law that swaps the order of the two so formulae can be interpreted as subsets of terms. The interpretation is consistent both with the Curry-Howard isomorphism and with realizability.
+    <br><br>
+    <strong>In Meredith's work:</strong> the abbreviation LADL is his and Stay's, and this paper is where the programme gets its slogan. Two results give its flavour: the "possibly" modality is implemented parameterised by a two-hole term context, and — surprisingly, they say — the lambda-calculus's arrow type turns out to be a particular case of it. They also exhibit non-trivial formulae encoding confinement and liveness properties for the rho-calculus. He later reports that the pure distributive-law formulation ran into no-go theorems for the parameterisation they wanted, and rebuilt the construction on presheaves; that rebuilt version is OSLF.</div>
+  <p class="trelated">See also <a href="#spatial-behavioural-types">spatial behavioural types</a>, <a href="#oslf">oslf</a>, <a href="#namespace-logic">namespace logic</a>, <a href="#rho-calculus">rho calculus</a>, <a href="#wysiwyg-operational-semantics">wysiwyg operational semantics</a></p>
+  <div class="chips"><span class="chip">category theory</span><span class="chip">type theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1610.02247" rel="noopener noreferrer">Mike Stay &amp; Lucius Gregory Meredith, &quot;Logic as a distributive law,&quot; arXiv:1610.02247 (2016)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LM">M</h2><article class="term" id="metta">
+  <h3 class="tterm">MeTTa
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the language in which humans and AGIs write the behaviour of AGIs</p>
+  <div class="tbody">The programming language at the centre of SingularityNET's OpenCog Hyperon framework, designed by Ben Goertzel's group as the language in which humans and AGI systems alike write AGI behaviour. Its core operation is pattern matching with unification over a metagraph of atoms, and it is deliberately a meta-language: type systems and inference regimes are things you implement in it rather than fixed features of it. Hyperon positions it as the scripting layer of a decentralised cognitive architecture, embedded in networks of independent compute nodes.
+    <br><br>
+    <strong>In Meredith's work:</strong> it is not his language — his contribution is its semantics and its execution substrate. He is first author of the operational semantics, which presents MeTTa as a register machine with input, working and output registers plus a knowledge space, defines its rewrite rules, and then compiles that machine into the rho-calculus and, for the resource-bounded variant, into Rholang. The correctness statement is a bisimulation between MeTTa computations and their translations. This is the join between thirty years of process calculi and AGI: compiled MeTTa inherits Rholang's concurrency, replay and denial-of-service resistance.</div>
+  <p class="trelated">See also <a href="#rholang">rholang</a>, <a href="#rspace">rspace</a>, <a href="#correct-by-construction">correct by construction</a>, <a href="#wysiwyg-operational-semantics">wysiwyg operational semantics</a>, <a href="#oslf">oslf</a></p>
+  <div class="chips"><span class="chip">AGI</span><span class="chip">language</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Ben Goertzel et al., &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond,&quot; arXiv:2310.18318 (2023); semantics in Meredith et al., &quot;Meta-MeTTa,&quot; arXiv:2305.17218</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="mobile-process-calculi">
+  <h3 class="tterm">Mobile Process Calculi
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">Milner&#x27;s line — computation as interaction, with the wiring free to change</p>
+  <div class="tbody">The family of formalisms that describes a system by the messages its parts exchange rather than by a function from inputs to outputs. Algebraic specification of processes begins with Milner's CCS and Hoare's CSP; "mobile" enters with Milner, Parrow and Walker's pi-calculus, in which names themselves travel inside messages, so the communication topology is rewired at run time. Two properties make the family powerful: behaviour composes from the behaviour of components with no global view of the system, and bisimulation supplies an effective, parameterised notion of when two processes are equal.
+    <br><br>
+    <strong>In Meredith's work:</strong> he places himself inside this lineage and is scrupulous about the attribution — his own contribution, "Meredith and Radestock's reflective calculi", appears in his surveys alongside the pi-calculus and Cardelli and Caires's spatial logics, not in place of them. What he changes is one thing: pi-calculus names are atoms drawn from a set supplied by an ancillary theory, and the rho-calculus closes that opening. He also insists on the family's reach — telecoms, protocols, language semantics, web services, blockchain and biological systems — which is why he treats concurrency theory as a general modelling language rather than a specialist tool.</div>
+  <p class="trelated">See also <a href="#rho-calculus">rho calculus</a>, <a href="#reflection">reflection</a>, <a href="#name-equivalence">name equivalence</a>, <a href="#spatial-behavioural-types">spatial behavioural types</a>, <a href="#dynamical-data">dynamical data</a></p>
+  <div class="chips"><span class="chip">process calculi</span><span class="chip">lineage</span></div>
+  <p class="tprov"><a class="tsource" href="https://raw.githubusercontent.com/leithaus/rho4u/main/oslf/oslf.pdf" rel="noopener noreferrer">Lucius Gregory Meredith &amp; Mike Stay, &quot;Operational semantics in logical form&quot; (2023), section 8.1; cited as [Mer23] in the OpenCog Hyperon paper</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LN">N</h2><article class="term" id="name-equivalence">
+  <h3 class="tterm">Name Equivalence
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">when two quotations count as the same name</p>
+  <div class="tbody">Because names in the rho-calculus are quoted processes rather than atoms, asking whether two names are the same name stops being a matter of comparing symbols. Name equivalence, written with a subscripted N, is the least congruence satisfying two rules: quote-drop, @*x is name-equivalent to x, so quoting the process you get by dereferencing a name returns that name; and struct-equiv, if P is structurally congruent to Q then @P is name-equivalent to @Q. Communication fires when the sender's and the receiver's channels are name-equivalent, not when they are syntactically identical.
+    <br><br>
+    <strong>In Meredith's work:</strong> this small definition carries a lot of weight. Names and processes are mutually recursive, so alpha-equivalence, structural congruence and name equivalence are all defined by mutual recursion — a subtlety he flags explicitly and then works through. It buys freshness for free: no name of the form @P is ever free in P, so a fresh channel can always be <em>constructed</em> rather than bound, which is why the calculus needs neither the nu operator nor a Gabbay-Pitts freshness primitive. It is also what makes namespaces well-defined objects: a namespace is a set of names taken up to this equivalence.</div>
+  <p class="trelated">See also <a href="#rho-calculus">rho calculus</a>, <a href="#reflection">reflection</a>, <a href="#namespace">namespace</a>, <a href="#rholang">rholang</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">process calculi</span></div>
+  <p class="tprov"><a class="tsource" href="https://raw.githubusercontent.com/leithaus/rho4u/main/oslf/oslf.pdf" rel="noopener noreferrer">Lucius Gregory Meredith &amp; Mike Stay, &quot;Operational semantics in logical form&quot; (2023), Definitions 5-6 and the COMM rule; cited as [Mer23] in the OpenCog Hyperon paper</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="namespace">
+  <h3 class="tterm">Namespace
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">a set of names — and, since names are quoted processes, a set of programs</p>
+  <div class="tbody">In ordinary programming a namespace is an administrative scope: a bag of identifiers kept apart from other bags so that names do not collide. In the rho-calculus it becomes a mathematical object with teeth. Since a name is a quoted process, a set of names is a set of programs, and a namespace can be specified by a property instead of enumerated — "all the names whose quoted process behaves like this" is a namespace. And because communication happens only over names, confining a process to a namespace confines everything it can say and everything it can hear.
+    <br><br>
+    <strong>In Meredith's work:</strong> namespaces are simultaneously the unit of security and the unit of scale. Confinement becomes a claim of namespace containment that a logic can check rather than a convention that documentation asserts; access control becomes membership. He then reuses the same object one level up, where an RChain shard is defined by the namespace it owns and cross-shard interaction is interaction between namespaces. This is the load-bearing departure from the pi-calculus, in which names are atoms and a set of names carries no internal structure worth reasoning about.</div>
+  <p class="trelated">See also <a href="#namespace-logic">namespace logic</a>, <a href="#rho-calculus">rho calculus</a>, <a href="#name-equivalence">name equivalence</a>, <a href="#namespace-sharding">namespace sharding</a>, <a href="#unforgeable-name">unforgeable name</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">security</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/11580850_19" rel="noopener noreferrer">L. Gregory Meredith &amp; Matthias Radestock, &quot;Namespace Logic: A Logic for a Reflective Higher-Order Calculus.&quot; TGC 2005, LNCS 3705:353-369. DOI 10.1007/11580850_19</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="namespace-logic">
+  <h3 class="tterm">Namespace Logic
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a Hennessy-Milner logic whose formulae can also denote sets of names</p>
+  <div class="tbody">A modal logic for the rho-calculus. A standard Hennessy-Milner logic gives formulae whose meaning is a set of processes — satisfy the formula and you belong to the set. Namespace logic keeps that and adds a second class of formula whose meaning is a set of <em>names</em>, that is, a namespace. Because names are quoted processes, the two classes interlock: a formula can talk about the behaviour of the process sitting inside a name, and can quantify over exactly those names whose contents behave that way.
+    <br><br>
+    <strong>In Meredith's work:</strong> introduced with Radestock in 2005 as the companion to the rho-calculus, and aimed from the start at security and at data. The applications he names are confinement (this process only ever communicates within that namespace), access control, and search over stored data by behaviour. He later showed the logic is not an ad-hoc construction but a generated one: the LADL/OSLF algorithm produces monoidal logic as a proper fragment of namespace logic, and the same formula that picks out the primes of a monoid picks out the single-threaded processes of the rho-calculus — a connection between primality and sequentiality he calls unexpected.</div>
+  <p class="trelated">See also <a href="#namespace">namespace</a>, <a href="#rho-calculus">rho calculus</a>, <a href="#spatial-behavioural-types">spatial behavioural types</a>, <a href="#logic-as-a-distributive-law">logic as a distributive law</a>, <a href="#policy-as-types">policy as types</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">security</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/11580850_19" rel="noopener noreferrer">L. Gregory Meredith &amp; Matthias Radestock, &quot;Namespace Logic: A Logic for a Reflective Higher-Order Calculus.&quot; TGC 2005, LNCS 3705:353-369. DOI 10.1007/11580850_19</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="namespace-sharding">
+  <h3 class="tterm">Namespace Sharding
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a shard is a namespace — scale by splitting the names, not the chain</p>
+  <div class="tbody">RChain's approach to scale: rather than making one chain faster, partition the space of names and give each partition its own validators. A shard is a set of validators, each staking the network's token, who agree among themselves about the names they own; other shards do not re-check their work. Shards nest like a directory tree beneath a root shard, and validators of a child shard are also clients of its parent, listening for events there. The tradeoff is stated openly — more parallelism, less mutual verification.
+    <br><br>
+    <strong>In Meredith's work:</strong> the design falls straight out of the calculus. In Rholang, names are the natural element on which to base sharding: some names, like the quoted process @1, are universal and may exist in any shard, while an unforgeable name holding a purse reference must be localised to the one shard that can act on it. So a shard boundary is a namespace boundary, and the logic that specifies confinement also specifies residence. He is candid about the cost: unforgeable names cannot cross shards, so object-capability security stops at the edge and cross-shard flows have to begin at a public name both sides can write down.</div>
+  <p class="trelated">See also <a href="#namespace">namespace</a>, <a href="#unforgeable-name">unforgeable name</a>, <a href="#rholang">rholang</a>, <a href="#rspace">rspace</a>, <a href="#rho-calculus">rho calculus</a></p>
+  <div class="chips"><span class="chip">blockchain</span><span class="chip">concurrency</span></div>
+  <p class="tprov"><a class="tsource" href="https://rholang.github.io/docs/sharding-localized/" rel="noopener noreferrer">&quot;Sharding Via &#x27;Localized Processes&#x27;&quot; and &quot;Sharding proposal,&quot; RChain developer documentation; see also Meredith, &quot;Sharding and RChain&quot; (RChain channel, YouTube)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LO">O</h2><article class="term" id="oslf">
+  <h3 class="tterm">OSLF
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">operational semantics in logical form — a rewrite system in, a type system out</p>
+  <div class="tbody">The mature form of the LADL programme. Hand it a model of computation specified as a rewrite system and it returns a spatial-behavioural type system for that model. The recipe: specify the syntax with binders using Fiore-style higher-order abstract syntax, augment it with a theory of graphs giving the sources and targets of the rewrite rules, apply the Yoneda embedding to get presheaves, turn the hom-objects into complete Heyting algebras, then take the Grothendieck construction. A type falls out as a pair — a sort from the original theory, and a filter on it.
+    <br><br>
+    <strong>In Meredith's work:</strong> he wants this because hand-built type systems for concurrency have taken decades to reach programmers, and because a generated logic is not ad hoc — his own namespace logic turns out to be an instance of the construction. In the Hyperon collaboration OSLF is the proposed route to a type system for MeTTa carrying spatial and behavioural information. He also frames it commercially, as F1R3FLY does: types as a query language, so a repository can be searched by what its programs do rather than by their metadata.</div>
+  <p class="trelated">See also <a href="#logic-as-a-distributive-law">logic as a distributive law</a>, <a href="#spatial-behavioural-types">spatial behavioural types</a>, <a href="#namespace-logic">namespace logic</a>, <a href="#metta">metta</a>, <a href="#wysiwyg-operational-semantics">wysiwyg operational semantics</a></p>
+  <div class="chips"><span class="chip">category theory</span><span class="chip">type theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://raw.githubusercontent.com/leithaus/rho4u/main/oslf/oslf.pdf" rel="noopener noreferrer">Lucius Gregory Meredith &amp; Mike Stay, &quot;Operational semantics in logical form&quot; (2023); cited as [Mer23] in Goertzel et al., &quot;OpenCog Hyperon,&quot; arXiv:2310.18318</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="policy-as-types">
+  <h3 class="tterm">Policy as Types
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a security policy is a proposition; a program that obeys it is the proof</p>
+  <div class="tbody">The proposal that the policies governing an object-capability system — who may do what to whom, under which conditions — be written as types rather than as prose or as run-time checks. The move goes through the Curry-Howard isomorphism: if a policy is a proposition, then a program satisfying it is a proof of that proposition, and the type checker is the enforcement mechanism. Violations are rejected before deployment instead of detected after it, and the policy travels with the code as part of its published interface rather than living in a separate document.
+    <br><br>
+    <strong>In Meredith's work:</strong> written with Mike Stay and Sophia Drossopoulou, taking up Drossopoulou and Noble's argument that object-capability systems need any means at all of expressing policy. Their vehicle is a behavioural type system for the rho-calculus, and that choice is the point: policies about a concurrent system are claims about interaction over time, which a behavioural type can state and an ordinary data type cannot. It is the earliest clean statement of the thread running through all his later work — that the type system is where a system's security and liveness commitments belong.</div>
+  <p class="trelated">See also <a href="#spatial-behavioural-types">spatial behavioural types</a>, <a href="#namespace-logic">namespace logic</a>, <a href="#unforgeable-name">unforgeable name</a>, <a href="#rho-calculus">rho calculus</a>, <a href="#oslf">oslf</a></p>
+  <div class="chips"><span class="chip">security</span><span class="chip">type theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1307.7766" rel="noopener noreferrer">Lucius G Meredith, Mike Stay &amp; Sophia Drossopoulou, &quot;Policy as Types,&quot; arXiv:1307.7766 (2013)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LR">R</h2><article class="term" id="reflection">
+  <h3 class="tterm">Reflection
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">quote a process to get a name; dereference a name to run its code</p>
+  <div class="tbody">Reflection in computing is a system's capacity to represent its own code as data it can inspect and manipulate, and then turn that data back into running code — the tradition running from Lisp's quote and eval through Brian Cantwell Smith's reflective interpreters. In the rho-calculus it is carried by two dual operators. Quoting, written @P, turns a process into a name; dereferencing, written *x, turns a name back into the process it names. Names are therefore the code of processes, reified as objects that other processes can send, pattern-match on, and construct.
+    <br><br>
+    <strong>In Meredith's work:</strong> reflection is not a convenience feature bolted onto a calculus but the thing that closes it. Because names are quoted processes, name-passing becomes code-passing, which yields higher-order behaviour without introducing process variables at all. He argues that a <em>dynamic</em> quote — assembling a process and only then reifying it as a name — is what buys computational completeness, and that it simultaneously does the work of the pi-calculus's nu operator. In Rholang the same pair surfaces as @ and *, and this reflective layer is what lets a contract treat another contract as data.</div>
+  <p class="trelated">See also <a href="#rho-calculus">rho calculus</a>, <a href="#name-equivalence">name equivalence</a>, <a href="#rholang">rholang</a>, <a href="#unforgeable-name">unforgeable name</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">process calculi</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.entcs.2005.05.016" rel="noopener noreferrer">L. G. Meredith &amp; Matthias Radestock, &quot;A Reflective Higher-order Calculus.&quot; Electronic Notes in Theoretical Computer Science 141(5):49-67 (2005). DOI 10.1016/j.entcs.2005.05.016</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="rho-calculus">
+  <h3 class="tterm">Rho-Calculus
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the process calculus that supplies its own names, by quoting processes</p>
+  <div class="tbody">A process calculus for concurrent communicating systems whose distinguishing move is that it supplies its own names. In Milner's pi-calculus the set of channel names is handed in from outside the theory; the rho-calculus instead builds names out of processes — a name is a quoted process, written @P — and processes out of names, in mutual recursion. The grammar is tiny: the null process, an input for(y &lt;- x)P, an output x!(Q), a dereference *x, and parallel composition P|Q. Communication is the only reduction rule, and there is no name-restriction operator at all.
+    <br><br>
+    <strong>In Meredith's work:</strong> he and Matthias Radestock introduced it in 2005 to answer a foundational question — is there a <em>closed</em> theory of processes, one in which the theory of names arises from and is wholly determined by the theory of processes? Quoting makes names structured and inspectable, so higher-order behaviour arrives without process variables, and replication and recursion become derivable rather than primitive. The consequence he leans on hardest is freshness: since @P is never among the free names of P, a fresh name is always constructible, which supplants the pi-calculus's nu operator entirely. Rholang, RChain and F1R3FLY are this calculus, implemented.</div>
+  <p class="trelated">See also <a href="#reflection">reflection</a>, <a href="#name-equivalence">name equivalence</a>, <a href="#rholang">rholang</a>, <a href="#mobile-process-calculi">mobile process calculi</a>, <a href="#namespace-logic">namespace logic</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">process calculi</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.entcs.2005.05.016" rel="noopener noreferrer">L. G. Meredith &amp; Matthias Radestock, &quot;A Reflective Higher-order Calculus.&quot; Electronic Notes in Theoretical Computer Science 141(5):49-67 (FInCo@ETAPS 2005). DOI 10.1016/j.entcs.2005.05.016</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="rholang">
+  <h3 class="tterm">Rholang
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the rho-calculus made into a deployable programming language</p>
+  <div class="tbody">The smart-contract language of RChain and now F1R3FLY, and a direct implementation of the rho-calculus. Programs are processes; there are no variables and no mutable global state, only messages sent and received over names. Everything is a process, literals included — numbers, booleans and strings are terms on a level with the process constructors, in the way that they are terms in the lambda-calculus. Contracts that do not contend for the same channel can be evaluated in parallel across cores and across validator nodes, because parallel composition is the language's basic connective rather than a library feature.
+    <br><br>
+    <strong>In Meredith's work:</strong> he states the design relation as a proportion — lambda-calculus is to ML as rho-calculus is to Rholang — and the point of it is that no mainstream language had ever been built out of a concurrency calculus the way SML was built out of the lambda-calculus. Rholang supplies what a deployable language needs and the bare calculus deliberately lacks: a <code>new</code> operator producing unforgeable names, ground types, pattern matching, and metered execution. It is also the compilation target for MeTTa in the Hyperon collaboration, which is how his concurrency work reaches multi-agent AI.</div>
+  <p class="trelated">See also <a href="#rho-calculus">rho calculus</a>, <a href="#unforgeable-name">unforgeable name</a>, <a href="#rspace">rspace</a>, <a href="#correct-by-construction">correct by construction</a>, <a href="#metta">metta</a></p>
+  <div class="chips"><span class="chip">language</span><span class="chip">blockchain</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2305.17218" rel="noopener noreferrer">Lucius Gregory Meredith, Ben Goertzel, Jonathan Warrell &amp; Adam Vandervorst, &quot;Meta-MeTTa: an operational semantics for MeTTa,&quot; arXiv:2305.17218 (2023), section 2.1; and Meredith &amp; Stay, &quot;Operational semantics in logical form,&quot; section 8.1</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="rspace">
+  <h3 class="tterm">RSpace
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a key-value store that keeps continuations next to data</p>
+  <div class="tbody">The storage engine underneath the RChain and F1R3FLY node software. Meredith describes it, in the Hyperon paper, as "a novel key-value database (KVDB) called RSpace" whose "main novelty is that both data and continuations are stored at keys in RSpace." A send parks data at a name; a receive parks a continuation — the remainder of the program — at that same name; when the two match, the store fires the continuation on the data. Execution is therefore the store doing lookups and matches, not an interpreter walking a call stack.
+    <br><br>
+    <strong>In Meredith's work:</strong> this is where the rho-calculus's single communication rule becomes an implementation. Matching at a key is guarded by name equivalence and by pattern matching, so unrelated names never contend and independent communications commit in parallel; his stated figure is roughly a thousand committed, durable data transfers per second per processor, scaling as the network adds nodes with more processors. It is also why the execution history is replayable and auditable — the store's contents <em>are</em> the state. Linda-style tuple spaces are the ancestor; storing continuations alongside data is the departure.</div>
+  <p class="trelated">See also <a href="#rholang">rholang</a>, <a href="#correct-by-construction">correct by construction</a>, <a href="#namespace-sharding">namespace sharding</a>, <a href="#metta">metta</a>, <a href="#name-equivalence">name equivalence</a></p>
+  <div class="chips"><span class="chip">implementation</span><span class="chip">concurrency</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2310.18318" rel="noopener noreferrer">Ben Goertzel et al., &quot;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond,&quot; arXiv:2310.18318 (2023), section on the MeTTa/Rholang integration, quoting Meredith directly</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LS">S</h2><article class="term" id="spatial-behavioural-types">
+  <h3 class="tterm">Spatial-Behavioural Types
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">types that say where a program&#x27;s parts sit and what they will do next</p>
+  <div class="tbody">A type discipline for concurrent programs carrying two kinds of content. Spatial types describe the structure of a running system — that it decomposes into these parts, that a subterm sits in that position — and descend from the spatial logics of Caires and Cardelli. Behavioural types describe what the system will do over time — that a communication is eventually blocked, that a resource is eventually released — the province of session and behavioural type systems. Between them they catch classes of error, liveness and security failures, that mainstream type systems are structurally unable to see: Java's cannot catch liveness errors, Rust's cannot catch security errors.
+    <br><br>
+    <strong>In Meredith's work:</strong> his standing complaint is that these techniques have been understood for thirty years and still are not in working programmers' hands, and his answer is to stop hand-crafting them — OSLF generates one from a language's operational semantics. He then puts the result to a second use he rates equally highly: search. A type expressive enough to tell <code>sort</code> from <code>shuffle</code>, which share a signature, turns type checking into a query engine over code. That is the same ambition as his 2006 argument about biological data, moved to a new corpus.</div>
+  <p class="trelated">See also <a href="#logic-as-a-distributive-law">logic as a distributive law</a>, <a href="#oslf">oslf</a>, <a href="#namespace-logic">namespace logic</a>, <a href="#policy-as-types">policy as types</a>, <a href="#rholang">rholang</a></p>
+  <div class="chips"><span class="chip">type theory</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1610.02247" rel="noopener noreferrer">Mike Stay &amp; Lucius Gregory Meredith, &quot;Logic as a distributive law,&quot; arXiv:1610.02247 (2016); Meredith &amp; Stay, &quot;Operational semantics in logical form&quot; (2023)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LU">U</h2><article class="term" id="unforgeable-name">
+  <h3 class="tterm">Unforgeable Name
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">a channel you cannot construct, only be handed</p>
+  <div class="tbody">A channel created by Rholang's <code>new</code> operator. Such a channel has no source-level representation: there is no production in the language that turns its bits back into a name, even though on a public blockchain those bits are plainly visible. The only way to obtain one is to be handed it by something that already holds it. This is the object-capability discipline inherited from the Actor and E-language traditions — possession of the reference <em>is</em> the permission, and authority spreads only by explicit delegation, never by guessing.
+    <br><br>
+    <strong>In Meredith's work:</strong> unforgeable names are how the rho-calculus's reflective openness is made safe in practice. Reflection means any process can be quoted into a name, so without a private construct every channel would in principle be constructible; <code>new</code> restores the scoping the bare calculus does without. They also draw the hard edge of an RChain shard: validators in one shard may be clients of another but cannot exchange unforgeable names, so object-capability security does not cross the shard boundary. That is the cost he states plainly for sharding, rather than the one he hides.</div>
+  <p class="trelated">See also <a href="#rholang">rholang</a>, <a href="#namespace">namespace</a>, <a href="#namespace-sharding">namespace sharding</a>, <a href="#policy-as-types">policy as types</a>, <a href="#rho-calculus">rho calculus</a></p>
+  <div class="chips"><span class="chip">security</span><span class="chip">language</span></div>
+  <p class="tprov"><a class="tsource" href="https://rholang.github.io/docs/names-processes/" rel="noopener noreferrer">&quot;Names and Processes&quot; and &quot;Shards in RChain,&quot; Rholang / RChain developer documentation</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LW">W</h2><article class="term" id="wysiwyg-operational-semantics">
+  <h3 class="tterm">WYSIWYG Operational Semantics
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the state of the machine is the text of the program</p>
+  <div class="tbody">A property of a semantics, named with the old word-processing acronym. A semantics is WYSIWYG when the states of the abstract machine are exactly the terms of the language: the lambda-calculus, the pi-calculus and the rho-calculus all qualify. The JVM does not — a JVM state is a term plus a stack, a heap and several registers — and neither does the SECD machine. The practical consequence is that static analysis only ever has to look at program text, because there is no hidden machine state for an analyser to have to model.
+    <br><br>
+    <strong>In Meredith's work:</strong> he raises it inside a larger argument that a language's semantics should have a specific shape — an algebra of states given by a grammar (a monad), a structural congruence quotienting it (an algebra of that monad), and Plotkin-style SOS rewrite rules — a shape he says physics, mathematics and computer science independently converged on. WYSIWYG is the extra property that makes such a presentation analysable and makes OSLF-generated type systems tractable. It is also what lets him compile MeTTa's register machine into Rholang and still prove things about the result.</div>
+  <p class="trelated">See also <a href="#rho-calculus">rho calculus</a>, <a href="#correct-by-construction">correct by construction</a>, <a href="#metta">metta</a>, <a href="#rholang">rholang</a>, <a href="#mobile-process-calculi">mobile process calculi</a></p>
+  <div class="chips"><span class="chip">semantics</span><span class="chip">verification</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2305.17218" rel="noopener noreferrer">Lucius Gregory Meredith, Ben Goertzel, Jonathan Warrell &amp; Adam Vandervorst, &quot;Meta-MeTTa: an operational semantics for MeTTa,&quot; arXiv:2305.17218 (2023), section 2.1</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

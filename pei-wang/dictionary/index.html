@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pei Wang — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Pei Wang · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/pei-wang/'>Pei Wang</a> &middot; concept dictionary</p>
+    <h1>Reading Pei Wang in the original</h1>
+    <p class="tagline">17 terms, 8 of them Wang&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LA">A</a> <a href="#LB">B</a> <a href="#LC">C</a> <a href="#LE">E</a> <a href="#LI">I</a> <a href="#LN">N</a> <a href="#LR">R</a> <a href="#LT">T</a></p>
+  </header>
+  <h2 class="tletter" id="LA">A</h2><article class="term" id="aikr">
+  <h3 class="tterm">AIKR (Assumption of Insufficient Knowledge and Resources)
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the constraint that a mind never has enough of either</p>
+  <div class="tbody">AIKR is the stipulation that an intelligent system must solve problems with knowledge and resources that are insufficient for those problems. Wang unpacks it into three concrete properties. The system is <em>finite</em>: a constant number of processors and a constant amount of memory. It is <em>real-time</em>: new knowledge and problems arrive at any moment, usually with time requirements attached. And it is <em>open</em>: any content is admissible so long as the format is recognisable, including inconsistent information and problems nobody anticipated. A system that always finds the best solution is, by definition, not working under AIKR.
+    <br><br>
+    <strong>In Wang's work:</strong> AIKR is not a limitation to be engineered away — it is the premise everything else in NARS is derived from. Because knowledge is insufficient, no belief can be an axiom with a fixed truth value; because resources are insufficient, a problem has no fixed computational complexity and is solved case by case rather than by algorithm. Wang's sharper claim is that the standard foundations — Turing machines, first-order logic, probability theory, decision theory — each quietly assume some sufficiency, so none can be patched into obedience. AIKR needs a new theory, not an extension of an old one.</div>
+  <p class="trelated">See also <a href="#nars">nars</a>, <a href="#intelligence">intelligence</a>, <a href="#relative-rationality">relative rationality</a>, <a href="#non-axiomatic-logic">non axiomatic logic</a>, <a href="#budget">budget</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">foundational assumption</span><span class="chip">AGI theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/Publication/AIKR.pdf" rel="noopener noreferrer">Wang, P. (2009) &quot;Insufficient Knowledge and Resources — A Biological Constraint and Its Functional Implications.&quot; Papers from the AAAI 2009 Fall Symposium on Biologically Inspired Cognitive Architectures, FS-09-01, pp. 88-93, Arlington, Virginia.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LB">B</h2><article class="term" id="budget">
+  <h3 class="tterm">Budget
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the attention NARS pays, spent like money</p>
+  <div class="tbody">Every item in NARS memory — concept, task, belief link — carries a budget: a triple (p, d, q) of priority, durability and quality. Priority governs how likely the item is to be selected next; durability governs how fast that priority decays each time it is used; quality sets the floor below which forgetting will not push it. Items are held in "bags", fixed-capacity structures that select probabilistically according to the priority distribution, so more valuable items are simply accessed more often.
+    <br><br>
+    <strong>In Wang's work:</strong> Budget is how AIKR becomes machinery. Because storage and time are constant, forgetting is a required operation rather than a defect, and every question about attention becomes a question about how priority is assigned and readjusted after each inference step. Wang draws a consequence that is deliberately uncomfortable for computer science: a problem solved by NARS has no fixed computational complexity, since its resource cost varies with context, and the same task posed twice may be processed by a different path and answered differently.</div>
+  <p class="trelated">See also <a href="#aikr">aikr</a>, <a href="#concept">concept</a>, <a href="#choice">choice</a>, <a href="#nars">nars</a>, <a href="#relative-rationality">relative rationality</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">control mechanism</span><span class="chip">resource allocation</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/Publication/OpenNARS.pdf" rel="noopener noreferrer">Hammer, P., Lofthouse, T. &amp; Wang, P. (2016) &quot;The OpenNARS Implementation of the Non-Axiomatic Reasoning System.&quot; Proceedings of AGI-16, New York City.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LC">C</h2><article class="term" id="choice">
+  <h3 class="tterm">Choice
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">picking between two answers that cannot both be used</p>
+  <div class="tbody">Choice is the rule NARS applies when two judgments compete and cannot be merged. If they share content but their evidence overlaps, the system has no resources to disentangle the shared part, so it simply takes the one with higher confidence — the one resting on more evidence. If they differ in content, as two candidate answers to one question do, it compares them by expectation, e = c(f − ½) + ½, a single number that folds frequency toward indifference in proportion to the system's ignorance.
+    <br><br>
+    <strong>In Wang's work:</strong> Expectation is Wang's betting quotient: at c = 0 it is ½, so the system is indifferent between a statement and its negation, and as confidence rises the frequency is squashed less. This is how a two-number truth value yields a one-dimensional preference without collapsing into probability. Choice also fixes the status of a NARS answer — it is the best candidate found under the current budget, not the correct one, and the same question asked later may be answered differently. In Wang's own layout of the rules, revision and choice sit together, before the syllogisms that derive new content.</div>
+  <p class="trelated">See also <a href="#truth-value">truth value</a>, <a href="#confidence">confidence</a>, <a href="#revision">revision</a>, <a href="#budget">budget</a>, <a href="#relative-rationality">relative rationality</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">inference rule</span><span class="chip">decision making</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/Publication/confidence.pdf" rel="noopener noreferrer">Wang, P. (2001) &quot;Confidence as Higher-Order Uncertainty.&quot; Proceedings of the Second International Symposium on Imprecise Probabilities and Their Applications (ISIPTA &#x27;01), pp. 352-361, section 3.2.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="concept">
+  <h3 class="tterm">Concept
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">a term&#x27;s neighbourhood, and the unit resources are spent on</p>
+  <div class="tbody">A concept in NARS is named by a term and holds everything directly associated with it — the beliefs, tasks, goals and links whose statements contain that term. Memory is a network of such concepts, and the concept is the unit of both storage and processing: each inference step selects a concept first, then a task and a belief within it. A concept does not correspond to an external object. It is a summary and abstraction of a recurring pattern in the system's experience, which may be linguistic, sensorimotor or internal.
+    <br><br>
+    <strong>In Wang's work:</strong> With Thórisson, Wang generalises this into a position — Concept-Centered Knowledge Representation — arguing that neither the symbolic nor the sub-symbolic tradition has produced a unified theory of general intelligence, and that a "middle-out" concept level, built on knowledge graphs generated and managed in situ, captures what both miss. NARS is offered as one worked instance and AERA as another. It is also why Wang insists NARS is neither symbolic nor sub-symbolic: the term is a symbol, but the concept it names is a graded, prioritised, shifting body of experience.</div>
+  <p class="trelated">See also <a href="#narsese">narsese</a>, <a href="#budget">budget</a>, <a href="#experience-grounded-semantics">experience grounded semantics</a>, <a href="#nars">nars</a>, <a href="#extension-and-intension">extension and intension</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">knowledge representation</span><span class="chip">memory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-031-96325-4_2" rel="noopener noreferrer">Wang, P. &amp; Thórisson, K. R. (2025) &quot;Concept-Centered Knowledge Representation: A &#x27;Middle-Out&#x27; Approach Fusing the Symbolic-Subsymbolic Divide.&quot; International Workshop on Situated Self-Guided Learning, LNCS 15457, pp. 10-52. DOI 10.1007/978-3-031-96325-4_2</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="confidence">
+  <h3 class="tterm">Confidence
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">higher-order uncertainty — how uncertain the uncertainty is</p>
+  <div class="tbody">Frequency alone cannot distinguish one black crow from ten thousand black crows — both give f = 1. Confidence measures that difference. Defined as c = w/(w + k), it is the ratio of the evidence the system has to the evidence it will have once a constant amount k more arrives. It increases monotonically with evidence, is 0 when there is none, and approaches but never reaches 1. Equivalently, its complement k/(w + k) is the width of the interval within which the frequency can still move in the near future.
+    <br><br>
+    <strong>In Wang's work:</strong> Wang treats confidence as the relative <em>stability</em> of a first-order judgment, not as a probability about a probability. For empirical beliefs c never reaches 1, which is what keeps them revisable; c = 1 is reserved for analytic knowledge such as mathematical convention, which is not a summary of experience. The constant k he calls a personality parameter — a larger k makes a system more prudent, weighting quantity of evidence over frequency — and says there is no optimum value for it. Because f and c are independent, a belief can be strongly positive and barely supported at once.</div>
+  <p class="trelated">See also <a href="#truth-value">truth value</a>, <a href="#evidence">evidence</a>, <a href="#revision">revision</a>, <a href="#choice">choice</a>, <a href="#aikr">aikr</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">uncertainty</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/Publication/confidence.pdf" rel="noopener noreferrer">Wang, P. (2001) &quot;Confidence as Higher-Order Uncertainty.&quot; Proceedings of the Second International Symposium on Imprecise Probabilities and Their Applications (ISIPTA &#x27;01), pp. 352-361, Ithaca, New York.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LE">E</h2><article class="term" id="evidence">
+  <h3 class="tterm">Evidence
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the only thing a belief is made of</p>
+  <div class="tbody">In NARS, evidence for a statement S → P is counted in terms. A term M lying in the extensions of both S and P, or in the intensions of both P and S, is a piece of positive evidence; one lying in S's extension but not P's, or in P's intension but not S's, is negative. So w⁺ = |S<sup>E</sup> ∩ P<sup>E</sup>| + |P<sup>I</sup> ∩ S<sup>I</sup>|, w⁻ = |S<sup>E</sup> − P<sup>E</sup>| + |P<sup>I</sup> − S<sup>I</sup>|, and w = w⁺ + w⁻. Every degree of belief in the system is a function of these three counts.
+    <br><br>
+    <strong>In Wang's work:</strong> Wang's comparative argument is that one number is not enough. Binary approaches represent conclusive evidence cleanly and mishandle inconclusive evidence; single-number approaches such as probability or fuzzy membership express a degree of belief but carry no record of how much evidence produced it, so they have no principled rule for revising it. Any system open to new evidence therefore needs at least two numbers per belief. He is also careful that the system does not literally tally observations: the amount of evidence is an idealised meter-stick, a strength held "as if" that many tests had been run.</div>
+  <p class="trelated">See also <a href="#truth-value">truth value</a>, <a href="#confidence">confidence</a>, <a href="#extension-and-intension">extension and intension</a>, <a href="#inheritance">inheritance</a>, <a href="#revision">revision</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">uncertainty</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.2478/v10229-011-0003-7" rel="noopener noreferrer">Wang, P. (2009) &quot;Formalization of Evidence: A Comparative Study.&quot; Journal of Artificial General Intelligence 1(1):25-53. DOI 10.2478/v10229-011-0003-7</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="experience-grounded-semantics">
+  <h3 class="tterm">Experience-Grounded Semantics
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">truth and meaning defined by what the system has been through</p>
+  <div class="tbody">A semantic theory says how a formal language relates to its environment: how sentences get truth values and how words get meanings. Model-theoretic semantics does this by mapping the language onto a model of the world. Experience-grounded semantics defines both notions with respect to the system's own experience instead — the truth value of a statement indicates the amount of evidence available for it, and the meaning of a term is its experienced relations with other terms, specified concretely as that term's extension and intension.
+    <br><br>
+    <strong>In Wang's work:</strong> The move is forced by AIKR: a model-theoretic semantics presupposes exactly the sufficiency of knowledge the system does not have. Wang draws out consequences he is unwilling to soften — meaning is subjective but not arbitrary; only part of a term's meaning is active in any given inference; meaning shifts with time and context, because which beliefs are reachable depends on priority. He also uses it to dissolve the symbol-grounding problem: symbols in NARS are already grounded, in experience, and that experience can be linguistic rather than sensorimotor without being any less real.</div>
+  <p class="trelated">See also <a href="#inheritance">inheritance</a>, <a href="#extension-and-intension">extension and intension</a>, <a href="#truth-value">truth value</a>, <a href="#evidence">evidence</a>, <a href="#non-axiomatic-logic">non axiomatic logic</a>, <a href="#nars">nars</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">semantics</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.cogsys.2004.08.003" rel="noopener noreferrer">Wang, P. (2005) &quot;Experience-grounded semantics: a theory for intelligent systems.&quot; Cognitive Systems Research 6(4):282-302. DOI 10.1016/j.cogsys.2004.08.003</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="extension-and-intension">
+  <h3 class="tterm">Extension and Intension
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">instances and properties, both defined inside the language</p>
+  <div class="tbody">For a term T, its extension T<sup>E</sup> is the set of terms x with x → T — its known specialisations, roughly its instances. Its intension T<sup>I</sup> is the set of terms x with T → x — its known generalisations, roughly its properties. Both are relative to the system's experience, and together they constitute the meaning of T. Every statement the system holds reveals part of the intension of its subject and part of the extension of its predicate, so the two sets grow as experience accumulates.
+    <br><br>
+    <strong>In Wang's work:</strong> Traditionally extension points at objects in a physical world and intension at a concept in a Platonic one; both reach outside the language. Wang defines both <em>inside</em> it, as the two sides of an inheritance relation, while keeping the intuition that extension means instances and intension means properties. The symmetry is deliberate and load-bearing: evidence is counted extensionally and intensionally at once, which is precisely why he denies that the frequency of S → P is the conditional probability of P given S — the latter is purely extensional. Compound terms in NAL-3 are formed by intersecting, uniting and differencing these sets.</div>
+  <p class="trelated">See also <a href="#inheritance">inheritance</a>, <a href="#experience-grounded-semantics">experience grounded semantics</a>, <a href="#evidence">evidence</a>, <a href="#concept">concept</a>, <a href="#term-logic">term logic</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">semantics</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/j.cogsys.2004.08.003" rel="noopener noreferrer">Wang, P. (2005) &quot;Experience-grounded semantics: a theory for intelligent systems.&quot; Cognitive Systems Research 6(4):282-302, sections 3.1 and 4.3. DOI 10.1016/j.cogsys.2004.08.003</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LI">I</h2><article class="term" id="inheritance">
+  <h3 class="tterm">Inheritance
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the copula that lets one term stand in for another</p>
+  <div class="tbody">Inheritance is the basic copula of Narsese, written S → P. It is defined by two properties, reflexivity and transitivity, and reads roughly as "S is a kind of P": the subject is a specialisation of the predicate, the predicate a generalisation of the subject. Formally, S → P holds exactly when S's extension is included in P's and P's intension is included in S's — P inherits the extension of S, and S inherits the intension of P. Everything else in the language is built on top of it.
+    <br><br>
+    <strong>In Wang's work:</strong> Wang treats inheritance as substitutability rather than set membership: knowing S → P means S can replace P in statements of the form P → x, and P can replace S in statements of the form x → S. That two-way reading is what makes the copula do semantic work. It also generates the definition of evidence — a term counted on the extension side or the intension side confirms or disconfirms the relation — so degrees of belief fall out of the copula rather than being bolted on. Inheritance's variants (similarity, instance, property) and higher-order forms (implication, equivalence) are introduced in later layers.</div>
+  <p class="trelated">See also <a href="#term-logic">term logic</a>, <a href="#extension-and-intension">extension and intension</a>, <a href="#narsese">narsese</a>, <a href="#evidence">evidence</a>, <a href="#experience-grounded-semantics">experience grounded semantics</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">logic</span><span class="chip">knowledge representation</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-540-68677-4_2" rel="noopener noreferrer">Wang, P. (2007) &quot;The Logic of Intelligence.&quot; In B. Goertzel &amp; C. Pennachin (eds.), Artificial General Intelligence, Cognitive Technologies, Springer, pp. 31-62. DOI 10.1007/978-3-540-68677-4_2</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="intelligence">
+  <h3 class="tterm">Intelligence
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">adaptation with insufficient knowledge and resources</p>
+  <div class="tbody">Wang's working definition: intelligence is the ability of an information-processing system to adapt to its environment while working with insufficient knowledge and resources. "Adapt" means two things — using past experience to guide the handling of the present and the prediction of the future, and using bounded resource supplies to meet unbounded demands. He judges any candidate definition against four criteria: it should resemble the word's common usage, draw a sharp boundary, lead to fruitful research, and be as simple as possible.
+    <br><br>
+    <strong>In Wang's work:</strong> The definition does load-bearing work. It makes intelligence a single principle rather than a list of capabilities, which is why NARS is a unified model instead of an integration of techniques. It aims NARS away from human-likeness — Wang rejects the Turing Test as a target, since a machine's experience will not resemble a human's — away from any specific application, and away from approximating brain structure. It also implies that problem-solving power is not the measure: a system that solves everything perfectly is by definition not working under AIKR. And it gives AI an identity distinct from computer science, psychology and applied statistics.</div>
+  <p class="trelated">See also <a href="#aikr">aikr</a>, <a href="#relative-rationality">relative rationality</a>, <a href="#nars">nars</a>, <a href="#experience-grounded-semantics">experience grounded semantics</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">definition</span><span class="chip">AGI theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.2478/jagi-2019-0002" rel="noopener noreferrer">Wang, P. (2019) &quot;On Defining Artificial Intelligence.&quot; Journal of Artificial General Intelligence 10(2):1-37. DOI 10.2478/jagi-2019-0002</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LN">N</h2><article class="term" id="nars">
+  <h3 class="tterm">NARS
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the reasoning system built to be a mind, not a prover</p>
+  <div class="tbody">NARS, the Non-Axiomatic Reasoning System, is the AGI project Wang has developed since the 1980s. It has a logic part — the formal language Narsese, an experience-grounded semantics, and a set of inference rules — and a control part: a memory organised into concepts, plus a mechanism that distributes finite time and space among competing tasks. Its experience is a stream of input sentences, each a task: knowledge to absorb, a question to answer, or a goal to achieve. Tasks are processed by inference against the system's beliefs.
+    <br><br>
+    <strong>In Wang's work:</strong> NARS is a unified design, not a toolbox. Learning, perceiving, planning, predicting, remembering, problem solving and decision making are meant to be aspects of one inference-plus-control process, not separate modules with separate mechanisms. Wang builds it in layers, NAL-1 through NAL-9, each extending grammar, rules and control together, so the system is complete at every stage rather than a fragment awaiting the next. He treats it as simultaneously a descriptive theory of human intelligence and a normative theory of machine intelligence — and, because it adapts to its own experience, as situated and embodied even when its only channel is symbolic.</div>
+  <p class="trelated">See also <a href="#aikr">aikr</a>, <a href="#non-axiomatic-logic">non axiomatic logic</a>, <a href="#narsese">narsese</a>, <a href="#concept">concept</a>, <a href="#budget">budget</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">cognitive architecture</span><span class="chip">system</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/Publication/thesis.pdf" rel="noopener noreferrer">Wang, P. (1995) &quot;Non-Axiomatic Reasoning System: Exploring the Essence of Intelligence.&quot; Ph.D. Dissertation, Indiana University (Computer Science and Cognitive Science).</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="narsese">
+  <h3 class="tterm">Narsese
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the formal language NARS thinks and talks in</p>
+  <div class="tbody">Narsese is the formal language on which NAL is defined and through which NARS communicates with its environment. Its atoms are terms; its statements link terms with copulas, the most basic being inheritance, written S → P. Language and logic are extended together, layer by layer: NAL-2 adds similarity, instance and property; NAL-3 and NAL-4 build compound terms by intersection, union, difference, product and image; NAL-5 and NAL-6 add implication, equivalence and variables; NAL-7 and NAL-8 add events, operations and goals.
+    <br><br>
+    <strong>In Wang's work:</strong> The layering is the design, not a convenience — at each level expressive power, semantics and rule set grow in step, so every layer is a working logic rather than a fragment. Narsese is deliberately term-oriented rather than predicate-oriented, so two premises interact only when they share a term, which hands the control mechanism a cheap relevance test. Arbitrary relations that cannot be copulas are reached through product and image, and their meaning is fixed by the system's experience rather than built in. Sentences also carry a truth value and a budget alongside their content.</div>
+  <p class="trelated">See also <a href="#non-axiomatic-logic">non axiomatic logic</a>, <a href="#inheritance">inheritance</a>, <a href="#term-logic">term logic</a>, <a href="#truth-value">truth value</a>, <a href="#nars">nars</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">formal language</span><span class="chip">knowledge representation</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/NARS-Intro.html" rel="noopener noreferrer">Wang, P. &quot;A Logical Model of Intelligence — An Introduction to NARS.&quot; On-line document, Temple University; January 2025 revision.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="non-axiomatic-logic">
+  <h3 class="tterm">Non-Axiomatic Logic (NAL)
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a logic in which nothing is ever an axiom</p>
+  <div class="tbody">NAL is the logic NARS reasons in, and its name records what it denies: none of the statements it handles, as premise or as conclusion, has the standing of an axiom with a fixed truth value. Every belief is a summary of the system's experience, carries a degree of evidential support, and stays revisable. NAL has a term-oriented language, an experience-grounded semantics, and syllogistic rules that uniformly represent randomness, fuzziness and ignorance while uniformly carrying out deduction, abduction, induction and revision.
+    <br><br>
+    <strong>In Wang's work:</strong> Wang sets NAL against mathematical logic, which was built for theorem proving — domain knowledge stated as axioms, truth-preserving rules, resource cost ignored so long as it is finite. In NAL a rule is <em>valid</em> not because it derives absolute truth from absolute truth, but because its conclusion is supported by the evidence the premises provide. He also defines an idealised Inheritance Logic (IL) that does assume sufficient knowledge, used purely as a boundary condition against which NAL is designed. NAL is not classical, fuzzy, probabilistic, relevance or non-monotonic logic, though it borrows an intuition from each.</div>
+  <p class="trelated">See also <a href="#nars">nars</a>, <a href="#narsese">narsese</a>, <a href="#aikr">aikr</a>, <a href="#term-logic">term logic</a>, <a href="#experience-grounded-semantics">experience grounded semantics</a>, <a href="#truth-value">truth value</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">formal theory</span><span class="chip">logic</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/0888-613X(94)90021-3" rel="noopener noreferrer">Wang, P. (1994) &quot;From inheritance relation to nonaxiomatic logic.&quot; International Journal of Approximate Reasoning 11(4):281-319. DOI 10.1016/0888-613X(94)90021-3</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LR">R</h2><article class="term" id="relative-rationality">
+  <h3 class="tterm">Relative Rationality
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">being right relative to what you know and what you can afford</p>
+  <div class="tbody">Rationality normally means conforming to a standard fixed outside the reasoner — classical logic, probability theory, expected-utility maximisation. Wang's relative rationality replaces that external standard with the reasoner's own situation: a conclusion is rational if it is the best the system can find given the knowledge it actually has and the processing time it can actually spend. Validity is therefore assessed against available evidence at that moment, not against an objective reality and not against current human opinion.
+    <br><br>
+    <strong>In Wang's work:</strong> This is why a NARS answer never closes a question. Even after the system produces a solution it still has insufficient knowledge and resources for that problem, and more evidence or more time can change the answer. Wang notes the intuition overlaps with Simon's bounded rationality but calls his version more concrete and more restrictive, since AIKR is stated as a hard requirement rather than a description of human limitation. Relative rationality is also what licenses him to call NAL's rules valid: they are justified by evidential support, not by truth preservation.</div>
+  <p class="trelated">See also <a href="#intelligence">intelligence</a>, <a href="#aikr">aikr</a>, <a href="#truth-value">truth value</a>, <a href="#choice">choice</a>, <a href="#non-axiomatic-logic">non axiomatic logic</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">epistemology</span><span class="chip">AGI theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://proceedings.mlr.press/v192/wang22a/wang22a.pdf" rel="noopener noreferrer">Wang, P. (2022) &quot;Intelligence: From Definition to Design.&quot; Proceedings of the Third International Workshop on Self-Supervised Learning, PMLR 192:35-47.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="revision">
+  <h3 class="tterm">Revision
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the rule that merges evidence from two sources</p>
+  <div class="tbody">Revision takes two judgments with the same content but distinct evidential sources — S → P ⟨f₁, c₁⟩ and S → P ⟨f₂, c₂⟩ — and merges them into one. The truth-value function is derived from a single commitment: amounts of evidence add. The conclusion's frequency is therefore a weighted average of the two, pulled toward whichever premise rests on more evidence, and its confidence is never lower than either premise's, because the conclusion rests on more evidence than either premise alone.
+    <br><br>
+    <strong>In Wang's work:</strong> Revision is where "non-axiomatic" bites hardest. Wang's standing objection to Bayesianism is that it supplies no general rule for revising a belief; the two-number truth value exists so that this rule can be written at all. The merge is order-independent, a judgment with zero confidence cannot revise anything, and it is only licensed when the two premises' evidence does not overlap — which NARS checks through the evidential stamp attached to each sentence. Applied to abductive and inductive conclusions, revision is how the system converts cheap guesses into stable, better-supported generalisations and explanations.</div>
+  <p class="trelated">See also <a href="#truth-value">truth value</a>, <a href="#confidence">confidence</a>, <a href="#evidence">evidence</a>, <a href="#choice">choice</a>, <a href="#term-logic">term logic</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">inference rule</span><span class="chip">belief update</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/Publication/syllogism.pdf" rel="noopener noreferrer">Wang, P. (2000) &quot;Unified Inference in Extended Syllogism.&quot; In P. A. Flach &amp; A. C. Kakas (eds.), Abduction and Induction: Essays on their Relation and Integration, Kluwer Academic Publishers, pp. 117-129.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LT">T</h2><article class="term" id="term-logic">
+  <h3 class="tterm">Term Logic
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">Aristotle&#x27;s format, not Frege&#x27;s</p>
+  <div class="tbody">Term logic, the tradition running from Aristotle's syllogism, represents knowledge as subject–predicate statements linking two terms by a copula, and infers with syllogistic rules: two premises sharing a term yield a conclusion linking the two unshared terms. Predicate logic, the rival tradition from Frege, Russell and Whitehead, uses propositions, quantifiers and truth-functional connectives instead. In term logic deduction, abduction and induction differ purely syntactically, by where the shared term sits — subject of one premise and predicate of the other, predicate of both, or subject of both.
+    <br><br>
+    <strong>In Wang's work:</strong> Wang revives term logic because AIKR makes it practical, not out of antiquarianism. The shared-term requirement gives the control mechanism a cheap relevance test: for a task about S → P, only knowledge mentioning S or P can interact with it, so premises are found by clustering rather than by search — which is exactly how NARS memory is organised into concepts. It also lets deduction, abduction, induction, comparison, analogy and revision be one uniform mechanism differing only in truth-value function, so they mix freely in a single derivation instead of being separate modes of reasoning.</div>
+  <p class="trelated">See also <a href="#inheritance">inheritance</a>, <a href="#narsese">narsese</a>, <a href="#non-axiomatic-logic">non axiomatic logic</a>, <a href="#revision">revision</a>, <a href="#extension-and-intension">extension and intension</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">logic</span><span class="chip">inference</span></div>
+  <p class="tprov"><a class="tsource" href="https://cis.temple.edu/~pwang/Publication/syllogism.pdf" rel="noopener noreferrer">Wang, P. (2000) &quot;Unified Inference in Extended Syllogism.&quot; In P. A. Flach &amp; A. C. Kakas (eds.), Abduction and Induction: Essays on their Relation and Integration, Kluwer Academic Publishers, pp. 117-129, section 1.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="truth-value">
+  <h3 class="tterm">Truth-Value
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the pair ⟨f, c⟩ that replaces true and false</p>
+  <div class="tbody">Every Narsese statement carries a truth value written ⟨f, c⟩, two real numbers in [0, 1]. Frequency f is the proportion of positive evidence among the evidence available now: f = w⁺/w. Confidence c is the proportion of current evidence among the evidence the system will hold in the near future, after a constant amount k of new evidence arrives: c = w/(w + k). The two are independent — knowing one tells you nothing about the other — and together they express everything the system knows about how well the statement is supported.
+    <br><br>
+    <strong>In Wang's work:</strong> ⟨f, c⟩ abolishes the true/false dichotomy without becoming a probability. Each statement has its own evidence space, fixed by the extension of its subject and the intension of its predicate, so different statements are judged against different bodies of evidence and belong to different distributions — which is why NAL's truth-value functions correspond to cross-distribution calculations that standard probability theory does not supply. Wang notes the same content can equivalently be given as two evidence counts or as a lower–upper frequency interval; the pair is simply the convenient form for inference and comparison.</div>
+  <p class="trelated">See also <a href="#evidence">evidence</a>, <a href="#confidence">confidence</a>, <a href="#revision">revision</a>, <a href="#choice">choice</a>, <a href="#non-axiomatic-logic">non axiomatic logic</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">uncertainty</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://proceedings.mlr.press/v159/wang22a/wang22a.pdf" rel="noopener noreferrer">Wang, P. (2021) &quot;A Unified Model of Reasoning and Learning.&quot; Proceedings of the Second International Workshop on Self-Supervised Learning, PMLR 159:28-48.</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

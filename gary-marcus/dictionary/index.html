@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gary Marcus — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Gary Marcus · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/gary-marcus/'>Gary Marcus</a> &middot; concept dictionary</p>
+    <h1>Reading Gary Marcus in the original</h1>
+    <p class="tagline">18 terms, 7 of them Marcus&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LA">A</a> <a href="#LC">C</a> <a href="#LD">D</a> <a href="#LE">E</a> <a href="#LI">I</a> <a href="#LN">N</a> <a href="#LO">O</a> <a href="#LP">P</a> <a href="#LR">R</a> <a href="#LS">S</a> <a href="#LT">T</a></p>
+  </header>
+  <h2 class="tletter" id="LA">A</h2><article class="term" id="abstract-rule-learning">
+  <h3 class="tterm">Abstract Rule Learning
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">infants generalising an algebra-like pattern to syllables they have never heard</p>
+  <div class="tbody">Abstract rule learning is the extraction of an identity-based pattern — ABB, AAB, ABA — from brief exposure, and its application to items that never appeared during training. In the 1999 study, seven-month-olds heard two minutes of an artificial grammar such as "la ta ta", then listened reliably longer to test strings violating that pattern, even though the test syllables shared no phonetic material with the habituation set. What the infants took away was a relation among positions, not a statistic over particular sounds.
+    <br><br>
+    <strong>In Marcus's work:</strong> this is his most-cited empirical anchor, and he uses it as a wedge. Transitional-probability and associative accounts predict no transfer once the syllables change; the infants transfer anyway, which he reads as evidence that the mind binds variables and applies an operation outside the set it was fit to. He runs the result in two directions at once: against eliminative connectionism as a theory of mind, and against pure-learning AI, since it shows the capacity for extrapolation arriving early, cheaply, and on almost no data.</div>
+  <p class="trelated">See also <a href="#algebraic-mind">algebraic mind</a>, <a href="#symbol-manipulation">symbol manipulation</a>, <a href="#extrapolation">extrapolation</a>, <a href="#innate-machinery">innate machinery</a></p>
+  <div class="chips"><span class="chip">developmental evidence</span><span class="chip">rule learning</span><span class="chip">keystone experiment</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1126/science.283.5398.77" rel="noopener noreferrer">Marcus, Vijayan, Bandi Rao &amp; Vishton (1999) &quot;Rule Learning by Seven-Month-Old Infants.&quot; Science 283(5398), 77-80. DOI 10.1126/science.283.5398.77</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="algebraic-mind">
+  <h3 class="tterm">Algebraic Mind
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a mind that computes over variables, not only over examples</p>
+  <div class="tbody">The claim that human cognition contains machinery of the same abstract kind as algebra: variables that stand for any member of a class, bindings of particular instances to those variables, and operations defined over the variables rather than over the instances. "Algebra" here is not school mathematics but the property that makes f = ma, or a line of code, work correctly for values it has never been given before. A mind with this machinery can extend a learned relation to genuinely novel material.
+    <br><br>
+    <strong>In Marcus's work:</strong> the 2001 book title is his, and its argument is conciliatory in form and hard in substance. He does not claim minds are not neural networks; he claims that whatever network a mind is, it must implement variable binding and structure-sensitive operations, and that a network can do so. The target is the narrower class of models built to do without them. The book fixes the test he has applied ever since to psychology and AI alike: free generalisation to novel instances, not accurate interpolation inside the space already sampled.</div>
+  <p class="trelated">See also <a href="#symbol-manipulation">symbol manipulation</a>, <a href="#operations-over-variables">operations over variables</a>, <a href="#eliminative-connectionism">eliminative connectionism</a>, <a href="#training-space">training space</a>, <a href="#abstract-rule-learning">abstract rule learning</a></p>
+  <div class="chips"><span class="chip">core thesis</span><span class="chip">book</span><span class="chip">cognitive science</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.7551/mitpress/1187.001.0001" rel="noopener noreferrer">Marcus (2001) The Algebraic Mind: Integrating Connectionism and Cognitive Science. MIT Press. DOI 10.7551/mitpress/1187.001.0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LC">C</h2><article class="term" id="cognitive-models">
+  <h3 class="tterm">Cognitive Models
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">an internal, updatable representation of one particular state of affairs</p>
+  <div class="tbody">In cognitive psychology, a cognitive model is the representation a mind accumulates about a specific situation — the characters in a story, their goals, the objects they have to hand, what happened when, and who knew what at which time. It is not general world knowledge but a running internal distillation of one scenario, revised as information arrives: told that a shelf holds two books and then that a third was added, you update to three without being told the total.
+    <br><br>
+    <strong>In Marcus's work:</strong> cognitive models are the last and, he argues, the hardest of his four steps toward robust AI, and the step in which the other three cash out. He distinguishes a <em>rich</em> cognitive model — dense with time points, beliefs and intentions — from what a next-token predictor maintains, which in his account is no persistent model at all. Building one requires structured representations, operations over variables and records for individuals; inferring the right model automatically, rather than hand-coding it as knowledge engineers have done, he treats as still unautomated.</div>
+  <p class="trelated">See also <a href="#deep-understanding">deep understanding</a>, <a href="#robust-artificial-intelligence">robust artificial intelligence</a>, <a href="#neurosymbolic-ai">neurosymbolic ai</a>, <a href="#symbol-manipulation">symbol manipulation</a></p>
+  <div class="chips"><span class="chip">roadmap</span><span class="chip">knowledge representation</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2002.06177" rel="noopener noreferrer">Marcus (2020) &quot;The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence&quot;, section 2.4. arXiv:2002.06177</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LD">D</h2><article class="term" id="deep-learning-is-hitting-a-wall">
+  <h3 class="tterm">Deep Learning Is Hitting a Wall
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the claim that scale buys fluency and leaves reliability where it was</p>
+  <div class="tbody">The argument that adding parameters, data and compute to deep networks keeps improving the things such networks are already good at — fluency, plausibility, coverage — while leaving untouched the failures that matter for deployment: reasoning, reliability, and behaviour in situations unlike the training data. The "wall" names a diagnosis rather than a prediction of imminent halt. Capability keeps climbing along one axis; the other axis barely moves, and it is the other axis that trust depends on.
+    <br><br>
+    <strong>In Marcus's work:</strong> he first posed it as a question in a 2018 section heading and made it a title in 2022, so the phrase marks a continuity rather than a new position. In the essay the wall is specifically the gap between fluency and trustworthiness — "making GPT-3-like models bigger makes them more fluent, but no more trustworthy" — and the way past it is architectural, not quantitative. Symbols, he writes there, "offer a principled mechanism for extrapolation: lawful procedures applicable universally", which is what a fit to a training distribution cannot supply.</div>
+  <p class="trelated">See also <a href="#scaling-laws">scaling laws</a>, <a href="#neurosymbolic-ai">neurosymbolic ai</a>, <a href="#extrapolation">extrapolation</a>, <a href="#distribution-shift">distribution shift</a>, <a href="#trustworthy-ai">trustworthy ai</a></p>
+  <div class="chips"><span class="chip">signature claim</span><span class="chip">polemic</span></div>
+  <p class="tprov"><a class="tsource" href="https://nautil.us/deep-learning-is-hitting-a-wall-238440/" rel="noopener noreferrer">Marcus (2022) &quot;Deep Learning Is Hitting a Wall.&quot; Nautilus, 10 March 2022. Anticipated as the title of section 1 (&quot;Is deep learning approaching a wall?&quot;) of Marcus (2018) &quot;Deep Learning: A Critical Appraisal&quot;, arXiv:1801.00631</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="deep-understanding">
+  <h3 class="tterm">Deep Understanding
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">being able to answer who, what, where, why, when and how about any scenario</p>
+  <div class="tbody">Marcus and Ernest Davis's name for the capacity to take an arbitrary scenario and address the questions a journalist would ask of it — not merely to correlate subtle patterns in complex data, but to say who is involved, what is happening, why, and what follows next. It is framed as a competence to be interrogated rather than a benchmark to be scored: the test is whether a system can be questioned about a situation it has only just encountered, and answer coherently.
+    <br><br>
+    <strong>In Marcus's work:</strong> he makes it the precondition for the goal he actually wants, writing that we have no hope of robust intelligence without first building systems with deep understanding. The framing is designed to defeat demonstration-by-sample. A fluent continuation of "Two soldiers walked into a bar" can, on a good day, look like understanding; deep understanding is what a system has when the good day is not required. In his roadmap it is the thing that knowledge, reasoning and cognitive models are for, once assembled.</div>
+  <p class="trelated">See also <a href="#cognitive-models">cognitive models</a>, <a href="#robust-artificial-intelligence">robust artificial intelligence</a>, <a href="#trustworthy-ai">trustworthy ai</a>, <a href="#pointillistic-intelligence">pointillistic intelligence</a></p>
+  <div class="chips"><span class="chip">standard of evaluation</span><span class="chip">with Ernest Davis</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2002.06177" rel="noopener noreferrer">Marcus (2020) &quot;The Next Decade in AI&quot;, section 1, arXiv:2002.06177, drawing on Marcus &amp; Davis (2019) Rebooting AI: Building Artificial Intelligence We Can Trust (Pantheon)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="distribution-shift">
+  <h3 class="tterm">Distribution Shift
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the Achilles&#x27; heel: deployment conditions drifting away from training conditions</p>
+  <div class="tbody">Distribution shift is machine learning's own term for the case where the data a deployed system meets is drawn from a different distribution than the data it was trained on. Accuracy measured against a held-out set drawn from the same distribution tells you nothing about that case. Because the open world keeps producing conditions no training set anticipated, shift is the ordinary situation rather than an edge case, and it is invisible to the standard evaluation.
+    <br><br>
+    <strong>In Marcus's work:</strong> he adopts the field's vocabulary and then reads it more strongly than the field does, writing in 2022 that "everyone in the field now recognizes that distribution shift is the Achilles' heel of current neural networks". Where an engineer treats shift as a data-coverage problem, he treats it as the symptom of a representational absence: a system that only interpolates within its training space has no resource at all for a case outside it, so broadening coverage postpones the failure rather than removing its cause.</div>
+  <p class="trelated">See also <a href="#extrapolation">extrapolation</a>, <a href="#training-space">training space</a>, <a href="#pointillistic-intelligence">pointillistic intelligence</a>, <a href="#robust-artificial-intelligence">robust artificial intelligence</a>, <a href="#deep-learning-is-hitting-a-wall">deep learning is hitting a wall</a></p>
+  <div class="chips"><span class="chip">failure mode</span><span class="chip">machine learning</span></div>
+  <p class="tprov"><a class="tsource" href="https://www.noemamag.com/deep-learning-alone-isnt-getting-us-to-human-like-ai/" rel="noopener noreferrer">Marcus (2022) &quot;Deep Learning Alone Isn&#x27;t Getting Us To Human-Like AI.&quot; Noema, 11 August 2022</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LE">E</h2><article class="term" id="eliminative-connectionism">
+  <h3 class="tterm">Eliminative Connectionism
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">networks built to replace symbol manipulation rather than to implement it</p>
+  <div class="tbody">The variety of connectionism that treats symbol manipulation as something to be eliminated rather than realised: networks owing nothing to variables, bindings or operations over variables, in which apparently rule-governed behaviour is meant to emerge from graded association alone. Its counterpart is implementational connectionism — Fodor and Pylyshyn's label, which Marcus adopts — where a network is understood as a way of building a symbol-manipulating system out of neuron-like units. The labels come out of the 1980s connectionism debates.
+    <br><br>
+    <strong>In Marcus's work:</strong> the 1998 paper is where he made the distinction carry weight, arguing that the multilayer perceptrons then standard could not generalise a function such as identity beyond the space of their training examples, so eliminative models fail precisely where human cognition is easy — free generalisation, tracking individuals through time. He is careful that this is not an argument against neural networks. It is an argument that the eliminativist default is, as he later put it, sociological fact rather than logical necessity, leaving hybrids open.</div>
+  <p class="trelated">See also <a href="#algebraic-mind">algebraic mind</a>, <a href="#symbol-manipulation">symbol manipulation</a>, <a href="#training-space">training space</a>, <a href="#neurosymbolic-ai">neurosymbolic ai</a>, <a href="#operations-over-variables">operations over variables</a></p>
+  <div class="chips"><span class="chip">taxonomy</span><span class="chip">critique</span><span class="chip">connectionism</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1006/cogp.1998.0694" rel="noopener noreferrer">Marcus (1998) &quot;Rethinking Eliminative Connectionism.&quot; Cognitive Psychology 37(3), 243-282. DOI 10.1006/cogp.1998.0694</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="extrapolation">
+  <h3 class="tterm">Extrapolation (vs. Interpolation)
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">generalising outside the space of training examples, as against filling in between them</p>
+  <div class="tbody">Marcus splits generalisation into two kinds that are routinely conflated. Interpolation fills in between examples already seen: new answers land inside the cloud of points the training data defines. Extrapolation applies a learned relation beyond that cloud, to inputs sharing none of the training items' surface properties. Fitting a curve through observations and reading off an intermediate value is interpolation; applying f(x) = x to a kind of number you were never shown is extrapolation.
+    <br><br>
+    <strong>In Marcus's work:</strong> this is the load-bearing joint of the whole critique, and he dates it to his 1998 papers. His demonstration is the identity function: networks trained on even numbers in binary reproduce unseen even numbers and fail on every odd one, returning f(15) = 14, because the rightmost bit never varied during training. Deep learning, on his account, is excellent at interpolation and has no general mechanism for extrapolation; symbol manipulation supplies one, since a lawful procedure holds universally rather than only near where it was fitted.</div>
+  <p class="trelated">See also <a href="#training-space">training space</a>, <a href="#distribution-shift">distribution shift</a>, <a href="#symbol-manipulation">symbol manipulation</a>, <a href="#abstract-rule-learning">abstract rule learning</a>, <a href="#algebraic-mind">algebraic mind</a></p>
+  <div class="chips"><span class="chip">core distinction</span><span class="chip">generalisation</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1801.00631" rel="noopener noreferrer">Marcus (2018) &quot;Deep Learning: A Critical Appraisal&quot;, sections 3 and 3.11. arXiv:1801.00631</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LI">I</h2><article class="term" id="innate-machinery">
+  <h3 class="tterm">Innate Machinery
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the structure a learner must already have before learning can begin</p>
+  <div class="tbody">Innate machinery is whatever a system possesses prior to experience. Marcus formalises it by treating cognition as a function of four things: innate algorithms, innate representational formats, innate knowledge, and experience. He specifies which of the roughly two dozen senses of "innate" he means — acquired independently of learning — and stresses that evidence for innateness does not deny that learning occurs, only that learning proceeds against a background of machinery that precedes it. A true blank slate would set the first three terms to nothing.
+    <br><br>
+    <strong>In Marcus's work:</strong> the term reframes the AI debate as the nativism-empiricism dispute in machine dress, and it presses two points. First, systems advertised as learning tabula rasa are not: board representations, move rules and tree search are built in, and successive systems in that lineage embed more structure rather than less. Second, since machinery is being built in regardless, the real question is which. His candidate list — objects, structured algebraic representations, operations over variables, type-token distinction, sets, places, paths, causality, cost-benefit analysis — merges his own primitives with Elizabeth Spelke's core knowledge.</div>
+  <p class="trelated">See also <a href="#prewiring-and-rewiring">prewiring and rewiring</a>, <a href="#abstract-rule-learning">abstract rule learning</a>, <a href="#operations-over-variables">operations over variables</a>, <a href="#neurosymbolic-ai">neurosymbolic ai</a>, <a href="#algebraic-mind">algebraic mind</a></p>
+  <div class="chips"><span class="chip">nativism</span><span class="chip">AI roadmap</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1801.05667" rel="noopener noreferrer">Marcus (2018) &quot;Innateness, AlphaZero, and Artificial Intelligence.&quot; arXiv:1801.05667</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LN">N</h2><article class="term" id="neurosymbolic-ai">
+  <h3 class="tterm">Neurosymbolic AI
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">hybrid architectures putting symbol manipulation and deep learning in one system</p>
+  <div class="tbody">Neurosymbolic or hybrid AI combines the two traditions the field has usually treated as rivals: neural networks, which learn from large data and excel at perceptual classification, and symbolic systems, which represent and manipulate abstractions reliably but historically learned little on their own. The bet is that the two sets of strengths are complementary and, crucially, that the two sets of weaknesses are not the same weakness — so a system with both need not inherit either failure wholesale.
+    <br><br>
+    <strong>In Marcus's work:</strong> he treats the hybrid as forced rather than eclectic, and the derivation is two-step. Abstract knowledge requires symbol-manipulating machinery, because that is the only apparatus known to handle abstractions reliably; but symbol manipulation says nothing whatever about learning, which is where deep learning has to enter. He notes hybrids are old — his 1992 past-tense model with Pinker was one — and argues their neglect was sociological. He also insists several celebrated systems already are hybrids, tree-search-plus-network game players among them.</div>
+  <p class="trelated">See also <a href="#symbol-manipulation">symbol manipulation</a>, <a href="#robust-artificial-intelligence">robust artificial intelligence</a>, <a href="#eliminative-connectionism">eliminative connectionism</a>, <a href="#deep-learning-is-hitting-a-wall">deep learning is hitting a wall</a>, <a href="#cognitive-models">cognitive models</a></p>
+  <div class="chips"><span class="chip">proposal</span><span class="chip">architecture</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2002.06177" rel="noopener noreferrer">Marcus (2020) &quot;The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence&quot;, section 2.1. arXiv:2002.06177</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LO">O</h2><article class="term" id="operations-over-variables">
+  <h3 class="tterm">Operations Over Variables
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">computing on the slot rather than on whatever happened to fill it</p>
+  <div class="tbody">One of the four assumptions Marcus takes to constitute symbol manipulation, alongside variables, bindings and instances. An operation over variables is defined on the slot, not the filler: a circular bit-shift in a microprocessor behaves identically whether or not it has ever been run on that value before, and no learning is required for it to work on a new one. Its correctness is guaranteed independently of experience, which is what lets a programmer anticipate results for untested inputs.
+    <br><br>
+    <strong>In Marcus's work:</strong> this is the specific thing he says most neural networks omit and the specific reason he says they fail to extrapolate. He is careful about what it does not demand — not recursion, not logic in full, not a large instruction set; a symbol-manipulating system might have only addition, concatenation and comparison. The property he cares about is reliability arriving as a byproduct of abstraction, which is why operations over variables sit at the head of his list of candidate innate primitives for AI.</div>
+  <p class="trelated">See also <a href="#symbol-manipulation">symbol manipulation</a>, <a href="#algebraic-mind">algebraic mind</a>, <a href="#innate-machinery">innate machinery</a>, <a href="#extrapolation">extrapolation</a>, <a href="#abstract-rule-learning">abstract rule learning</a></p>
+  <div class="chips"><span class="chip">primitive</span><span class="chip">formalism</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2002.06177" rel="noopener noreferrer">Marcus (2020) &quot;The Next Decade in AI&quot;, section 2.1, arXiv:2002.06177; developed in Marcus (2001) The Algebraic Mind, DOI 10.7551/mitpress/1187.001.0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="pointillistic-intelligence">
+  <h3 class="tterm">Pointillistic Intelligence
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">broad competence with unpredictable holes in it</p>
+  <div class="tbody">Marcus's term for competence that is dense in dots rather than continuous: a system handles a great many cases and then misses one that looks, from the outside, indistinguishable from the ones it handled. The examples he offers are a vision system that recognises school buses in general but not a school bus lying on its side on a snowy road, and a reading system that interprets passages correctly until an unrelated distractor sentence is inserted into one.
+    <br><br>
+    <strong>In Marcus's work:</strong> the coinage does precise taxonomic work. He sets robust intelligence against two alternatives, not one. Narrow intelligence fails in ways predictable from its scope — a chess engine simply does nothing else, and you know that going in. Pointillistic intelligence has broad scope and unpredictable holes, which he treats as the worse case for deployment, since no rule tells you where the holes are. Aggregate accuracy therefore cannot license trust: the failures are idiosyncratic, and an error rate does not say which case is yours.</div>
+  <p class="trelated">See also <a href="#robust-artificial-intelligence">robust artificial intelligence</a>, <a href="#distribution-shift">distribution shift</a>, <a href="#trustworthy-ai">trustworthy ai</a>, <a href="#deep-understanding">deep understanding</a></p>
+  <div class="chips"><span class="chip">coinage</span><span class="chip">failure mode</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2002.06177" rel="noopener noreferrer">Marcus (2020) &quot;The Next Decade in AI&quot;, section 1. arXiv:2002.06177</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="prewiring-and-rewiring">
+  <h3 class="tterm">Prewiring and Rewiring
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the brain self-assembles a first draft before experience; experience then revises it</p>
+  <div class="tbody">A distinction Marcus drew in his 2004 book-length review of the biology of innateness. Prewiring is the self-assembly of neural structure by genetically driven mechanisms — cell division, differentiation, migration, programmed cell death, axon guidance — much of which proceeds without experience, and which survives even when synaptic transmission is blocked. Rewiring is the subsequent modification of that structure by experience. He holds that the biological evidence for both processes is overwhelming, and that they are not competing hypotheses.
+    <br><br>
+    <strong>In Marcus's work:</strong> the pair is his standing reply to the argument that plasticity settles the nativism question. His formulation is deliberately symmetric: evidence for prewiring does not speak against rewiring, and evidence for later rewiring does not speak against prewiring. He then carries it into AI as grounds for treating a system's starting architecture as a scientific question rather than a bias to be minimised — and as the basis for his objection that calling evolution "just learning on a longer timescale" dissolves the distinction instead of resolving it.</div>
+  <p class="trelated">See also <a href="#innate-machinery">innate machinery</a>, <a href="#abstract-rule-learning">abstract rule learning</a>, <a href="#algebraic-mind">algebraic mind</a></p>
+  <div class="chips"><span class="chip">developmental biology</span><span class="chip">distinction</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1801.05667" rel="noopener noreferrer">Marcus (2018) &quot;Innateness, AlphaZero, and Artificial Intelligence&quot;, section 2, arXiv:1801.05667, summarising the distinction he drew in Marcus (2004) The Birth of the Mind</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LR">R</h2><article class="term" id="robust-artificial-intelligence">
+  <h3 class="tterm">Robust Artificial Intelligence
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">intelligence that can be counted on across a wide range of problems</p>
+  <div class="tbody">The target Marcus proposes in place of AGI or superintelligence. He defines it as "intelligence that, while not necessarily superhuman or self-improving, can be counted on to apply what it knows to a wide range of problems in a systematic and reliable way, synthesizing knowledge from a variety of sources such that it can reason flexibly and dynamically about the world, transferring what it learns in one context to another, in the way that we would expect of an ordinary adult."
+    <br><br>
+    <strong>In Marcus's work:</strong> the modesty is the point — an ordinary adult's dependability, not a superhuman's power — and so is the ordering, since he argues nothing should be deployed in cars, clinics or homes until this bar is cleared. It is defined against two foils, narrow intelligence and pointillistic intelligence. His four-step route runs hybrid neurosymbolic architecture, then large-scale partly-innate knowledge, then reasoning over that knowledge, then cognitive models. He is explicit that reliability is one prerequisite for trust and not the whole of it.</div>
+  <p class="trelated">See also <a href="#pointillistic-intelligence">pointillistic intelligence</a>, <a href="#trustworthy-ai">trustworthy ai</a>, <a href="#deep-understanding">deep understanding</a>, <a href="#cognitive-models">cognitive models</a>, <a href="#neurosymbolic-ai">neurosymbolic ai</a></p>
+  <div class="chips"><span class="chip">goal definition</span><span class="chip">roadmap</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2002.06177" rel="noopener noreferrer">Marcus (2020) &quot;The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence&quot;, section 1. arXiv:2002.06177</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LS">S</h2><article class="term" id="scaling-laws">
+  <h3 class="tterm">Scaling Laws
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">empirical generalisations, on his reading, mistaken for laws of nature</p>
+  <div class="tbody">Scaling laws are the observed regularities relating a model's loss to its parameter count, training data and compute. They are curves fitted over a range that has actually been measured. In Marcus's usage the term never appears without the reminder that a fit over an observed range carries no guarantee outside it, and that nothing in the fit specifies which capabilities improve as loss falls — a smooth loss curve is compatible with a capability that does not move at all.
+    <br><br>
+    <strong>In Marcus's work:</strong> his objection is categorical rather than quantitative. The laws are, in his words, "empirical generalizations, not physical laws", and "like the first generalization, the new ones will eventually run out." The "shell game" charge concerns the word itself: as parameter scaling flattened, "scaling" was extended to cover training duration, post-training and inference-time compute, so the term survives while the original claim is quietly retired. His deeper complaint is orthogonal to the curve — scaling improves fluency, and fluency is not the axis reliability lives on.</div>
+  <p class="trelated">See also <a href="#deep-learning-is-hitting-a-wall">deep learning is hitting a wall</a>, <a href="#distribution-shift">distribution shift</a>, <a href="#trustworthy-ai">trustworthy ai</a>, <a href="#robust-artificial-intelligence">robust artificial intelligence</a></p>
+  <div class="chips"><span class="chip">critique</span><span class="chip">polemic</span></div>
+  <p class="tprov"><a class="tsource" href="https://garymarcus.substack.com/p/a-new-ai-scaling-law-shell-game" rel="noopener noreferrer">Marcus (2024) &quot;A new AI scaling law shell game?&quot; Marcus on AI (Substack), 24 November 2024</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="symbol-manipulation">
+  <h3 class="tterm">Symbol Manipulation
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">variables, bindings, instances, and operations defined over them</p>
+  <div class="tbody">Marcus takes symbol manipulation to consist of four assumptions held together: that there are variables, that instances can be bound to them, that bindings are distinct from the variables they fill, and that operations are defined over the variables. Symbols themselves he treats as unremarkable — any encoding used by some other system, an ASCII byte or an output node standing for a word. The substance of the claim lies in the machinery, not in the tokens.
+    <br><br>
+    <strong>In Marcus's work:</strong> the definition is doing careful defensive work. By making symbols cheap he forecloses the reply that every system trivially has them; by locating the content in the four assumptions he makes the disagreement empirical rather than terminological. He is equally explicit about what it does not require: not recursion, not a rich instruction set, not classical AI wholesale. And it says nothing about learning — which is exactly why, for him, symbol manipulation entails hybridity rather than a return to GOFAI.</div>
+  <p class="trelated">See also <a href="#operations-over-variables">operations over variables</a>, <a href="#algebraic-mind">algebraic mind</a>, <a href="#neurosymbolic-ai">neurosymbolic ai</a>, <a href="#eliminative-connectionism">eliminative connectionism</a>, <a href="#extrapolation">extrapolation</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">formalism</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/2002.06177" rel="noopener noreferrer">Marcus (2020) &quot;The Next Decade in AI&quot;, section 2.1, arXiv:2002.06177; the four assumptions are set out in Marcus (2001) The Algebraic Mind, ch. 2, DOI 10.7551/mitpress/1187.001.0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LT">T</h2><article class="term" id="training-space">
+  <h3 class="tterm">Training Space
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the region around the training examples inside which a network still behaves</p>
+  <div class="tbody">Marcus's name for the region of input space in which a trained network's behaviour can be relied on: the cloud of points in n dimensions surrounding the examples it was fitted to. Inside that cloud the network interpolates, often very well. Outside it, the outputs are not merely less accurate — they bear no relation to the function the network appeared to have learned, because nothing in training constrained them.
+    <br><br>
+    <strong>In Marcus's work:</strong> he coined it in the identity-function experiments — the networks "could not extrapolate beyond that training space" — where nets trained on even binary numbers reproduced unseen even numbers and broke on every odd one. He argues the boundary does not move by adding hidden units or layers, and that the usual mitigations narrow the problem rather than dissolve it: convolution purchases translational invariance specifically, data augmentation widens the space itself, and neither transfers to language. Most items in his catalogue of deep learning's failures he treats as this one problem seen from different angles.</div>
+  <p class="trelated">See also <a href="#extrapolation">extrapolation</a>, <a href="#distribution-shift">distribution shift</a>, <a href="#eliminative-connectionism">eliminative connectionism</a>, <a href="#pointillistic-intelligence">pointillistic intelligence</a></p>
+  <div class="chips"><span class="chip">coinage</span><span class="chip">generalisation</span></div>
+  <p class="tprov"><a class="tsource" href="https://arxiv.org/abs/1801.00631" rel="noopener noreferrer">Marcus (2018) &quot;Deep Learning: A Critical Appraisal&quot;, section 3.11, arXiv:1801.00631; term introduced in Marcus (1998) &quot;Rethinking Eliminative Connectionism&quot;, Cognitive Psychology 37(3), 243-282</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="trustworthy-ai">
+  <h3 class="tterm">Trustworthy AI
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">reliability plus values and engineering practice - never accuracy alone</p>
+  <div class="tbody">Trustworthy AI is the standard a system must meet before it may be relied on where errors are costly: vehicles, clinics, infrastructure, courts. It is not a benchmark and cannot be certified by a score. Trust is warranted only when a system's failure modes are known and bounded, which requires understanding why it produces what it produces — not merely how often it happens to be right on data resembling what it was trained on.
+    <br><br>
+    <strong>In Marcus's work:</strong> he keeps the entailment strictly one-way. Untrustworthiness follows from unreliability — if we cannot count on an AI to behave reliably, we should not trust it — but reliability does not confer trustworthiness; it is one prerequisite among several, alongside values and sound engineering practice. This is why his technical and political arguments are continuous rather than separate careers: Rebooting AI locates the missing piece in deep understanding, Taming Silicon Valley locates it in external accountability, and a fluent system with unpredictable errors fails both tests at once.</div>
+  <p class="trelated">See also <a href="#robust-artificial-intelligence">robust artificial intelligence</a>, <a href="#pointillistic-intelligence">pointillistic intelligence</a>, <a href="#deep-understanding">deep understanding</a>, <a href="#deep-learning-is-hitting-a-wall">deep learning is hitting a wall</a></p>
+  <div class="chips"><span class="chip">normative</span><span class="chip">policy</span></div>
+  <p class="tprov"><a class="tsource" href="https://openlibrary.org/isbn/9781524748258" rel="noopener noreferrer">Marcus &amp; Davis (2019) Rebooting AI: Building Artificial Intelligence We Can Trust. Pantheon. ISBN 9781524748258. The policy half of the argument is extended in Marcus (2024) Taming Silicon Valley (MIT Press)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>

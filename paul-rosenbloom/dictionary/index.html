@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Rosenbloom — concept dictionary</title>
+<meta name="description" content="Every speaker on the AGI-26 program, and the public record behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class='nav-home' href='/'>&larr; All AGI-26 speakers</a>
+    <span class="nav-current">Paul Rosenbloom · dictionary</span>
+  </div>
+</nav>
+<main class="dict">
+  <header class="hero">
+    <p class="eyebrow"><a href='/paul-rosenbloom/'>Paul Rosenbloom</a> &middot; concept dictionary</p>
+    <h1>Reading Paul Rosenbloom in the original</h1>
+    <p class="tagline">18 terms, 12 of them Rosenbloom&rsquo;s own
+    coinage. Every entry cites the work it is drawn from.</p>
+    <p class="jump"><a href="#LA">A</a> <a href="#LC">C</a> <a href="#LF">F</a> <a href="#LG">G</a> <a href="#LH">H</a> <a href="#LM">M</a> <a href="#LP">P</a> <a href="#LR">R</a> <a href="#LS">S</a></p>
+  </header>
+  <h2 class="tletter" id="LA">A</h2><article class="term" id="architectural-exploration">
+  <h3 class="tterm">Architectural Exploration
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">his own name for the method behind fifty years of work</p>
+  <div class="tbody">Architectural exploration is the methodology Rosenbloom identifies, in retrospect, as the through-line of his career: explore a complex phenomenon, then impose order on it by finding a fixed conceptualisation — an architecture — that both embodies the core insight and authorises a space of flexible variations. He semi-formalises this as *system = architecture + variations*, with an application being a system that yields value. Exploration seeks insights; architectures capture them. The relationship runs both ways, since an architecture also guides where to explore next and how to interpret what turns up — what Newell called listening to the architecture.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> the point of the term is that architecture is not confined to minds. His memoir organises his output into four tiers, each with its own architectures: cognitive architectures (the Xaps → Soar → Sigma lineage), the Common Model of Cognition, dichotomic maps of the technology space, and the Relational Model spanning all of computing. He is candid that this method leans on exploration rather than proof or controlled experiment, treats that as a limitation to accept rather than disguise, and argues architectures should harden into theories as a discipline matures.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#soar">soar</a>, <a href="#relational-architecture">relational architecture</a>, <a href="#common-model-of-cognition">common model of cognition</a>, <a href="#power-law-of-practice">power law of practice</a></p>
+  <div class="chips"><span class="chip">methodology</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.2478/jagi-2025-0002" rel="noopener noreferrer">Rosenbloom, P. S. (2025) &quot;In Search of Insight: My Life as an Architectural Explorer.&quot; Journal of Artificial General Intelligence 15(1):3-61. DOI 10.2478/jagi-2025-0002</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LC">C</h2><article class="term" id="chunking">
+  <h3 class="tterm">Chunking
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">learning by collapsing the results of subgoaling into a single new rule</p>
+  <div class="tbody">Chunking is a learning mechanism that caches the outcome of problem solving. When a subgoal is resolved, the system builds a new rule whose conditions are the aspects of the situation that mattered and whose action is the result produced, so the next time that situation recurs the subgoal is skipped and the answer is produced in one step. The name comes from Miller's psychological notion of combining memory elements into a compound one; Rosenbloom's adaptation combines *sequences of rule firings* into new rules.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> attribution here is worth getting right, and he is careful about it himself. Chunking is his — his 1983 CMU thesis, "The Chunking of Goal Hierarchies," built it first in Xaps3 as a model of the power law of practice. Universal subgoaling, the impasse-driven reflection it feeds on, is Laird's 1984 thesis; the universal weak method is Laird and Newell's. The three-author 1986 work merged them, showing chunking generalised beyond practice speed-up into a general learning mechanism. In his memoir he records that he has never managed to build a chunking mechanism for Sigma.</div>
+  <p class="trelated">See also <a href="#power-law-of-practice">power law of practice</a>, <a href="#soar">soar</a>, <a href="#cognitive-cycle">cognitive cycle</a>, <a href="#architectural-exploration">architectural exploration</a></p>
+  <div class="chips"><span class="chip">learning</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/BF00116249" rel="noopener noreferrer">Laird, J. E., Rosenbloom, P. S. &amp; Newell, A. (1986) &quot;Chunking in Soar: The anatomy of a general learning mechanism.&quot; Machine Learning 1(1):11-46. DOI 10.1007/BF00116249</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="cognitive-cycle">
+  <h3 class="tterm">Cognitive Cycle
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the ~50 millisecond beat that every architecture in this lineage keeps</p>
+  <div class="tbody">The cognitive cycle is the architecture's smallest unit of deliberate action, pegged at roughly 50 milliseconds of human time — Newell's deliberate-act level. Sigma's cycle has two minor phases, input and output, and two major ones. The *elaboration phase* updates distributions over variables in parallel and repeatedly until quiescence, monotonically spinning out what follows from long-term memory, working memory and the perceptual buffer; it neither chooses nor learns. The *adaptation phase* is non-monotonic: it selects operators, changes working memory, learns, and adjusts affective and attentional state.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> the two-phase structure is inherited from Soar's elaboration and decision phases, and he renames the second because far more than operator selection happens there. On top of the cycle sits a tri-level control structure — reactive within a single cycle, deliberative across a sequence of cycles, reflective when an impasse pushes processing to a metalevel. The same cycle is named the heart of the Common Model of Cognition, where the restriction to one deliberate act per cycle creates a serial bottleneck that he and his co-authors treat as the source of coherent thought amid rampant parallelism.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#soar">soar</a>, <a href="#common-model-of-cognition">common model of cognition</a>, <a href="#cognitive-idiom">cognitive idiom</a>, <a href="#factor-graph">factor graph</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">cognitive architecture</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §4. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="cognitive-idiom">
+  <h3 class="tterm">Cognitive Idiom
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a memory type that is a coding convention, not a box in the diagram</p>
+  <div class="tbody">A cognitive idiom is stylised knowledge sitting *above* the cognitive architecture that can be ascribed a meaning of its own — Sigma's analogue of a software idiom, design pattern, library or service. A rule is an idiom: a conditional built from conditions and actions over universal closed-world predicates. A Bayesian network is another: conditionals restricted to condacts and a function, one child variable per function, no variable a child twice. Idioms compose and nest, so richer capabilities are built by combining them rather than by extending the architecture.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> this is where Sigma diverges hardest from ACT-R and Soar. Procedural versus declarative memory, semantic versus episodic memory, reinforcement learning, concept learning, mental imagery, Theory of Mind — capabilities that other architectures provide as architectural modules — are idioms in Sigma, deconstructed into the same primitives. He notes that early Sigma papers conflated idioms with the architecture, and that separating them clarified how much of what is architectural elsewhere is merely idiomatic here. Providing capabilities this way is a core part of what makes Sigma functionally elegant.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#functional-elegance">functional elegance</a>, <a href="#condact">condact</a>, <a href="#cognitive-cycle">cognitive cycle</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">cognitive architecture</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §6. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="common-model-of-cognition">
+  <h3 class="tterm">Common Model of Cognition
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a community consensus about minds, deliberately not another architecture</p>
+  <div class="tbody">The Common Model of Cognition — introduced in 2017 as the Standard Model of the Mind, on the analogy of the standard model in particle physics — states the consensus assumptions about the structure and processing of human-like minds. A small number of task-independent modules; a working memory providing global communication; procedural long-term memory providing global control; declarative long-term memory holding facts; significant parallelism within and across modules; and a cognitive cycle running at about 50 ms that selects a single deliberate act. It was synthesised across ACT-R, Sigma and Soar.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> the crucial move is that the Common Model is explicitly *not* a cognitive architecture — it is an abstraction over architectures, a reference point the community can extend or revise. The 2017 paper lists its own silences: metacognition, emotion, mental imagery, the semantic/episodic distinction, social cognition. Rosenbloom has spent the following decade filling them, co-authoring proposals to extend the model to emotion, to metacognition, and to map neural theories of consciousness onto it, alongside neuroimaging work testing it against human connectome data.</div>
+  <p class="trelated">See also <a href="#cognitive-cycle">cognitive cycle</a>, <a href="#soar">soar</a>, <a href="#sigma">sigma</a>, <a href="#metacognition">metacognition</a>, <a href="#hybrid-symbol-systems-hypothesis">hybrid symbol systems hypothesis</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">consensus framework</span></div>
+  <p class="tprov"><a class="tsource" href="https://ojs.aaai.org/index.php/aimagazine/article/view/2744" rel="noopener noreferrer">Laird, J. E., Lebiere, C. &amp; Rosenbloom, P. S. (2017) &quot;A Standard Model of the Mind: Toward a Common Computational Framework across Artificial Intelligence, Cognitive Science, Neuroscience, and Robotics.&quot; AI Magazine 38(4):13-26. DOI 10.1609/aimag.v38i4.2744</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="condact">
+  <h3 class="tterm">Condact
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a pattern that is condition and action at the same time</p>
+  <div class="tbody">A condact is one of the three pattern types in a Sigma *conditional*, the structure that organises its long-term memory. Conditions test working memory and actions change it, both flowing one way; a condact fuses the two so that information passes in both directions across the same pattern, yielding bidirectional constraint. Conditionals get their name from this deep blending of the two kinds of conditionality in AI — the condition-action conditionality of rule systems and the conditional-probability conditionality of probabilistic networks — inside a single construct.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> the condact is where the graphical substrate shows through the cognitive language. Because the layer below is an undirected factor graph rather than a directed Bayesian network, a pattern need not commit to being an input or an output, and a conditional with only condacts plus a function behaves as a fragment of a probabilistic network while a conditional with only conditions and actions behaves as a Soar-style rule. That one construct spans both is what lets Sigma treat rules and Bayesian networks as idioms in the same language rather than as separate mechanisms.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#factor-graph">factor graph</a>, <a href="#cognitive-idiom">cognitive idiom</a>, <a href="#piecewise-linear-function">piecewise linear function</a></p>
+  <div class="chips"><span class="chip">representation</span><span class="chip">cognitive architecture</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §4.4.4. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LF">F</h2><article class="term" id="factor-graph">
+  <h3 class="tterm">Factor Graph
+    <span class="badge coin-borrowed">borrowed</span></h3>
+  <p class="tsub">the undirected graph, and one message-passing algorithm, that Sigma runs on</p>
+  <div class="tbody">A factor graph is a bipartite, undirected graphical model: a complex multivariate function is decomposed into a product of simpler factors, variable nodes and factor nodes are wired together according to that decomposition, and marginals or modes are computed by passing messages along the edges. Rosenbloom's worked example is algebraic rather than probabilistic — f(x,y,z) = y²+yz+2yx+2xz factors as (2x+y)(y+z) and becomes a graph. The associated inference procedure, due to Kschischang, Frey and Loeliger, is the sum-product or summary product algorithm.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> factor graphs are not one representation among several in Sigma; they are the entire substrate. Rules, semantic and episodic memory, Bayesian networks, hidden Markov models, POMDPs, mental imagery and neural networks are all compiled down to one graph and solved by one algorithm. He chose the undirected, bidirectional form specifically because it supports condacts — patterns that constrain in both directions at once — where a directed Bayesian network would not. Gradients for learning are simply the messages arriving at the factor nodes that hold long-term memory functions.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#graphical-architecture-hypothesis">graphical architecture hypothesis</a>, <a href="#piecewise-linear-function">piecewise linear function</a>, <a href="#condact">condact</a>, <a href="#cognitive-cycle">cognitive cycle</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">representation</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §5.1. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="fourth-great-scientific-domain">
+  <h3 class="tterm">Fourth Great Scientific Domain
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">computing sits beside the physical, life and social sciences, not under them</p>
+  <div class="tbody">Science has long been grouped into three great domains — physical, life, social. Denning and Rosenbloom argue these share three features: a distinctive focus on phenomena important across all of science; constituent fields whose structures and processes coevolve through constant interaction; and extensive influence, touching all parts of life. Computing meets all three. Its focus is computation and information processes; its fields interact constantly; its influence is pervasive. Crucially, no existing domain studies computation *per se* — computation is not a physical effect, a living entity or a social entity — so computing is not infrastructure but a fourth domain.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> the argument is that computing is a science of both the natural and the artificial. Information processes occur in quantum physics, DNA transcription, economics and mind, all subject to the same limits, so the domain's core phenomena apply universally rather than only inside machines. He develops this at book length in *On Computing: The Fourth Great Scientific Domain* (MIT Press, 2012). The claim is deliberately not that computing is more fundamental — it is an equal partner, and its interactions with the other three are where the real content lies.</div>
+  <p class="trelated">See also <a href="#relational-architecture">relational architecture</a>, <a href="#architectural-exploration">architectural exploration</a>, <a href="#hybrid-symbol-systems-hypothesis">hybrid symbol systems hypothesis</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">philosophy of science</span></div>
+  <p class="tprov"><a class="tsource" href="https://denninginstitute.com/pjd/PUBS/CACMcols/cacmSep09.pdf" rel="noopener noreferrer">Denning, P. J. &amp; Rosenbloom, P. S. (2009) &quot;The Profession of IT: Computing: The Fourth Great Domain of Science.&quot; Communications of the ACM 52(9):27-29. DOI 10.1145/1562164.1562176</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="functional-elegance">
+  <h3 class="tterm">Functional Elegance
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">cognitive Newton&#x27;s laws — broad behaviour from a small set of primitives</p>
+  <div class="tbody">Functional elegance is the third of Sigma's four desiderata: combining broad functionality with simplicity and theoretical elegance. The stated goal is something like a set of cognitive Newton's laws, from which the required diversity of behaviour falls out of interactions among a small set of general primitives — analogous to molecules from elements, or theorems from axioms. Its practical consequence is that adding a capability becomes a process of *discovery* rather than construction: the capability is deconstructed into existing mechanisms, and the result is a demonstration that such a deconstruction exists.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> he treats this as contested rather than obvious, and says so — the counter-argument is that evolution has been tinkering with minds ad hoc for millions of years, so elegance may be the wrong prior for modelling humans. He answers with rational analysis and with Occam. He also marks its limits: functional elegance constrains what special-purpose optimisation is permitted, and can trade off against sufficient efficiency when the most elegant implementation is too slow. It is weaker than emergence, since something may still be added on the way up.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#grand-unification">grand unification</a>, <a href="#cognitive-idiom">cognitive idiom</a>, <a href="#graphical-architecture-hypothesis">graphical architecture hypothesis</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">desideratum</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §2.3. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LG">G</h2><article class="term" id="grand-unification">
+  <h3 class="tterm">Grand Unification
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">unified theories of cognition were not ambitious enough</p>
+  <div class="tbody">A traditional unified cognitive architecture integrates the cognitive capabilities behind human-level intelligent behaviour, sharing knowledge, skills and uncertainty among them. Grand unification, by analogy with grand unified theories in physics, goes further and tries to include what a purely cognitive theory leaves out. Rosenbloom frames the target as covering all four of Newell's bands — social, rational, cognitive and biological — or equivalently the full arc from perception and attention, up through cognition, and back down to intention and action, including emotion and affect rather than only rational thought.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> this is the first of Sigma's four desiderata and the direct successor to Newell's unified theory of cognition, which Soar was built to test. Two qualifications matter. He extends only as far as a *graphical abstraction* of the biological band, not to neural modelling proper — the brain has never been his object. And grand unification is deliberately distinguished from generic cognition, the second desideratum: the first is about spanning capabilities, the second about finding what natural and artificial versions of a capability share.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#functional-elegance">functional elegance</a>, <a href="#soar">soar</a>, <a href="#graphical-architecture-hypothesis">graphical architecture hypothesis</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">desideratum</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §2.1. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="graphical-architecture-hypothesis">
+  <h3 class="tterm">Graphical Architecture Hypothesis
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">the bet that thirty years of cognitive architectures and thirty years of graphical models belong in one system</p>
+  <div class="tbody">The graphical architecture hypothesis is Rosenbloom's claim that the way to satisfy Sigma's four desiderata is to blend what has been learned from three decades of separate work on cognitive architectures with three decades of work on graphical models. From architectures it takes long-term and working memories, perceptual buffers, multiple memory types, the roughly 50-millisecond cognitive cycle, and the need to combine symbolic with statistical information. From graphical models it takes a single representation and inference procedure — factor graphs and the summary product algorithm — that already yields state-of-the-art algorithms for symbol, probability and signal processing alike.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> he is explicit that this is not a hypothesis to be tested by controlled experiment. Its point is to make explicit what is distinctive about Sigma's approach, and it is validated only to the extent that Sigma succeeds by leveraging it — the whole research programme is the test. The two halves map onto Sigma's two architectural layers, and he treats the tension between them as generative: the cognitive layer carries the lessons of Soar and ACT-R, the graphical layer constrains what those lessons can cost.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#factor-graph">factor graph</a>, <a href="#functional-elegance">functional elegance</a>, <a href="#grand-unification">grand unification</a>, <a href="#common-model-of-cognition">common model of cognition</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">research programme</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §1.1. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LH">H</h2><article class="term" id="hybrid-symbol-systems-hypothesis">
+  <h3 class="tterm">Hybrid Symbol Systems Hypothesis
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">his proposed replacement for Newell and Simon&#x27;s PSSH</p>
+  <div class="tbody">The Hybrid Symbol Systems Hypothesis (HSSH) states that hybrid symbol systems are necessary and sufficient for general intelligent action. It replaces Newell and Simon's Physical Symbol Systems Hypothesis by first redefining the symbol: not a physical pattern that composes into structures, but simply an atom — indecomposable, and distinct from other atoms — or, in McDermott's phrasing he adopts, a placeholder. Compositionality, designation and physicality become optional traits rather than definitional ones, and *hybridness*, the mixing of symbols with numbers, joins them. A companion Hybrid Cognitive Architectures Hypothesis makes the stronger claim for architectures specifically.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> the paper is an instance of what he calls essential analysis — strip a term to its bare essence, then rebuild the space of variations. Two long-standing challenges to the PSSH motivate it. Sufficiency fails once timing matters, because the Common Model requires numeric and symbolic processing on the same time scale; necessity is challenged by neural networks. His answer to the second is to argue neural networks are themselves hybrid symbol systems, making them compatriots rather than counterexamples. Sigma, which never required all symbols to compose, prefigured the position.</div>
+  <p class="trelated">See also <a href="#common-model-of-cognition">common model of cognition</a>, <a href="#sigma">sigma</a>, <a href="#piecewise-linear-function">piecewise linear function</a>, <a href="#architectural-exploration">architectural exploration</a></p>
+  <div class="chips"><span class="chip">formal theory</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-031-33469-6_21" rel="noopener noreferrer">Rosenbloom, P. S. (2023) &quot;Rethinking the Physical Symbol Systems Hypothesis.&quot; Artificial General Intelligence (AGI 2023), LNCS, pp. 207-216. Springer. Winner of the Springer Prize for Best Paper. DOI 10.1007/978-3-031-33469-6_21</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LM">M</h2><article class="term" id="metacognition">
+  <h3 class="tterm">Metacognition
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">reasoning about your own cognition, with no new modules required</p>
+  <div class="tbody">Metacognition here is taken broadly: reasoning about any aspect of one's own cognition — reasoning, memory, perception, motor skill, learning. The capabilities in scope include introspective monitoring, deliberate decision making, deliberate learning, predictive and hypothetical reasoning, retrospective reasoning, strategy selection and self-explanation. The proposal grounds all of them in one idea: metacognition is ordinary reasoning applied to explicit representations of the agent's own cognitive capabilities and processes, held in working memory alongside representations of the task.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> this is the AGI-26 paper, written with Laird, Lebiere and Stocco — a four-author consolidation rather than a solo position piece, and all four are on the programme. Its claim to be *unified and comprehensive* rests on adding no new modules. Three minimal extensions to working memory carry the load: a process-state buffer per architectural module, whose contents can signal that metareasoning is needed; a separated episodic memory giving direct access to the agent's own past reasoning; and distinguished representations of hypothetical past or future states, so imagining is not confused with perceiving.</div>
+  <p class="trelated">See also <a href="#common-model-of-cognition">common model of cognition</a>, <a href="#cognitive-cycle">cognitive cycle</a>, <a href="#soar">soar</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">AGI-26 paper</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1007/978-3-032-33195-3_1" rel="noopener noreferrer">Laird, J., Lebiere, C., Rosenbloom, P. &amp; Stocco, A. (2026) &quot;Unified, Comprehensive Metacognition within the Common Model of Cognition.&quot; Artificial General Intelligence (AGI 2026), LNCS, pp. 1-15. DOI 10.1007/978-3-032-33195-3_1 (extending arXiv:2506.07807)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LP">P</h2><article class="term" id="piecewise-linear-function">
+  <h3 class="tterm">Piecewise-Linear Function
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">one representation for symbols, probabilities and signals at once</p>
+  <div class="tbody">Everything stored in Sigma's memories is a function: a real value over a domain defined by zero or more variables, where each variable may be symbolic, discrete-numeric or continuous, and a single function may mix them. These functions are represented piecewise-linearly — the domain is carved into n-dimensional regions, each carrying its own linear function. Constant regions are the special case where the slope is zero, and a globally constant function is the further special case of a single region. The same machinery therefore expresses a truth value, a probability distribution and a continuous signal.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> this is the representational move that lets one architecture be both *hybrid* (discrete plus continuous) and *mixed* (symbolic plus probabilistic) without bolting modules together. Piecewise-linear functions approximate arbitrary continuous functions to any desired accuracy while remaining closed under the products and summarizations the summary product algorithm performs, so no separate numeric subsystem is needed. It is the concrete cash value of functional elegance: the diversity comes from how regions are carved, not from adding representational formats.</div>
+  <p class="trelated">See also <a href="#sigma">sigma</a>, <a href="#factor-graph">factor graph</a>, <a href="#condact">condact</a>, <a href="#hybrid-symbol-systems-hypothesis">hybrid symbol systems hypothesis</a></p>
+  <div class="chips"><span class="chip">representation</span><span class="chip">formal theory</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103, §4.4.2. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="power-law-of-practice">
+  <h3 class="tterm">Power Law of Practice
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the regularity in human performance that a whole architecture was built to explain</p>
+  <div class="tbody">The power law of practice is the finding that the time to perform a task falls off as a power function of the number of times it has been practised — a straight line on log-log axes — and that this holds across an implausibly wide range of tasks, from cigar rolling to mental arithmetic to reading inverted text. Newell and Rosenbloom established it as a pervasive regularity in a 1981 chapter, fitting power-law and rival curves to data from many published experiments and arguing that the power form, not the exponential, is the right description.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> the power law is the seed of everything downstream — his own retrospective traces the line from it to chunking, to Soar, and beyond. He is unusually blunt about credit: in his 2025 memoir he writes that essentially all of the intellectual horsepower in the original paper was Newell's, with his own contribution largely the statistical curve-fitting package. What he took from it was methodological, and became his signature move: start from a regularity in behaviour, and derive from it an architectural mechanism general enough to be used everywhere else.</div>
+  <p class="trelated">See also <a href="#chunking">chunking</a>, <a href="#architectural-exploration">architectural exploration</a>, <a href="#soar">soar</a></p>
+  <div class="chips"><span class="chip">empirical regularity</span><span class="chip">learning</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.20982/tqmp.02.2.p043" rel="noopener noreferrer">Rosenbloom, P. S. (2006) &quot;A cognitive odyssey: From the power law of practice to a general learning mechanism and beyond.&quot; Tutorials in Quantitative Methods for Psychology 2(2):43-51. DOI 10.20982/tqmp.02.2.p043</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LR">R</h2><article class="term" id="relational-architecture">
+  <h3 class="tterm">Relational Architecture
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a field is defined by which domains it relates, and how</p>
+  <div class="tbody">The relational architecture analyses scientific topics and disciplines by asking which great scientific domains they involve and what relationships hold among them. Two relationships do the work. *Implementation* holds when multiple structures and processes in one domain combine to bring into being elementary structures and processes in another — physics implementing life, life implementing thought, computing implementing or simulating thought. *Interaction* is a peer relationship, a flow of influence between domains, either mutual or one-directional. A third, embedding, was later reformulated as a composite of the two.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> he formalises this as the Metascience Expression (ME) language, writing domains as P, L, S, C, implementation with a slash and interaction with arrows: C/P is the physical implementation of computing, P/C is computing simulating the physical world, S↔C is human-computer interaction, Cⁿ is networking. Applied to computing the result surprised him — most of the field, multidisciplinary or not, fell neatly into a twelve-cell table. Hardware, AI, HCI, networking and compilers are each just one cell. His memoir calls this the Relational Model and treats it as an architecture for a discipline rather than a mind.</div>
+  <p class="trelated">See also <a href="#fourth-great-scientific-domain">fourth great scientific domain</a>, <a href="#architectural-exploration">architectural exploration</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">philosophy of science</span></div>
+  <p class="tprov"><a class="tsource" href="https://dhq.digitalhumanities.org/vol/6/2/000127/000127.html" rel="noopener noreferrer">Rosenbloom, P. S. (2012) &quot;Towards a Conceptual Framework for the Digital Humanities.&quot; Digital Humanities Quarterly 6(2). Reprinted in Nyhan, Terras &amp; Vanhoutte (eds.), Defining Digital Humanities: A Reader (Ashgate, 2013)</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><h2 class="tletter" id="LS">S</h2><article class="term" id="sigma">
+  <h3 class="tterm">Sigma
+    <span class="badge coin-coined">coined</span></h3>
+  <p class="tsub">a cognitive architecture whose whole engine is one graph algorithm</p>
+  <div class="tbody">Sigma (Σ) is the cognitive architecture and system Rosenbloom built at USC from 2008 onward, after two decades on Soar. It is structured in layers by analogy to a computer system: a cognitive architecture on top, a largely parallel *graphical architecture* of factor graphs beneath it playing the role of firmware, and Lisp below that as hardware. The name is a proper noun, not an acronym, though the 2016 paper records three motivations for it — summing across many capabilities, the sum(mary) product algorithm at its core, and the ambition to beat the state of the art by a standard deviation.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> Sigma is deliberately anti-modular. Where ACT-R and Soar name procedural, semantic and episodic memories as separate architectural modules, Sigma has one long-term memory, one working memory and a perceptual buffer, and recovers those distinctions above the architecture as cognitive idioms. Its development is driven by four stated desiderata — grand unification, generic cognition, functional elegance and sufficient efficiency — and guided by the graphical architecture hypothesis. Sigma is also one of the three architectures whose synthesis produced the Common Model of Cognition, so it doubles as his contribution to the field's consensus.</div>
+  <p class="trelated">See also <a href="#graphical-architecture-hypothesis">graphical architecture hypothesis</a>, <a href="#factor-graph">factor graph</a>, <a href="#cognitive-cycle">cognitive cycle</a>, <a href="#functional-elegance">functional elegance</a>, <a href="#cognitive-idiom">cognitive idiom</a></p>
+  <div class="chips"><span class="chip">core concept</span><span class="chip">cognitive architecture</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1515/jagi-2016-0001" rel="noopener noreferrer">Rosenbloom, P. S., Demski, A. &amp; Ustun, V. (2016) &quot;The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification.&quot; Journal of Artificial General Intelligence 7(1):1-103. DOI 10.1515/jagi-2016-0001</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article><article class="term" id="soar">
+  <h3 class="tterm">Soar
+    <span class="badge coin-central">central</span></h3>
+  <p class="tsub">the architecture he co-created, and the baseline every later design argues with</p>
+  <div class="tbody">Soar is the cognitive architecture Rosenbloom created with John Laird and Allen Newell in the early 1980s and has been under continuous development ever since. All tasks are formulated as search in problem spaces defined by states and operators; rules in a single long-term procedural memory propose, evaluate and apply operators; when knowledge is insufficient to proceed the architecture generates an impasse and reflects by creating a subgoal; and chunking converts the resolution of that subgoal into a new rule. Originally the acronym State, Operator And Result, it later became a proper noun.
+    <br><br>
+    <strong>In Rosenbloom's work:</strong> he was a co-PI of the Soar project from 1983 to 1998, and John Laird — also on this programme, with his own dictionary — carried it forward and remains its steward, so Soar's ongoing vocabulary is best read there. Rosenbloom's angle is retrospective and comparative: Soar supplies the lessons Sigma inherits (elaboration then decision, one procedural memory, the ~50 ms cycle, impasse-driven reflection) and the ones Sigma rejects (added architectural modules for each new memory type). It is also one of the three architectures synthesised into the Common Model of Cognition.</div>
+  <p class="trelated">See also <a href="#chunking">chunking</a>, <a href="#sigma">sigma</a>, <a href="#cognitive-cycle">cognitive cycle</a>, <a href="#common-model-of-cognition">common model of cognition</a>, <a href="#grand-unification">grand unification</a></p>
+  <div class="chips"><span class="chip">cognitive architecture</span><span class="chip">core concept</span></div>
+  <p class="tprov"><a class="tsource" href="https://doi.org/10.1016/0004-3702(87)90050-6" rel="noopener noreferrer">Laird, J. E., Newell, A. &amp; Rosenbloom, P. S. (1987) &quot;SOAR: An architecture for general intelligence.&quot; Artificial Intelligence 33(1):1-64. DOI 10.1016/0004-3702(87)90050-6</a><br><span class="muted">Written by Opus 5 gloss, grounded in cited sources</span></p>
+</article>
+</main>
+<p class="foot-back"><a href='/'>&larr; All AGI-26 speakers</a></p>
+<footer class="site-foot">
+  <p>AGI-26 · San Francisco · 27–30 July 2026</p>
+  <p class="muted">Corpus links are to each speaker&rsquo;s own public work. Every link on this
+  site was fetched and checked before it shipped. Nobody here has been asked to participate,
+  and nothing here speaks for them.</p>
+</footer>
+</body>
+</html>
